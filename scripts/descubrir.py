@@ -57,30 +57,39 @@ for e in equipos:
         print(f"{e['nombre']} | {e['categoria']} | ya descubierto: {e['CodCompeticion']} / {e['CodGrupo']}")
         continue
     try:
-        sp = get(e["url_equipo"])
-        txt = limpio((sp.find("main") or sp).get_text(" "))
-        m = re.search(r"Categor[ií]a:\s*(.+?)\s+(?:Ficha de Competici|Correspondencia|Equipaci)", txt)
-        e["categoria"] = m.group(1) if m else ""
-        grupos = {}
-        for t, h in hrefs(sp, e["url_equipo"]):
-            g = q(h).get("codgrupo")
-            if g and g.isdigit():
-                grupos[int(g)] = h
-        if not grupos:
-            print(f"{e['nombre']} | {e['categoria']} | sin grupos"); continue
-        g = max(grupos)                      # el grupo más reciente es el de esta temporada
-        e["CodGrupo"], e["url_grupo"] = str(g), grupos[g]
-        print(f"  enlace del grupo: {grupos[g]}")
-        sg = get(grupos[g])
-        for t, h in hrefs(sg, grupos[g]):
-            p = q(h)
-            if p.get("codgrupo") == str(g) and p.get("codcompeticion"):
-                e["CodCompeticion"], e["CodTemporada"] = p["codcompeticion"], p.get("codtemporada", "")
-                e["url_jornada_ejemplo"] = h if "CmpJornada" in h else e.get("url_jornada_ejemplo", "")
-                if "CmpJornada" in h:
+        if not e.get("url_competiciones"):
+            sp = get(e["url_equipo"])
+            txt = limpio((sp.find("main") or sp).get_text(" "))
+            m = re.search(r"Categor[ií]a:\s*(.+?)\s+(?:Ficha de Competici|Correspondencia|Equipaci)", txt)
+            e["categoria"] = m.group(1) if m else e.get("categoria", "")
+            comp = [h for t, h in hrefs(sp, e["url_equipo"]) if "VisCompeticiones_Equipo" in h]
+            if not comp:
+                print(f"{e['nombre']} | {e['categoria']} | sin enlace de competiciones"); guardar(); continue
+            e["url_competiciones"] = comp[0]; guardar()
+        if not e.get("url_grupo"):
+            sc = get(e["url_competiciones"])
+            grupos = {}
+            for t, h in hrefs(sc, e["url_competiciones"]):
+                g = q(h).get("codgrupo")
+                if g and g.isdigit():
+                    grupos[int(g)] = (t, h)
+            if not grupos:
+                print(f"{e['nombre']} | {e['categoria']} | sin grupos"); guardar(); continue
+            g = max(grupos)                      # el grupo más reciente es el de esta temporada
+            e["CodGrupo"], e["url_grupo"], e["texto_grupo"] = str(g), grupos[g][1], grupos[g][0]
+            print(f"  enlace del grupo: {grupos[g][0]} -> {grupos[g][1]}")
+            p0 = q(grupos[g][1])
+            if p0.get("codcompeticion"):
+                e["CodCompeticion"], e["CodTemporada"] = p0["codcompeticion"], p0.get("codtemporada", "")
+            guardar()
+        if not e.get("CodCompeticion"):
+            sg = get(e["url_grupo"])
+            for t, h in hrefs(sg, e["url_grupo"]):
+                p = q(h)
+                if p.get("codgrupo") == e["CodGrupo"] and p.get("codcompeticion"):
+                    e["CodCompeticion"], e["CodTemporada"] = p["codcompeticion"], p.get("codtemporada", "")
                     break
-        e["titulo_grupo"] = limpio((sg.find("main") or sg).get_text(" "))[:200]
-        print(f"{e['nombre']} | {e['categoria']} | comp {e.get('CodCompeticion')} grupo {g} | {e['titulo_grupo'][:90]}")
+        print(f"{e['nombre']} | {e['categoria']} | comp {e.get('CodCompeticion')} grupo {e.get('CodGrupo')} | {e.get('texto_grupo','')}")
     except RuntimeError as ex:
         print("CORTADO:", ex); guardar(); break
     guardar()
