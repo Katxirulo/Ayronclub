@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T16:05:12+01:00",
+ "actualizado": "2026-12-27T16:16:46+01:00",
  "equipos": {
   "1180": {
    "posicion": 7,
@@ -2588,7 +2588,22 @@
      "fecha": "2026-12-13",
      "hora": "12:15",
      "gl": 1,
-     "gv": 0
+     "gv": 0,
+     "visto_jornada": "2026-12-27T16:15:37+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000667626_ESCUDO_C.D.LAREDO.jpg",
+     "campo": "Vargas",
+     "acta": "240080",
+     "visto_acta": "2026-12-27T16:15:47+01:00",
+     "goles": [
+      {
+       "min": 59,
+       "jugador": "ARCE ACEREDA, JORGE",
+       "lado": "L",
+       "tipo": "normal"
+      }
+     ],
+     "acta_ok": true
     },
     {
      "j": 15,
@@ -3210,7 +3225,40 @@
      "fecha": "2026-12-13",
      "hora": "12:00",
      "gl": 4,
-     "gv": 0
+     "gv": 0,
+     "visto_jornada": "2026-12-27T16:15:57+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000005719_ESCUDO.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "campo": "Reinosa",
+     "acta": "242204",
+     "visto_acta": "2026-12-27T16:16:06+01:00",
+     "goles": [
+      {
+       "min": 6,
+       "jugador": "GUERRA CABUERNIGA, MARIO",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 18,
+       "jugador": "LOPEZ NAVARRO, RAUL",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 28,
+       "jugador": "LOPEZ NAVARRO, RAUL",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 57,
+       "jugador": "GUERRA CABUERNIGA, MARIO",
+       "lado": "L",
+       "tipo": "normal"
+      }
+     ],
+     "acta_ok": true
     },
     {
      "j": 13,
@@ -3790,7 +3838,34 @@
      "fecha": "2026-12-12",
      "hora": "12:45",
      "gl": 1,
-     "gv": 2
+     "gv": 2,
+     "visto_jornada": "2026-12-27T16:16:16+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000743341_escudo_cd_bezana.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "campo": "Santa Cruz de Bezana",
+     "acta": "244162",
+     "visto_acta": "2026-12-27T16:16:26+01:00",
+     "goles": [
+      {
+       "min": 7,
+       "jugador": "RUIZ MANTECA, PABLO",
+       "lado": "V",
+       "tipo": "normal"
+      },
+      {
+       "min": 28,
+       "jugador": "PEREZ PAREJA, JUAN",
+       "lado": "V",
+       "tipo": "normal"
+      },
+      {
+       "min": 41,
+       "jugador": "ESCOBEDO LOPEZ, ALVARO",
+       "lado": "L",
+       "tipo": "normal"
+      }
+     ],
+     "acta_ok": true
     },
     {
      "j": 14,
@@ -4363,7 +4438,15 @@
      "fecha": "2026-12-12",
      "hora": "10:15",
      "gl": 0,
-     "gv": 0
+     "gv": 0,
+     "visto_jornada": "2026-12-27T16:16:36+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000743341_escudo_cd_bezana.jpg",
+     "campo": "Vargas",
+     "acta": "244407",
+     "visto_acta": "2026-12-27T16:16:46+01:00",
+     "goles": [],
+     "acta_ok": true
     },
     {
      "j": 14,
