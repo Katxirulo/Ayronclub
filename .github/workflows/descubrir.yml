@@ -2,6 +2,9 @@ name: Descubrir equipos
 
 on:
   workflow_dispatch:
+    inputs:
+      script:
+        default: descubrir
 
 permissions:
   contents: write
@@ -16,7 +19,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests beautifulsoup4 lxml
-      - run: python scripts/descubrir.py || true
+      - run: python scripts/${{ inputs.script }}.py || true
       - name: Guardar
         run: |
           git config user.name "github-actions[bot]"
