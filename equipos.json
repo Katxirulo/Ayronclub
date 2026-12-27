@@ -1,0 +1,158 @@
+[
+  {
+    "orden": 1,
+    "categoria": "Regional Preferente",
+    "equipo": "Ayron Club",
+    "modalidad": "F11",
+    "codigo_equipo": "1180",
+    "CodCompeticion": "22595782",
+    "CodGrupo": "22595783"
+  },
+  {
+    "orden": 2,
+    "categoria": "Veteranos",
+    "equipo": "Ayron Club",
+    "modalidad": "F11",
+    "codigo_equipo": "7995352",
+    "CodCompeticion": "22867817",
+    "CodGrupo": "22867831"
+  },
+  {
+    "orden": 3,
+    "categoria": "Primera Juvenil",
+    "equipo": "Ayron Club \"A\"",
+    "modalidad": "F11",
+    "codigo_equipo": "6211867",
+    "CodCompeticion": "22595792",
+    "CodGrupo": "22595793"
+  },
+  {
+    "orden": 4,
+    "categoria": "Tercera Juvenil",
+    "equipo": "Ayron Club \"B\"",
+    "modalidad": "F11",
+    "codigo_equipo": "22098581",
+    "CodCompeticion": "22595800"
+  },
+  {
+    "orden": 5,
+    "categoria": "Primera Cadete",
+    "equipo": "Ayron Club \"A\"",
+    "modalidad": "F11",
+    "codigo_equipo": "6759632",
+    "CodCompeticion": "22595796"
+  },
+  {
+    "orden": 6,
+    "categoria": "Tercera Cadete",
+    "equipo": "Ayron Club \"B\"",
+    "modalidad": "F11",
+    "codigo_equipo": "7488679",
+    "CodCompeticion": "22675515"
+  },
+  {
+    "orden": 7,
+    "categoria": "Primera Infantil",
+    "equipo": "Ayron Club \"A\"",
+    "modalidad": "F11",
+    "codigo_equipo": "6505356",
+    "CodCompeticion": "22595805"
+  },
+  {
+    "orden": 8,
+    "categoria": "Segunda Infantil",
+    "equipo": "Ayron Club \"B\"",
+    "modalidad": "F11",
+    "codigo_equipo": "22098580",
+    "CodCompeticion": "22595807"
+  },
+  {
+    "orden": 9,
+    "categoria": "Tercera Infantil",
+    "equipo": "Ayron Club \"C\"",
+    "modalidad": "F11",
+    "codigo_equipo": "6505357",
+    "CodCompeticion": "22595810"
+  },
+  {
+    "orden": 10,
+    "categoria": "Primera Alevín F8",
+    "equipo": "Ayron Club \"A\"",
+    "modalidad": "F8",
+    "codigo_equipo": "6211968",
+    "CodCompeticion": "22595819"
+  },
+  {
+    "orden": 11,
+    "categoria": "Segunda Alevín F8",
+    "equipo": "Ayron Club \"B\"",
+    "modalidad": "F8",
+    "codigo_equipo": "6211972",
+    "CodCompeticion": "22595821",
+    "CodGrupo": "22595822"
+  },
+  {
+    "orden": 12,
+    "categoria": "Tercera Alevín F8",
+    "equipo": "Ayron Club \"C\"",
+    "modalidad": "F8",
+    "codigo_equipo": "7070562",
+    "CodCompeticion": "22595824"
+  },
+  {
+    "orden": 13,
+    "categoria": "Primera Benjamín F8",
+    "equipo": "Ayron Club \"A\"",
+    "modalidad": "F8",
+    "codigo_equipo": "6211973",
+    "CodCompeticion": "22595833"
+  },
+  {
+    "orden": 14,
+    "categoria": "Segunda Benjamín F8",
+    "equipo": "Ayron Club \"B\"",
+    "modalidad": "F8",
+    "codigo_equipo": "6638681",
+    "CodCompeticion": "22595835"
+  },
+  {
+    "orden": 15,
+    "categoria": "Tercera Benjamín F8",
+    "equipo": "Ayron Club \"C\"",
+    "modalidad": "F8",
+    "codigo_equipo": "6758128",
+    "CodCompeticion": "22595838"
+  },
+  {
+    "orden": 16,
+    "categoria": "Primera Prebenjamín Sala",
+    "equipo": "Ayron Club \"A\"",
+    "modalidad": "Sala",
+    "codigo_equipo": "6759669",
+    "CodCompeticion": "22861238"
+  },
+  {
+    "orden": 17,
+    "categoria": "Tercera Prebenjamín Sala",
+    "equipo": "Ayron Club \"B\"",
+    "modalidad": "Sala",
+    "codigo_equipo": "6758129",
+    "CodCompeticion": "22894580"
+  },
+  {
+    "orden": 18,
+    "categoria": "Debutante Sala",
+    "equipo": "Ayron Club \"A\"",
+    "modalidad": "Sala",
+    "codigo_equipo": "21973142",
+    "CodCompeticion": "22595848"
+  },
+  {
+    "orden": 19,
+    "categoria": "Debutante Sala",
+    "equipo": "Ayron Club \"B\"",
+    "modalidad": "Sala",
+    "codigo_equipo": "22849268",
+    "CodCompeticion": "22595848"
+  }
+]
