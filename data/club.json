@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T15:14:50+01:00",
+ "actualizado": "2026-12-27T15:15:55+01:00",
  "equipos": {
   "1180": {
    "posicion": 7,
@@ -9103,7 +9103,501 @@
    }
   },
   "6758129": {
-   "visto_grupo": "2026-12-27T10:46:42+01:00"
+   "visto_grupo": "2026-12-27T10:46:42+01:00",
+   "posicion": 11,
+   "puntos": 4,
+   "jugados": 9,
+   "partidos": [
+    {
+     "j": 1,
+     "local": "C.F. VIMENOR \"D\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2026-10-11",
+     "hora": "11:00",
+     "gl": 10,
+     "gv": 0
+    },
+    {
+     "j": 2,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "S.D. SAN MARTIN DE LA ARENA \"B\"",
+     "casa": true,
+     "fecha": "2026-10-18",
+     "hora": "11:00",
+     "gl": 0,
+     "gv": 6
+    },
+    {
+     "j": 3,
+     "local": "POLANCO C.F. \"B\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2026-10-24",
+     "hora": "10:30",
+     "gl": 6,
+     "gv": 1
+    },
+    {
+     "j": 4,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "SAN FELICES F.S / TOÑO GONZALEZ LINARES \"A\"",
+     "casa": true,
+     "fecha": "2026-11-01",
+     "hora": "12:00",
+     "gl": 0,
+     "gv": 10
+    },
+    {
+     "j": 5,
+     "local": "C.D. AMISTAD SNIACE / STEFANO \"D\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2026-11-08",
+     "hora": "10:00",
+     "gl": 1,
+     "gv": 3
+    },
+    {
+     "j": 6,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "VELARDE C.F. \"A\"",
+     "casa": true,
+     "fecha": "2026-11-15",
+     "hora": "10:00",
+     "gl": 0,
+     "gv": 9
+    },
+    {
+     "j": 7,
+     "local": "S.D. TEXTIL ESCUDO \"B\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2026-11-22",
+     "hora": "11:00",
+     "gl": 15,
+     "gv": 0
+    },
+    {
+     "j": 8,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D. MARINA SPORT \"D\"",
+     "casa": true,
+     "fecha": "2026-11-29",
+     "hora": "12:00",
+     "gl": 1,
+     "gv": 1
+    },
+    {
+     "j": 9,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D.E. ARENAS DE IGUÑA",
+     "casa": true,
+     "fecha": "2026-12-13",
+     "hora": "11:00",
+     "gl": 1,
+     "gv": 5
+    },
+    {
+     "j": 10,
+     "local": "C.D.E. RAYO SANTA CRUZ \"B\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-01-03",
+     "hora": "12:00",
+     "visto_jornada": "2026-12-27T15:15:55+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000646432_IMG_20200918_002055_861.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "campo": "Pab. de Bezana"
+    },
+    {
+     "j": 11,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "AT. ESPAÑA DE CUETO \"C\"",
+     "casa": true,
+     "fecha": "2027-01-10"
+    },
+    {
+     "j": 12,
+     "local": "C.D. TROPEZON \"A\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-01-17"
+    },
+    {
+     "j": 13,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "E.D.M. CAYON \"B\"",
+     "casa": true,
+     "fecha": "2027-01-24"
+    },
+    {
+     "j": 14,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.F. VIMENOR \"D\"",
+     "casa": true,
+     "fecha": "2027-01-31"
+    },
+    {
+     "j": 15,
+     "local": "S.D. SAN MARTIN DE LA ARENA \"B\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-02-07"
+    },
+    {
+     "j": 16,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "POLANCO C.F. \"B\"",
+     "casa": true,
+     "fecha": "2027-02-21"
+    },
+    {
+     "j": 17,
+     "local": "SAN FELICES F.S / TOÑO GONZALEZ LINARES \"A\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-02-28"
+    },
+    {
+     "j": 18,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D. AMISTAD SNIACE / STEFANO \"D\"",
+     "casa": true,
+     "fecha": "2027-03-07"
+    },
+    {
+     "j": 19,
+     "local": "VELARDE C.F. \"A\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-03-13",
+     "hora": "10:00"
+    },
+    {
+     "j": 20,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "S.D. TEXTIL ESCUDO \"B\"",
+     "casa": true,
+     "fecha": "2027-03-21"
+    },
+    {
+     "j": 21,
+     "local": "C.D. MARINA SPORT \"D\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-04-04"
+    },
+    {
+     "j": 22,
+     "local": "C.D.E. ARENAS DE IGUÑA",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-04-11"
+    },
+    {
+     "j": 23,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D.E. RAYO SANTA CRUZ \"B\"",
+     "casa": true,
+     "fecha": "2027-04-18"
+    },
+    {
+     "j": 24,
+     "local": "AT. ESPAÑA DE CUETO \"C\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-04-25"
+    },
+    {
+     "j": 25,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D. TROPEZON \"A\"",
+     "casa": true,
+     "fecha": "2027-05-02"
+    },
+    {
+     "j": 26,
+     "local": "E.D.M. CAYON \"B\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-05-09"
+    }
+   ],
+   "visto_ficha": "2026-12-27T15:15:35+01:00",
+   "visto_clasificacion": "2026-12-27T15:15:45+01:00",
+   "clasificacion": {
+    "filas": [
+     {
+      "pos": 1,
+      "equipo": "S.D. TEXTIL ESCUDO \"B\"",
+      "pts": 27,
+      "pj": 10,
+      "g": 9,
+      "e": 0,
+      "p": 1,
+      "ultimos": [
+       "G",
+       "G",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 74,
+      "gc": 10
+     },
+     {
+      "pos": 2,
+      "equipo": "SAN FELICES F.S / TOÑO GONZALEZ LINARES \"A\"",
+      "pts": 24,
+      "pj": 9,
+      "g": 8,
+      "e": 0,
+      "p": 1,
+      "ultimos": [
+       "G",
+       "G",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 55,
+      "gc": 16
+     },
+     {
+      "pos": 3,
+      "equipo": "VELARDE C.F. \"A\"",
+      "pts": 22,
+      "pj": 9,
+      "g": 7,
+      "e": 1,
+      "p": 1,
+      "ultimos": [
+       "G",
+       "G",
+       "E",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 58,
+      "gc": 12
+     },
+     {
+      "pos": 4,
+      "equipo": "C.F. VIMENOR \"D\"",
+      "pts": 21,
+      "pj": 9,
+      "g": 7,
+      "e": 0,
+      "p": 2,
+      "ultimos": [
+       "G",
+       "P",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 38,
+      "gc": 7
+     },
+     {
+      "pos": 5,
+      "equipo": "E.D.M. CAYON \"B\"",
+      "pts": 18,
+      "pj": 9,
+      "g": 6,
+      "e": 0,
+      "p": 3,
+      "ultimos": [
+       "G",
+       "G",
+       "P",
+       "G",
+       "P"
+      ],
+      "zona": "",
+      "gf": 27,
+      "gc": 11
+     },
+     {
+      "pos": 6,
+      "equipo": "S.D. SAN MARTIN DE LA ARENA \"B\"",
+      "pts": 17,
+      "pj": 10,
+      "g": 5,
+      "e": 2,
+      "p": 3,
+      "ultimos": [
+       "G",
+       "G",
+       "P",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 36,
+      "gc": 23
+     },
+     {
+      "pos": 7,
+      "equipo": "C.D.E. ARENAS DE IGUÑA",
+      "pts": 14,
+      "pj": 9,
+      "g": 4,
+      "e": 2,
+      "p": 3,
+      "ultimos": [
+       "P",
+       "G",
+       "E",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 31,
+      "gc": 21
+     },
+     {
+      "pos": 8,
+      "equipo": "AT. ESPAÑA DE CUETO \"C\"",
+      "pts": 13,
+      "pj": 10,
+      "g": 4,
+      "e": 1,
+      "p": 5,
+      "ultimos": [
+       "G",
+       "P",
+       "G",
+       "P",
+       "P"
+      ],
+      "zona": "",
+      "gf": 34,
+      "gc": 31
+     },
+     {
+      "pos": 9,
+      "equipo": "C.D. TROPEZON \"A\"",
+      "pts": 12,
+      "pj": 9,
+      "g": 4,
+      "e": 0,
+      "p": 5,
+      "ultimos": [
+       "P",
+       "P",
+       "G",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 22,
+      "gc": 18
+     },
+     {
+      "pos": 10,
+      "equipo": "C.D.E. RAYO SANTA CRUZ \"B\"",
+      "pts": 8,
+      "pj": 9,
+      "g": 2,
+      "e": 2,
+      "p": 5,
+      "ultimos": [
+       "G",
+       "P",
+       "E",
+       "P",
+       "P"
+      ],
+      "zona": "",
+      "gf": 16,
+      "gc": 36
+     },
+     {
+      "pos": 11,
+      "equipo": "AYRON CLUB \"B\"",
+      "pts": 4,
+      "pj": 9,
+      "g": 1,
+      "e": 1,
+      "p": 7,
+      "ultimos": [
+       "G",
+       "P",
+       "P",
+       "E",
+       "P"
+      ],
+      "zona": "",
+      "gf": 6,
+      "gc": 63
+     },
+     {
+      "pos": 12,
+      "equipo": "C.D. AMISTAD SNIACE / STEFANO \"D\"",
+      "pts": 4,
+      "pj": 9,
+      "g": 1,
+      "e": 1,
+      "p": 7,
+      "ultimos": [
+       "P",
+       "P",
+       "E",
+       "P",
+       "P"
+      ],
+      "zona": "",
+      "gf": 13,
+      "gc": 55
+     },
+     {
+      "pos": 13,
+      "equipo": "POLANCO C.F. \"B\"",
+      "pts": 3,
+      "pj": 10,
+      "g": 1,
+      "e": 0,
+      "p": 9,
+      "ultimos": [
+       "P",
+       "P",
+       "P",
+       "P",
+       "P"
+      ],
+      "zona": "",
+      "gf": 10,
+      "gc": 87
+     },
+     {
+      "pos": 14,
+      "equipo": "C.D. MARINA SPORT \"D\"",
+      "pts": 2,
+      "pj": 9,
+      "g": 0,
+      "e": 2,
+      "p": 7,
+      "ultimos": [
+       "P",
+       "P",
+       "P",
+       "E",
+       "P"
+      ],
+      "zona": "",
+      "gf": 8,
+      "gc": 38
+     }
+    ],
+    "ascensos": null,
+    "descensos": null
+   }
   },
   "21973142": {
    "visto_grupo": "2026-12-27T11:00:52+01:00",
