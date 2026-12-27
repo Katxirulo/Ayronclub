@@ -157,7 +157,8 @@
     "equipo": "Ayron Club \"A\"",
     "modalidad": "Sala",
     "codigo_equipo": "21973142",
-    "CodCompeticion": "22595848"
+    "CodCompeticion": "22595848",
+    "CodGrupo": "22595850"
   },
   {
     "orden": 19,
@@ -165,6 +166,7 @@
     "equipo": "Ayron Club \"B\"",
     "modalidad": "Sala",
     "codigo_equipo": "22849268",
-    "CodCompeticion": "22595848"
+    "CodCompeticion": "22595848",
+    "CodGrupo": "22595852"
   }
 ]
