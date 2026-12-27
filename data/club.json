@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T09:17:15+01:00",
+ "actualizado": "2026-12-27T09:22:43+01:00",
  "equipos": {
   "1180": {
    "posicion": 7,
@@ -2307,10 +2307,2348 @@
     "descensos": null
    }
   },
-  "6759632": {},
-  "7488679": {},
-  "6505356": {},
-  "22098580": {},
+  "6759632": {
+   "posicion": 9,
+   "puntos": 21,
+   "jugados": 14,
+   "partidos": [
+    {
+     "j": 1,
+     "local": "POLANCO C.F. \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-09-12",
+     "hora": "10:00",
+     "gl": 0,
+     "gv": 1
+    },
+    {
+     "j": 2,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "S.D. SOLARES-MEDIO CUDEYO \"A\"",
+     "casa": true,
+     "fecha": "2026-09-19",
+     "hora": "12:00",
+     "gl": 2,
+     "gv": 2
+    },
+    {
+     "j": 3,
+     "local": "C.D. TROPEZON \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-09-27",
+     "hora": "11:30",
+     "gl": 0,
+     "gv": 2
+    },
+    {
+     "j": 4,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. CAYON \"A\"",
+     "casa": true,
+     "fecha": "2026-10-03",
+     "hora": "12:00",
+     "gl": 2,
+     "gv": 3
+    },
+    {
+     "j": 5,
+     "local": "CLUB BANSANDER \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-10-11",
+     "hora": "13:00",
+     "gl": 3,
+     "gv": 1
+    },
+    {
+     "j": 6,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D.E. ATCO. MINEROS \"A\"",
+     "casa": true,
+     "fecha": "2026-10-17",
+     "hora": "13:00",
+     "gl": 4,
+     "gv": 3
+    },
+    {
+     "j": 7,
+     "local": "C.AT. PERINES",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-10-24",
+     "hora": "09:30",
+     "gl": 1,
+     "gv": 1
+    },
+    {
+     "j": 8,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "REAL RACING CLUB SAD \"A\"",
+     "casa": true,
+     "fecha": "2026-10-28",
+     "hora": "20:00",
+     "gl": 0,
+     "gv": 2
+    },
+    {
+     "j": 9,
+     "local": "C.D. MARINA SPORT \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-11-07",
+     "hora": "13:00",
+     "gl": 3,
+     "gv": 1
+    },
+    {
+     "j": 10,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. COLINDRES",
+     "casa": true,
+     "fecha": "2026-11-14",
+     "hora": "16:00",
+     "gl": 5,
+     "gv": 3
+    },
+    {
+     "j": 11,
+     "local": "R.S. GIMNASTICA \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-11-21",
+     "hora": "10:00",
+     "gl": 2,
+     "gv": 2
+    },
+    {
+     "j": 12,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "E.F. SANTANDER \"A\"",
+     "casa": true,
+     "fecha": "2026-11-29",
+     "hora": "10:00",
+     "gl": 3,
+     "gv": 0
+    },
+    {
+     "j": 13,
+     "local": "C.D. AMISTAD SNIACE \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-12-06",
+     "hora": "11:15",
+     "gl": 2,
+     "gv": 1
+    },
+    {
+     "j": 14,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. LAREDO \"A\"",
+     "casa": true,
+     "fecha": "2026-12-13",
+     "hora": "12:15",
+     "gl": 1,
+     "gv": 0
+    },
+    {
+     "j": 15,
+     "local": "CASTRO F.C. \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-01-02",
+     "hora": "18:00"
+    },
+    {
+     "j": 16,
+     "local": "DEPORTIVO PERINES",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-01-10"
+    },
+    {
+     "j": 17,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. MONTE \"A\"",
+     "casa": true,
+     "fecha": "2027-01-17"
+    },
+    {
+     "j": 18,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "POLANCO C.F. \"A\"",
+     "casa": true,
+     "fecha": "2027-01-24"
+    },
+    {
+     "j": 19,
+     "local": "S.D. SOLARES-MEDIO CUDEYO \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-01-31"
+    },
+    {
+     "j": 20,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. TROPEZON \"A\"",
+     "casa": true,
+     "fecha": "2027-02-07"
+    },
+    {
+     "j": 21,
+     "local": "C.D. CAYON \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-02-21"
+    },
+    {
+     "j": 22,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "CLUB BANSANDER \"A\"",
+     "casa": true,
+     "fecha": "2027-02-28"
+    },
+    {
+     "j": 23,
+     "local": "C.D.E. ATCO. MINEROS \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-03-07"
+    },
+    {
+     "j": 24,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.AT. PERINES",
+     "casa": true,
+     "fecha": "2027-03-14"
+    },
+    {
+     "j": 25,
+     "local": "REAL RACING CLUB SAD \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-03-21"
+    },
+    {
+     "j": 26,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. MARINA SPORT \"A\"",
+     "casa": true,
+     "fecha": "2027-04-04"
+    },
+    {
+     "j": 27,
+     "local": "C.D. COLINDRES",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-04-11"
+    },
+    {
+     "j": 28,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "R.S. GIMNASTICA \"A\"",
+     "casa": true,
+     "fecha": "2027-04-18"
+    },
+    {
+     "j": 29,
+     "local": "E.F. SANTANDER \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-04-25"
+    },
+    {
+     "j": 30,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. AMISTAD SNIACE \"A\"",
+     "casa": true,
+     "fecha": "2027-05-02"
+    },
+    {
+     "j": 31,
+     "local": "C.D. LAREDO \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-05-09"
+    },
+    {
+     "j": 32,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "CASTRO F.C. \"A\"",
+     "casa": true,
+     "fecha": "2027-05-16"
+    },
+    {
+     "j": 33,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "DEPORTIVO PERINES",
+     "casa": true,
+     "fecha": "2027-05-23"
+    },
+    {
+     "j": 34,
+     "local": "C.D. MONTE \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-05-30"
+    }
+   ],
+   "visto_ficha": "2026-12-27T09:21:36+01:00",
+   "visto_clasificacion": "2026-12-27T09:21:45+01:00",
+   "clasificacion": {
+    "filas": [
+     {
+      "pos": 1,
+      "equipo": "REAL RACING CLUB SAD \"A\"",
+      "pts": 42,
+      "pj": 14,
+      "g": 14,
+      "e": 0,
+      "p": 0,
+      "ultimos": [
+       "G",
+       "G",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 72,
+      "gc": 10
+     },
+     {
+      "pos": 2,
+      "equipo": "CLUB BANSANDER \"A\"",
+      "pts": 39,
+      "pj": 14,
+      "g": 13,
+      "e": 0,
+      "p": 1,
+      "ultimos": [
+       "G",
+       "G",
+       "G",
+       "G",
+       "P"
+      ],
+      "zona": "",
+      "gf": 64,
+      "gc": 11
+     },
+     {
+      "pos": 3,
+      "equipo": "R.S. GIMNASTICA \"A\"",
+      "pts": 35,
+      "pj": 14,
+      "g": 11,
+      "e": 2,
+      "p": 1,
+      "ultimos": [
+       "G",
+       "E",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 37,
+      "gc": 17
+     },
+     {
+      "pos": 4,
+      "equipo": "C.AT. PERINES",
+      "pts": 27,
+      "pj": 14,
+      "g": 8,
+      "e": 3,
+      "p": 3,
+      "ultimos": [
+       "P",
+       "E",
+       "G",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 44,
+      "gc": 16
+     },
+     {
+      "pos": 5,
+      "equipo": "C.D. MONTE \"A\"",
+      "pts": 24,
+      "pj": 14,
+      "g": 8,
+      "e": 0,
+      "p": 6,
+      "ultimos": [
+       "G",
+       "P",
+       "P",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 39,
+      "gc": 34
+     },
+     {
+      "pos": 6,
+      "equipo": "S.D. SOLARES-MEDIO CUDEYO \"A\"",
+      "pts": 23,
+      "pj": 14,
+      "g": 6,
+      "e": 5,
+      "p": 3,
+      "ultimos": [
+       "G",
+       "P",
+       "E",
+       "E",
+       "P"
+      ],
+      "zona": "",
+      "gf": 42,
+      "gc": 25
+     },
+     {
+      "pos": 7,
+      "equipo": "C.D. MARINA SPORT \"A\"",
+      "pts": 22,
+      "pj": 14,
+      "g": 6,
+      "e": 4,
+      "p": 4,
+      "ultimos": [
+       "P",
+       "G",
+       "E",
+       "P",
+       "E"
+      ],
+      "zona": "",
+      "gf": 37,
+      "gc": 16
+     },
+     {
+      "pos": 8,
+      "equipo": "C.D. AMISTAD SNIACE \"A\"",
+      "pts": 22,
+      "pj": 14,
+      "g": 7,
+      "e": 1,
+      "p": 6,
+      "ultimos": [
+       "P",
+       "G",
+       "G",
+       "G",
+       "P"
+      ],
+      "zona": "",
+      "gf": 35,
+      "gc": 26
+     },
+     {
+      "pos": 9,
+      "equipo": "AYRON CLUB \"A\"",
+      "pts": 21,
+      "pj": 14,
+      "g": 6,
+      "e": 3,
+      "p": 5,
+      "ultimos": [
+       "G",
+       "E",
+       "G",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 26,
+      "gc": 24
+     },
+     {
+      "pos": 10,
+      "equipo": "C.D. COLINDRES",
+      "pts": 20,
+      "pj": 14,
+      "g": 6,
+      "e": 2,
+      "p": 6,
+      "ultimos": [
+       "P",
+       "G",
+       "E",
+       "E",
+       "P"
+      ],
+      "zona": "",
+      "gf": 31,
+      "gc": 44
+     },
+     {
+      "pos": 11,
+      "equipo": "C.D. CAYON \"A\"",
+      "pts": 18,
+      "pj": 14,
+      "g": 5,
+      "e": 3,
+      "p": 6,
+      "ultimos": [
+       "P",
+       "P",
+       "P",
+       "P",
+       "E"
+      ],
+      "zona": "",
+      "gf": 17,
+      "gc": 19
+     },
+     {
+      "pos": 12,
+      "equipo": "C.D. TROPEZON \"A\"",
+      "pts": 16,
+      "pj": 14,
+      "g": 4,
+      "e": 4,
+      "p": 6,
+      "ultimos": [
+       "P",
+       "E",
+       "P",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 22,
+      "gc": 40
+     },
+     {
+      "pos": 13,
+      "equipo": "C.D. LAREDO \"A\"",
+      "pts": 11,
+      "pj": 14,
+      "g": 3,
+      "e": 2,
+      "p": 9,
+      "ultimos": [
+       "P",
+       "P",
+       "G",
+       "G",
+       "P"
+      ],
+      "zona": "",
+      "gf": 13,
+      "gc": 25
+     },
+     {
+      "pos": 14,
+      "equipo": "DEPORTIVO PERINES",
+      "pts": 10,
+      "pj": 14,
+      "g": 3,
+      "e": 1,
+      "p": 10,
+      "ultimos": [
+       "G",
+       "P",
+       "P",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 12,
+      "gc": 33
+     },
+     {
+      "pos": 15,
+      "equipo": "E.F. SANTANDER \"A\"",
+      "pts": 9,
+      "pj": 14,
+      "g": 3,
+      "e": 0,
+      "p": 11,
+      "ultimos": [
+       "G",
+       "P",
+       "P",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 12,
+      "gc": 43
+     },
+     {
+      "pos": 16,
+      "equipo": "C.D.E. ATCO. MINEROS \"A\"",
+      "pts": 9,
+      "pj": 14,
+      "g": 3,
+      "e": 0,
+      "p": 11,
+      "ultimos": [
+       "G",
+       "G",
+       "P",
+       "G",
+       "P"
+      ],
+      "zona": "desc",
+      "gf": 21,
+      "gc": 66
+     },
+     {
+      "pos": 17,
+      "equipo": "POLANCO C.F. \"A\"",
+      "pts": 8,
+      "pj": 14,
+      "g": 2,
+      "e": 2,
+      "p": 10,
+      "ultimos": [
+       "P",
+       "P",
+       "E",
+       "P",
+       "P"
+      ],
+      "zona": "desc",
+      "gf": 17,
+      "gc": 46
+     },
+     {
+      "pos": 18,
+      "equipo": "CASTRO F.C. \"A\"",
+      "pts": 6,
+      "pj": 14,
+      "g": 2,
+      "e": 0,
+      "p": 12,
+      "ultimos": [
+       "P",
+       "G",
+       "P",
+       "P",
+       "P"
+      ],
+      "zona": "desc",
+      "gf": 8,
+      "gc": 54
+     }
+    ],
+    "ascensos": null,
+    "descensos": null
+   }
+  },
+  "7488679": {
+   "posicion": 10,
+   "puntos": 14,
+   "jugados": 12,
+   "partidos": [
+    {
+     "j": 1,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D.E.DEL PISUEÑA",
+     "casa": true,
+     "fecha": "2026-09-26",
+     "hora": "11:30",
+     "gl": 6,
+     "gv": 1
+    },
+    {
+     "j": 2,
+     "local": "C.D. CAYON \"B\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2026-10-03",
+     "hora": "13:00",
+     "gl": 3,
+     "gv": 1
+    },
+    {
+     "j": 3,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D. BEZANA \"B\"",
+     "casa": true,
+     "fecha": "2026-10-10",
+     "hora": "16:00",
+     "gl": 3,
+     "gv": 0
+    },
+    {
+     "j": 4,
+     "local": "C.D. AMISTAD SNIACE \"D\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2026-10-18",
+     "hora": "12:45",
+     "gl": 3,
+     "gv": 1
+    },
+    {
+     "j": 5,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D.E. ATCO. MINEROS \"C\"",
+     "casa": true,
+     "fecha": "2026-10-25",
+     "hora": "10:00",
+     "gl": 1,
+     "gv": 0
+    },
+    {
+     "j": 6,
+     "local": "C.F. VIMENOR \"B\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2026-10-31",
+     "hora": "13:00",
+     "gl": 0,
+     "gv": 0
+    },
+    {
+     "j": 7,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "POLANCO C.F. \"C\"",
+     "casa": true,
+     "fecha": "2026-11-08",
+     "hora": "12:15",
+     "gl": 2,
+     "gv": 3
+    },
+    {
+     "j": 8,
+     "local": "C.D. MARINA SPORT \"C\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2026-11-15",
+     "hora": "10:00",
+     "gl": 2,
+     "gv": 2
+    },
+    {
+     "j": 9,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "S.D. TORINA \"A\"",
+     "casa": true,
+     "fecha": "2026-11-21",
+     "hora": "10:00",
+     "gl": 2,
+     "gv": 4
+    },
+    {
+     "j": 10,
+     "local": "C.D.E. TORANZO ALTO PAS",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2026-11-28",
+     "hora": "15:00",
+     "gl": 1,
+     "gv": 0
+    },
+    {
+     "j": 11,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "E.D.M. CARTES \"B\"",
+     "casa": true,
+     "fecha": "2026-12-06",
+     "hora": "10:30",
+     "gl": 4,
+     "gv": 0
+    },
+    {
+     "j": 12,
+     "local": "C.D. NAVAL \"B\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2026-12-13",
+     "hora": "12:00",
+     "gl": 4,
+     "gv": 0
+    },
+    {
+     "j": 13,
+     "local": "S.D. TEXTIL ESCUDO \"A\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-01-02",
+     "hora": "18:00"
+    },
+    {
+     "j": 14,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "S.D. SAN MARTIN DE LA ARENA \"B\"",
+     "casa": true,
+     "fecha": "2027-01-10"
+    },
+    {
+     "j": 15,
+     "local": "C.D.E. RAYO SANTA CRUZ",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-01-17"
+    },
+    {
+     "j": 16,
+     "local": "C.D.E.DEL PISUEÑA",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-01-24"
+    },
+    {
+     "j": 17,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D. CAYON \"B\"",
+     "casa": true,
+     "fecha": "2027-01-31"
+    },
+    {
+     "j": 18,
+     "local": "C.D. BEZANA \"B\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-02-07"
+    },
+    {
+     "j": 19,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D. AMISTAD SNIACE \"D\"",
+     "casa": true,
+     "fecha": "2027-02-21"
+    },
+    {
+     "j": 20,
+     "local": "C.D.E. ATCO. MINEROS \"C\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-02-28"
+    },
+    {
+     "j": 21,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.F. VIMENOR \"B\"",
+     "casa": true,
+     "fecha": "2027-03-07"
+    },
+    {
+     "j": 22,
+     "local": "POLANCO C.F. \"C\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-03-14"
+    },
+    {
+     "j": 23,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D. MARINA SPORT \"C\"",
+     "casa": true,
+     "fecha": "2027-03-21"
+    },
+    {
+     "j": 24,
+     "local": "S.D. TORINA \"A\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-04-04"
+    },
+    {
+     "j": 25,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D.E. TORANZO ALTO PAS",
+     "casa": true,
+     "fecha": "2027-04-11"
+    },
+    {
+     "j": 26,
+     "local": "E.D.M. CARTES \"B\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-04-18"
+    },
+    {
+     "j": 27,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D. NAVAL \"B\"",
+     "casa": true,
+     "fecha": "2027-04-25"
+    },
+    {
+     "j": 28,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "S.D. TEXTIL ESCUDO \"A\"",
+     "casa": true,
+     "fecha": "2027-05-02"
+    },
+    {
+     "j": 29,
+     "local": "S.D. SAN MARTIN DE LA ARENA \"B\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-05-09"
+    },
+    {
+     "j": 30,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D.E. RAYO SANTA CRUZ",
+     "casa": true,
+     "fecha": "2027-05-16"
+    }
+   ],
+   "visto_ficha": "2026-12-27T09:21:55+01:00",
+   "visto_clasificacion": "2026-12-27T09:22:05+01:00",
+   "clasificacion": {
+    "filas": [
+     {
+      "pos": 1,
+      "equipo": "C.D. AMISTAD SNIACE \"D\"",
+      "pts": 36,
+      "pj": 12,
+      "g": 12,
+      "e": 0,
+      "p": 0,
+      "ultimos": [
+       "G",
+       "G",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 56,
+      "gc": 7
+     },
+     {
+      "pos": 2,
+      "equipo": "S.D. TORINA \"A\"",
+      "pts": 32,
+      "pj": 13,
+      "g": 10,
+      "e": 2,
+      "p": 1,
+      "ultimos": [
+       "G",
+       "G",
+       "P",
+       "G",
+       "E"
+      ],
+      "zona": "",
+      "gf": 63,
+      "gc": 22
+     },
+     {
+      "pos": 3,
+      "equipo": "C.D. CAYON \"B\"",
+      "pts": 29,
+      "pj": 13,
+      "g": 9,
+      "e": 2,
+      "p": 2,
+      "ultimos": [
+       "G",
+       "G",
+       "G",
+       "G",
+       "E"
+      ],
+      "zona": "",
+      "gf": 40,
+      "gc": 11
+     },
+     {
+      "pos": 4,
+      "equipo": "POLANCO C.F. \"C\"",
+      "pts": 23,
+      "pj": 12,
+      "g": 7,
+      "e": 2,
+      "p": 3,
+      "ultimos": [
+       "G",
+       "P",
+       "G",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 41,
+      "gc": 34
+     },
+     {
+      "pos": 5,
+      "equipo": "C.D. MARINA SPORT \"C\"",
+      "pts": 22,
+      "pj": 12,
+      "g": 6,
+      "e": 4,
+      "p": 2,
+      "ultimos": [
+       "E",
+       "G",
+       "E",
+       "G",
+       "P"
+      ],
+      "zona": "",
+      "gf": 52,
+      "gc": 28
+     },
+     {
+      "pos": 6,
+      "equipo": "C.D. BEZANA \"B\"",
+      "pts": 22,
+      "pj": 12,
+      "g": 7,
+      "e": 1,
+      "p": 4,
+      "ultimos": [
+       "G",
+       "P",
+       "G",
+       "E",
+       "P"
+      ],
+      "zona": "",
+      "gf": 40,
+      "gc": 23
+     },
+     {
+      "pos": 7,
+      "equipo": "C.D. NAVAL \"B\"",
+      "pts": 21,
+      "pj": 12,
+      "g": 7,
+      "e": 0,
+      "p": 5,
+      "ultimos": [
+       "P",
+       "G",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 40,
+      "gc": 32
+     },
+     {
+      "pos": 8,
+      "equipo": "C.D.E. TORANZO ALTO PAS",
+      "pts": 21,
+      "pj": 12,
+      "g": 7,
+      "e": 0,
+      "p": 5,
+      "ultimos": [
+       "G",
+       "P",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 29,
+      "gc": 27
+     },
+     {
+      "pos": 9,
+      "equipo": "C.D.E. RAYO SANTA CRUZ",
+      "pts": 16,
+      "pj": 12,
+      "g": 5,
+      "e": 1,
+      "p": 6,
+      "ultimos": [
+       "G",
+       "G",
+       "E",
+       "G",
+       "P"
+      ],
+      "zona": "",
+      "gf": 28,
+      "gc": 23
+     },
+     {
+      "pos": 10,
+      "equipo": "AYRON CLUB \"B\"",
+      "pts": 14,
+      "pj": 12,
+      "g": 4,
+      "e": 2,
+      "p": 6,
+      "ultimos": [
+       "E",
+       "P",
+       "P",
+       "G",
+       "P"
+      ],
+      "zona": "",
+      "gf": 22,
+      "gc": 21
+     },
+     {
+      "pos": 11,
+      "equipo": "S.D. TEXTIL ESCUDO \"A\"",
+      "pts": 12,
+      "pj": 12,
+      "g": 3,
+      "e": 3,
+      "p": 6,
+      "ultimos": [
+       "P",
+       "G",
+       "P",
+       "P",
+       "E"
+      ],
+      "zona": "",
+      "gf": 24,
+      "gc": 30
+     },
+     {
+      "pos": 12,
+      "equipo": "C.F. VIMENOR \"B\"",
+      "pts": 9,
+      "pj": 12,
+      "g": 2,
+      "e": 3,
+      "p": 7,
+      "ultimos": [
+       "P",
+       "G",
+       "P",
+       "E",
+       "P"
+      ],
+      "zona": "",
+      "gf": 17,
+      "gc": 32
+     },
+     {
+      "pos": 13,
+      "equipo": "S.D. SAN MARTIN DE LA ARENA \"B\"",
+      "pts": 9,
+      "pj": 12,
+      "g": 2,
+      "e": 3,
+      "p": 7,
+      "ultimos": [
+       "P",
+       "P",
+       "P",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 12,
+      "gc": 32
+     },
+     {
+      "pos": 14,
+      "equipo": "C.D.E. ATCO. MINEROS \"C\"",
+      "pts": 5,
+      "pj": 12,
+      "g": 1,
+      "e": 2,
+      "p": 9,
+      "ultimos": [
+       "G",
+       "P",
+       "P",
+       "P",
+       "E"
+      ],
+      "zona": "",
+      "gf": 14,
+      "gc": 57
+     },
+     {
+      "pos": 15,
+      "equipo": "C.D.E.DEL PISUEÑA",
+      "pts": 4,
+      "pj": 12,
+      "g": 1,
+      "e": 1,
+      "p": 10,
+      "ultimos": [
+       "P",
+       "P",
+       "P",
+       "P",
+       "P"
+      ],
+      "zona": "",
+      "gf": 14,
+      "gc": 56
+     },
+     {
+      "pos": 16,
+      "equipo": "E.D.M. CARTES \"B\"",
+      "pts": 3,
+      "pj": 12,
+      "g": 1,
+      "e": 0,
+      "p": 11,
+      "ultimos": [
+       "P",
+       "P",
+       "P",
+       "P",
+       "P"
+      ],
+      "zona": "",
+      "gf": 31,
+      "gc": 88
+     }
+    ],
+    "ascensos": null,
+    "descensos": null
+   }
+  },
+  "6505356": {
+   "posicion": 8,
+   "puntos": 16,
+   "jugados": 13,
+   "partidos": [
+    {
+     "j": 1,
+     "local": "E.F. SANTANDER \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-09-19",
+     "hora": "17:00",
+     "gl": 2,
+     "gv": 3
+    },
+    {
+     "j": 2,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "REAL RACING CLUB SAD \"A\"",
+     "casa": true,
+     "fecha": "2026-09-27",
+     "hora": "12:00",
+     "gl": 0,
+     "gv": 9
+    },
+    {
+     "j": 3,
+     "local": "C.D. COLINDRES",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-10-04",
+     "hora": "10:45",
+     "gl": 4,
+     "gv": 3
+    },
+    {
+     "j": 4,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "VELARDE C.F. \"A\"",
+     "casa": true,
+     "fecha": "2026-10-10",
+     "hora": "10:15",
+     "gl": 0,
+     "gv": 2
+    },
+    {
+     "j": 5,
+     "local": "E.D.M. CAYON \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-10-17",
+     "hora": "10:15",
+     "gl": 0,
+     "gv": 1
+    },
+    {
+     "j": 6,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. AMISTAD SNIACE \"A\"",
+     "casa": true,
+     "fecha": "2026-10-25",
+     "hora": "12:00",
+     "gl": 0,
+     "gv": 2
+    },
+    {
+     "j": 7,
+     "local": "C.D. LAREDO \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-10-31",
+     "hora": "13:00",
+     "gl": 1,
+     "gv": 0
+    },
+    {
+     "j": 8,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. MONTE \"A\"",
+     "casa": true,
+     "fecha": "2026-11-07",
+     "hora": "12:00",
+     "gl": 6,
+     "gv": 1
+    },
+    {
+     "j": 9,
+     "local": "S.D. SOLARES-MEDIO CUDEYO \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-11-14",
+     "hora": "09:15",
+     "gl": 2,
+     "gv": 0
+    },
+    {
+     "j": 10,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "U.D. SAMANO \"A\"",
+     "casa": true,
+     "fecha": "2026-11-21",
+     "hora": "16:00",
+     "gl": 6,
+     "gv": 1
+    },
+    {
+     "j": 11,
+     "local": "R.S. GIMNASTICA \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-11-28",
+     "hora": "12:30",
+     "gl": 1,
+     "gv": 1
+    },
+    {
+     "j": 12,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "CLUB BANSANDER \"A\"",
+     "casa": true,
+     "fecha": "2026-12-05",
+     "hora": "10:30",
+     "gl": 1,
+     "gv": 3
+    },
+    {
+     "j": 13,
+     "local": "C.D. BEZANA \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-12-12",
+     "hora": "12:45",
+     "gl": 1,
+     "gv": 2
+    },
+    {
+     "j": 14,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "S.D. TEXTIL ESCUDO \"A\"",
+     "casa": true,
+     "fecha": "2027-01-02",
+     "hora": "12:00"
+    },
+    {
+     "j": 15,
+     "local": "C.AT. PERINES \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-01-10"
+    },
+    {
+     "j": 16,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "E.F. SANTANDER \"A\"",
+     "casa": true,
+     "fecha": "2027-01-17"
+    },
+    {
+     "j": 17,
+     "local": "REAL RACING CLUB SAD \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-01-24"
+    },
+    {
+     "j": 18,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. COLINDRES",
+     "casa": true,
+     "fecha": "2027-01-31"
+    },
+    {
+     "j": 19,
+     "local": "VELARDE C.F. \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-02-07"
+    },
+    {
+     "j": 20,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "E.D.M. CAYON \"A\"",
+     "casa": true,
+     "fecha": "2027-02-21"
+    },
+    {
+     "j": 21,
+     "local": "C.D. AMISTAD SNIACE \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-02-28"
+    },
+    {
+     "j": 22,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. LAREDO \"A\"",
+     "casa": true,
+     "fecha": "2027-03-07"
+    },
+    {
+     "j": 23,
+     "local": "C.D. MONTE \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-03-14"
+    },
+    {
+     "j": 24,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "S.D. SOLARES-MEDIO CUDEYO \"A\"",
+     "casa": true,
+     "fecha": "2027-03-21"
+    },
+    {
+     "j": 25,
+     "local": "U.D. SAMANO \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-04-04"
+    },
+    {
+     "j": 26,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "R.S. GIMNASTICA \"A\"",
+     "casa": true,
+     "fecha": "2027-04-11"
+    },
+    {
+     "j": 27,
+     "local": "CLUB BANSANDER \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-04-18"
+    },
+    {
+     "j": 28,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. BEZANA \"A\"",
+     "casa": true,
+     "fecha": "2027-04-25"
+    },
+    {
+     "j": 29,
+     "local": "S.D. TEXTIL ESCUDO \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-05-02"
+    },
+    {
+     "j": 30,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.AT. PERINES \"A\"",
+     "casa": true,
+     "fecha": "2027-05-09"
+    }
+   ],
+   "visto_ficha": "2026-12-27T09:22:14+01:00",
+   "visto_clasificacion": "2026-12-27T09:22:24+01:00",
+   "clasificacion": {
+    "filas": [
+     {
+      "pos": 1,
+      "equipo": "REAL RACING CLUB SAD \"A\"",
+      "pts": 42,
+      "pj": 14,
+      "g": 14,
+      "e": 0,
+      "p": 0,
+      "ultimos": [
+       "G",
+       "G",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 103,
+      "gc": 1
+     },
+     {
+      "pos": 2,
+      "equipo": "CLUB BANSANDER \"A\"",
+      "pts": 34,
+      "pj": 13,
+      "g": 11,
+      "e": 1,
+      "p": 1,
+      "ultimos": [
+       "E",
+       "G",
+       "G",
+       "G",
+       "P"
+      ],
+      "zona": "",
+      "gf": 46,
+      "gc": 5
+     },
+     {
+      "pos": 3,
+      "equipo": "C.D. AMISTAD SNIACE \"A\"",
+      "pts": 34,
+      "pj": 14,
+      "g": 11,
+      "e": 1,
+      "p": 2,
+      "ultimos": [
+       "E",
+       "G",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 42,
+      "gc": 13
+     },
+     {
+      "pos": 4,
+      "equipo": "VELARDE C.F. \"A\"",
+      "pts": 29,
+      "pj": 13,
+      "g": 9,
+      "e": 2,
+      "p": 2,
+      "ultimos": [
+       "P",
+       "G",
+       "G",
+       "G",
+       "E"
+      ],
+      "zona": "",
+      "gf": 31,
+      "gc": 14
+     },
+     {
+      "pos": 5,
+      "equipo": "S.D. SOLARES-MEDIO CUDEYO \"A\"",
+      "pts": 26,
+      "pj": 14,
+      "g": 8,
+      "e": 2,
+      "p": 4,
+      "ultimos": [
+       "P",
+       "G",
+       "P",
+       "E",
+       "P"
+      ],
+      "zona": "",
+      "gf": 21,
+      "gc": 18
+     },
+     {
+      "pos": 6,
+      "equipo": "C.AT. PERINES \"A\"",
+      "pts": 19,
+      "pj": 13,
+      "g": 5,
+      "e": 4,
+      "p": 4,
+      "ultimos": [
+       "G",
+       "G",
+       "P",
+       "G",
+       "E"
+      ],
+      "zona": "",
+      "gf": 21,
+      "gc": 25
+     },
+     {
+      "pos": 7,
+      "equipo": "C.D. BEZANA \"A\"",
+      "pts": 17,
+      "pj": 14,
+      "g": 5,
+      "e": 2,
+      "p": 7,
+      "ultimos": [
+       "G",
+       "P",
+       "P",
+       "P",
+       "P"
+      ],
+      "zona": "",
+      "gf": 22,
+      "gc": 29
+     },
+     {
+      "pos": 8,
+      "equipo": "AYRON CLUB \"A\"",
+      "pts": 16,
+      "pj": 13,
+      "g": 5,
+      "e": 1,
+      "p": 7,
+      "ultimos": [
+       "P",
+       "G",
+       "E",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 23,
+      "gc": 29
+     },
+     {
+      "pos": 9,
+      "equipo": "R.S. GIMNASTICA \"A\"",
+      "pts": 16,
+      "pj": 13,
+      "g": 5,
+      "e": 1,
+      "p": 7,
+      "ultimos": [
+       "G",
+       "P",
+       "E",
+       "P",
+       "P"
+      ],
+      "zona": "",
+      "gf": 23,
+      "gc": 32
+     },
+     {
+      "pos": 10,
+      "equipo": "E.D.M. CAYON \"A\"",
+      "pts": 15,
+      "pj": 13,
+      "g": 4,
+      "e": 3,
+      "p": 6,
+      "ultimos": [
+       "G",
+       "E",
+       "G",
+       "G",
+       "E"
+      ],
+      "zona": "",
+      "gf": 13,
+      "gc": 28
+     },
+     {
+      "pos": 11,
+      "equipo": "C.D. COLINDRES",
+      "pts": 15,
+      "pj": 13,
+      "g": 4,
+      "e": 3,
+      "p": 6,
+      "ultimos": [
+       "E",
+       "P",
+       "P",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 14,
+      "gc": 35
+     },
+     {
+      "pos": 12,
+      "equipo": "S.D. TEXTIL ESCUDO \"A\"",
+      "pts": 14,
+      "pj": 13,
+      "g": 4,
+      "e": 2,
+      "p": 7,
+      "ultimos": [
+       "P",
+       "P",
+       "G",
+       "G",
+       "E"
+      ],
+      "zona": "",
+      "gf": 16,
+      "gc": 36
+     },
+     {
+      "pos": 13,
+      "equipo": "E.F. SANTANDER \"A\"",
+      "pts": 7,
+      "pj": 13,
+      "g": 2,
+      "e": 1,
+      "p": 10,
+      "ultimos": [
+       "P",
+       "P",
+       "P",
+       "P",
+       "G"
+      ],
+      "zona": "desc",
+      "gf": 24,
+      "gc": 38
+     },
+     {
+      "pos": 14,
+      "equipo": "C.D. MONTE \"A\"",
+      "pts": 7,
+      "pj": 13,
+      "g": 2,
+      "e": 1,
+      "p": 10,
+      "ultimos": [
+       "P",
+       "G",
+       "P",
+       "P",
+       "P"
+      ],
+      "zona": "desc",
+      "gf": 6,
+      "gc": 30
+     },
+     {
+      "pos": 15,
+      "equipo": "U.D. SAMANO \"A\"",
+      "pts": 6,
+      "pj": 13,
+      "g": 1,
+      "e": 3,
+      "p": 9,
+      "ultimos": [
+       "P",
+       "P",
+       "P",
+       "P",
+       "E"
+      ],
+      "zona": "desc",
+      "gf": 12,
+      "gc": 38
+     },
+     {
+      "pos": 16,
+      "equipo": "C.D. LAREDO \"A\"",
+      "pts": 6,
+      "pj": 13,
+      "g": 1,
+      "e": 3,
+      "p": 9,
+      "ultimos": [
+       "E",
+       "P",
+       "P",
+       "P",
+       "P"
+      ],
+      "zona": "desc",
+      "gf": 4,
+      "gc": 50
+     }
+    ],
+    "ascensos": null,
+    "descensos": null
+   }
+  },
+  "22098580": {
+   "posicion": 11,
+   "puntos": 15,
+   "jugados": 13,
+   "partidos": [
+    {
+     "j": 1,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D. MARINA SPORT \"A\"",
+     "casa": true,
+     "fecha": "2026-09-19",
+     "hora": "10:15",
+     "gl": 0,
+     "gv": 5
+    },
+    {
+     "j": 2,
+     "local": "C.F. VIMENOR \"A\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2026-09-27",
+     "hora": "09:30",
+     "gl": 0,
+     "gv": 2
+    },
+    {
+     "j": 3,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D. NAVAL \"A\"",
+     "casa": true,
+     "fecha": "2026-10-03",
+     "hora": "10:15",
+     "gl": 1,
+     "gv": 1
+    },
+    {
+     "j": 4,
+     "local": "C.D. CALASANZ \"A\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2026-10-11",
+     "hora": "12:00",
+     "gl": 0,
+     "gv": 5
+    },
+    {
+     "j": 5,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D. AMISTAD SNIACE \"B\"",
+     "casa": true,
+     "fecha": "2026-10-17",
+     "hora": "09:45",
+     "gl": 0,
+     "gv": 2
+    },
+    {
+     "j": 6,
+     "local": "C.D.E. ATCO. MINEROS \"A\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2026-10-24",
+     "hora": "15:00",
+     "gl": 0,
+     "gv": 0
+    },
+    {
+     "j": 7,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.AT. PERINES \"B\"",
+     "casa": true,
+     "fecha": "2026-10-31",
+     "hora": "12:00",
+     "gl": 0,
+     "gv": 0
+    },
+    {
+     "j": 8,
+     "local": "POLANCO C.F. \"A\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2026-11-08",
+     "hora": "11:00",
+     "gl": 1,
+     "gv": 0
+    },
+    {
+     "j": 9,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "S.D. SAN MARTIN DE LA ARENA \"A\"",
+     "casa": true,
+     "fecha": "2026-11-14",
+     "hora": "12:00",
+     "gl": 0,
+     "gv": 0
+    },
+    {
+     "j": 10,
+     "local": "E.D.M. SAN VICENTE \"A\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2026-11-21",
+     "hora": "10:30",
+     "gl": 1,
+     "gv": 6
+    },
+    {
+     "j": 11,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "R.S. GIMNASTICA \"B\"",
+     "casa": true,
+     "fecha": "2026-11-28",
+     "hora": "10:15",
+     "gl": 1,
+     "gv": 1
+    },
+    {
+     "j": 12,
+     "local": "C.D. TROPEZON \"A\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2026-12-06",
+     "hora": "10:00",
+     "gl": 2,
+     "gv": 0
+    },
+    {
+     "j": 13,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D. BEZANA \"B\"",
+     "casa": true,
+     "fecha": "2026-12-12",
+     "hora": "10:15",
+     "gl": 0,
+     "gv": 0
+    },
+    {
+     "j": 14,
+     "local": "S.D. TEXTIL ESCUDO \"B\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-01-02",
+     "hora": "13:00"
+    },
+    {
+     "j": 15,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D. CASTROVERDE \"A\"",
+     "casa": true,
+     "fecha": "2027-01-10"
+    },
+    {
+     "j": 16,
+     "local": "C.D. MARINA SPORT \"A\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-01-17"
+    },
+    {
+     "j": 17,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.F. VIMENOR \"A\"",
+     "casa": true,
+     "fecha": "2027-01-24"
+    },
+    {
+     "j": 18,
+     "local": "C.D. NAVAL \"A\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-01-31"
+    },
+    {
+     "j": 19,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D. CALASANZ \"A\"",
+     "casa": true,
+     "fecha": "2027-02-07"
+    },
+    {
+     "j": 20,
+     "local": "C.D. AMISTAD SNIACE \"B\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-02-21"
+    },
+    {
+     "j": 21,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D.E. ATCO. MINEROS \"A\"",
+     "casa": true,
+     "fecha": "2027-02-28"
+    },
+    {
+     "j": 22,
+     "local": "C.AT. PERINES \"B\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-03-07"
+    },
+    {
+     "j": 23,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "POLANCO C.F. \"A\"",
+     "casa": true,
+     "fecha": "2027-03-14"
+    },
+    {
+     "j": 24,
+     "local": "S.D. SAN MARTIN DE LA ARENA \"A\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-03-21"
+    },
+    {
+     "j": 25,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "E.D.M. SAN VICENTE \"A\"",
+     "casa": true,
+     "fecha": "2027-04-04"
+    },
+    {
+     "j": 26,
+     "local": "R.S. GIMNASTICA \"B\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-04-11"
+    },
+    {
+     "j": 27,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "C.D. TROPEZON \"A\"",
+     "casa": true,
+     "fecha": "2027-04-18"
+    },
+    {
+     "j": 28,
+     "local": "C.D. BEZANA \"B\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-04-25"
+    },
+    {
+     "j": 29,
+     "local": "AYRON CLUB \"B\"",
+     "visitante": "S.D. TEXTIL ESCUDO \"B\"",
+     "casa": true,
+     "fecha": "2027-05-02"
+    },
+    {
+     "j": 30,
+     "local": "C.D. CASTROVERDE \"A\"",
+     "visitante": "AYRON CLUB \"B\"",
+     "casa": false,
+     "fecha": "2027-05-09"
+    }
+   ],
+   "visto_ficha": "2026-12-27T09:22:33+01:00",
+   "visto_clasificacion": "2026-12-27T09:22:43+01:00",
+   "clasificacion": {
+    "filas": [
+     {
+      "pos": 1,
+      "equipo": "C.D. AMISTAD SNIACE \"B\"",
+      "pts": 37,
+      "pj": 13,
+      "g": 12,
+      "e": 1,
+      "p": 0,
+      "ultimos": [
+       "G",
+       "G",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "asc",
+      "gf": 56,
+      "gc": 12
+     },
+     {
+      "pos": 2,
+      "equipo": "C.D. MARINA SPORT \"A\"",
+      "pts": 36,
+      "pj": 13,
+      "g": 12,
+      "e": 0,
+      "p": 1,
+      "ultimos": [
+       "G",
+       "G",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "asc",
+      "gf": 88,
+      "gc": 10
+     },
+     {
+      "pos": 3,
+      "equipo": "R.S. GIMNASTICA \"B\"",
+      "pts": 26,
+      "pj": 13,
+      "g": 8,
+      "e": 2,
+      "p": 3,
+      "ultimos": [
+       "E",
+       "G",
+       "E",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 50,
+      "gc": 19
+     },
+     {
+      "pos": 4,
+      "equipo": "C.D. BEZANA \"B\"",
+      "pts": 26,
+      "pj": 13,
+      "g": 7,
+      "e": 5,
+      "p": 1,
+      "ultimos": [
+       "E",
+       "G",
+       "G",
+       "G",
+       "E"
+      ],
+      "zona": "",
+      "gf": 38,
+      "gc": 13
+     },
+     {
+      "pos": 5,
+      "equipo": "S.D. SAN MARTIN DE LA ARENA \"A\"",
+      "pts": 25,
+      "pj": 13,
+      "g": 8,
+      "e": 1,
+      "p": 4,
+      "ultimos": [
+       "E",
+       "P",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 40,
+      "gc": 19
+     },
+     {
+      "pos": 6,
+      "equipo": "C.AT. PERINES \"B\"",
+      "pts": 24,
+      "pj": 13,
+      "g": 7,
+      "e": 3,
+      "p": 3,
+      "ultimos": [
+       "E",
+       "G",
+       "G",
+       "P",
+       "P"
+      ],
+      "zona": "",
+      "gf": 35,
+      "gc": 22
+     },
+     {
+      "pos": 7,
+      "equipo": "C.D. NAVAL \"A\"",
+      "pts": 21,
+      "pj": 13,
+      "g": 6,
+      "e": 3,
+      "p": 4,
+      "ultimos": [
+       "G",
+       "P",
+       "G",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 38,
+      "gc": 20
+     },
+     {
+      "pos": 8,
+      "equipo": "C.D. TROPEZON \"A\"",
+      "pts": 21,
+      "pj": 13,
+      "g": 7,
+      "e": 0,
+      "p": 6,
+      "ultimos": [
+       "G",
+       "P",
+       "G",
+       "G",
+       "P"
+      ],
+      "zona": "",
+      "gf": 34,
+      "gc": 36
+     },
+     {
+      "pos": 9,
+      "equipo": "C.D.E. ATCO. MINEROS \"A\"",
+      "pts": 20,
+      "pj": 13,
+      "g": 6,
+      "e": 2,
+      "p": 5,
+      "ultimos": [
+       "P",
+       "G",
+       "P",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 35,
+      "gc": 26
+     },
+     {
+      "pos": 10,
+      "equipo": "POLANCO C.F. \"A\"",
+      "pts": 16,
+      "pj": 13,
+      "g": 5,
+      "e": 1,
+      "p": 7,
+      "ultimos": [
+       "P",
+       "G",
+       "P",
+       "E",
+       "P"
+      ],
+      "zona": "",
+      "gf": 30,
+      "gc": 41
+     },
+     {
+      "pos": 11,
+      "equipo": "AYRON CLUB \"B\"",
+      "pts": 15,
+      "pj": 13,
+      "g": 3,
+      "e": 6,
+      "p": 4,
+      "ultimos": [
+       "E",
+       "G",
+       "E",
+       "P",
+       "E"
+      ],
+      "zona": "",
+      "gf": 15,
+      "gc": 13
+     },
+     {
+      "pos": 12,
+      "equipo": "C.D. CALASANZ \"A\"",
+      "pts": 11,
+      "pj": 13,
+      "g": 3,
+      "e": 2,
+      "p": 8,
+      "ultimos": [
+       "P",
+       "P",
+       "P",
+       "E",
+       "P"
+      ],
+      "zona": "",
+      "gf": 23,
+      "gc": 32
+     },
+     {
+      "pos": 13,
+      "equipo": "C.F. VIMENOR \"A\"",
+      "pts": 10,
+      "pj": 13,
+      "g": 3,
+      "e": 1,
+      "p": 9,
+      "ultimos": [
+       "E",
+       "P",
+       "P",
+       "G",
+       "P"
+      ],
+      "zona": "desc",
+      "gf": 19,
+      "gc": 45
+     },
+     {
+      "pos": 14,
+      "equipo": "E.D.M. SAN VICENTE \"A\"",
+      "pts": 6,
+      "pj": 13,
+      "g": 2,
+      "e": 0,
+      "p": 11,
+      "ultimos": [
+       "G",
+       "P",
+       "P",
+       "P",
+       "P"
+      ],
+      "zona": "desc",
+      "gf": 8,
+      "gc": 74
+     },
+     {
+      "pos": 15,
+      "equipo": "S.D. TEXTIL ESCUDO \"B\"",
+      "pts": 4,
+      "pj": 13,
+      "g": 1,
+      "e": 1,
+      "p": 11,
+      "ultimos": [
+       "P",
+       "P",
+       "P",
+       "P",
+       "G"
+      ],
+      "zona": "desc",
+      "gf": 9,
+      "gc": 31
+     },
+     {
+      "pos": 16,
+      "equipo": "C.D. CASTROVERDE \"A\"",
+      "pts": 0,
+      "pj": 13,
+      "g": 0,
+      "e": 0,
+      "p": 13,
+      "ultimos": [
+       "P",
+       "P",
+       "P",
+       "P",
+       "P"
+      ],
+      "zona": "desc",
+      "gf": 5,
+      "gc": 110
+     }
+    ],
+    "ascensos": null,
+    "descensos": null
+   }
+  },
   "6505357": {},
   "6211968": {},
   "6211972": {},
