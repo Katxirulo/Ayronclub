@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ayron Club · Todos los equipos</title>
+<meta name="description" content="Partidos, resultados, goleadores y clasificaciones de todos los equipos del Ayron Club.">
+<meta name="theme-color" content="#1B3C8C">
+<style>
+:root{
+  --azul:#1B3C8C; --azul-osc:#122a66; --grana:#A6192E; --fondo:#F2F3F7; --panel:#fff; --tinta:#16181D; --suave:#6B7180;
+  --linea:#E3E5EB; --v:#2DB45A; --e:#9A9FAA; --d:#E5483C; --vivo:#E5483C; --acta:#E8A21A;
+  --texto:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:16px/1.4 var(--texto)}
+button,select{font:inherit;color:inherit}
+header{background:linear-gradient(135deg,var(--azul) 0%,var(--azul) 55%,var(--grana) 55%,var(--grana) 100%);color:#fff;padding:22px 16px 26px}
+.cab{max-width:760px;margin:0 auto;display:flex;align-items:center;gap:14px}
+.cab img{width:62px;height:62px;object-fit:contain;background:#fff;border-radius:16px;padding:5px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+h1{margin:0;font-size:26px;letter-spacing:-.02em;line-height:1.1}
+.cab p{margin:3px 0 0;opacity:.85;font-size:13px}
+main{max-width:760px;margin:-14px auto 0;padding:0 12px 40px}
+.bloque{background:var(--panel);border-radius:20px;padding:16px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+h2{margin:0 0 10px;font-size:20px;letter-spacing:-.01em}
+.pestanas{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:#EEF0F5;border-radius:14px;padding:4px;margin-bottom:12px}
+.pestanas button{border:0;background:transparent;border-radius:11px;padding:9px 4px;font-weight:700;font-size:14px;cursor:pointer;color:var(--suave)}
+.pestanas button[aria-pressed=true]{background:var(--azul);color:#fff;box-shadow:0 2px 8px rgba(27,60,140,.35)}
+.filtros{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.filtros button{border:1px solid var(--linea);background:#fff;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600;cursor:pointer}
+.filtros button[aria-pressed=true]{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+.grupo-mod{margin:16px 2px 6px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--suave)}
+.grupo-mod:first-child{margin-top:0}
+.pj{border:1px solid var(--linea);border-radius:16px;padding:11px 12px;margin-bottom:8px}
+.pj-cat{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}
+.pj-cat b{font-size:14px}
+.pj-cat span{font-size:12px;color:var(--suave);white-space:nowrap}
+.pj-meta{font-size:12.5px;color:var(--suave);display:flex;flex-wrap:wrap;gap:3px 8px;margin-bottom:8px}
+.pj-meta b{color:var(--tinta);font-weight:600}
+.cruce{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
+.eq{display:flex;align-items:center;gap:7px;min-width:0;font-size:14px;line-height:1.2}
+.eq.vis{justify-content:flex-end;text-align:right}
+.eq img{width:26px;height:26px;object-fit:contain;flex:none}
+.eq.nuestro{font-weight:800;color:var(--azul)}
+.res{min-width:66px;text-align:center;border-radius:12px;padding:5px 9px;font-weight:800;font-size:19px;background:#EEF0F5;color:var(--suave);border:0}
+button.res{background:var(--tinta);color:#fff;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:4px}
+button.res .flecha{font-size:11px;opacity:.75;transition:transform .2s}
+button.res[aria-expanded=true] .flecha{transform:rotate(180deg)}
+.res.G{background:var(--v)}.res.E{background:var(--e)}.res.P{background:var(--d)}
+.res.vivo{background:var(--vivo);color:#fff;font-size:14px}
+.res.acta{background:var(--acta);color:#fff;font-size:14px}
+.tag{display:inline-block;font-size:11px;font-weight:800;border-radius:6px;padding:1px 6px;color:#fff}
+.tag.final{background:var(--v)}.tag.vivo{background:var(--vivo)}.tag.acta{background:var(--acta)}.tag.apl{background:#7A7F8C}
+.goles{margin-top:9px;border-top:1px dashed var(--linea);padding-top:8px;font-size:13px}
+.goles ol{list-style:none;margin:0;padding:0;display:grid;gap:3px}
+.goles li{display:grid;grid-template-columns:1fr 64px 1fr;align-items:center;gap:6px}
+.goles li .n{line-height:1.2}
+.goles li.L .n{text-align:right}
+.goles .m{text-align:center;color:var(--suave);font-size:12px}
+.goles .m b{display:inline-block;margin-left:3px;background:var(--tinta);color:#fff;border-radius:5px;padding:0 4px;font-size:11px}
+.goles small{color:var(--suave)}
+.nada{color:var(--suave);font-size:13px;margin:4px 0}
+.sin{font-size:13px;color:var(--suave)}
+.nota-apl{font-size:12px;color:var(--suave);margin-top:6px}
+select#sel-clas{width:100%;border:1px solid var(--linea);border-radius:12px;padding:10px 12px;background:#fff;font-weight:700;margin-bottom:10px}
+.resumen{display:flex;gap:8px;margin-bottom:10px}
+.resumen div{flex:1;background:#EEF0F5;border-radius:12px;padding:8px 10px}
+.resumen small{display:block;color:var(--suave);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.resumen b{font-size:22px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{font-size:11px;color:var(--suave);font-weight:800;text-transform:uppercase;letter-spacing:.04em;padding:6px 4px;text-align:center;border-bottom:1px solid var(--linea)}
+td{padding:7px 4px;text-align:center;border-bottom:1px solid var(--linea)}
+td.izq,th.izq{text-align:left}
+tr.nuestro td{background:#E8EDF8;font-weight:800;color:var(--azul)}
+.pos{display:inline-flex;width:24px;height:24px;border-radius:7px;align-items:center;justify-content:center;font-weight:800}
+.pos.asc{background:var(--v);color:#fff}.pos.desc{background:var(--d);color:#fff}
+.ult{display:inline-flex;gap:2px}
+.ult i{width:7px;height:7px;border-radius:50%;display:inline-block}
+.ult .G{background:var(--v)}.ult .E{background:var(--e)}.ult .P{background:var(--d)}
+.leyenda{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--suave);margin-top:8px}
+.leyenda i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+@media (max-width:520px){.ocultar-movil{display:none}.eq{font-size:13px}.eq img{width:22px;height:22px}.res{min-width:58px;font-size:17px}}
+footer{text-align:center;font-size:12px;color:var(--suave);padding:6px 0 20px}
+</style>
+</head>
+<body>
+<header>
+  <div class="cab">
+    <img src="https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg" alt="" onerror="this.style.display='none'">
+    <div>
+      <h1>Ayron Club</h1>
+      <p id="actualizado">Cargando…</p>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="bloque">
+    <h2>Partidos</h2>
+    <div class="pestanas" role="group" aria-label="Jornada">
+      <button type="button" data-vista="ant" aria-pressed="false">Anterior</button>
+      <button type="button" data-vista="act" aria-pressed="true">Actual</button>
+      <button type="button" data-vista="sig" aria-pressed="false">Próxima</button>
+    </div>
+    <div class="filtros" role="group" aria-label="Modalidad">
+      <button type="button" data-mod="" aria-pressed="true">Todos</button>
+      <button type="button" data-mod="F11" aria-pressed="false">Fútbol 11</button>
+      <button type="button" data-mod="F8" aria-pressed="false">Fútbol 8</button>
+      <button type="button" data-mod="Sala" aria-pressed="false">Sala</button>
+    </div>
+    <div id="lista"></div>
+  </section>
+
+  <section class="bloque">
+    <h2>Clasificaciones</h2>
+    <select id="sel-clas" aria-label="Elegir equipo"></select>
+    <div id="clas"></div>
+  </section>
+  <footer>Datos de la Real Federación Cántabra de Fútbol. Página no oficial.</footer>
+</main>
+
+<script>
+(async () => {
+  const MOD = { F11: 'Fútbol 11', F8: 'Fútbol 8', Sala: 'Fútbol sala' };
+  const DURACION = { F11: 100, F8: 60, Sala: 50 };
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().replace(/[“”']/g, '"').replace(/\s+/g, ' ').trim();
+  const fmtDia = new Intl.DateTimeFormat('es', { weekday: 'short', day: 'numeric', month: 'short' });
+  const fecha = (iso) => iso ? fmtDia.format(new Date(iso + 'T12:00:00')) : '';
+  const titulo = (s) => s.toLowerCase().replace(/(^|[\s.\-"(])(\p{L})/gu, (m, a, b) => a + b.toUpperCase());
+  const bonito = (n) => { const [ap, no] = String(n).split(','); return titulo(no ? no.trim() + ' ' + ap.trim().split(' ')[0] : ap.trim()); };
+  const equipoBonito = (n) => titulo(n).replace(/"(\p{L})"/u, (m, l) => '"' + l.toUpperCase() + '"');
+
+  let datos;
+  try {
+    datos = await (await fetch('data/club.json?v=' + Date.now(), { cache: 'no-store' })).json();
+  } catch (e) {
+    document.getElementById('lista').innerHTML = '<p class="nada">Aún no hay datos. Vuelve en unos minutos.</p>';
+    document.getElementById('actualizado').textContent = '';
+    return;
+  }
+  const club = datos.club.sort((a, b) => a.orden - b.orden);
+  const upd = new Date(datos.actualizado);
+  const mins = Math.round((Date.now() - upd) / 60000);
+  document.getElementById('actualizado').textContent = `${club.length} equipos · actualizado ${mins < 2 ? 'ahora mismo' : mins < 60 ? 'hace ' + mins + ' min' : 'el ' + upd.toLocaleString('es', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}`;
+
+  const inicio = (p) => p.fecha ? new Date(p.fecha + 'T' + (p.hora || '12:00') + ':00') : null;
+  const lunes = (() => { const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return d; })();
+  const marcador = (p) => p.gl != null ? [p.gl, p.gv] : p.gl_acta != null ? [p.gl_acta, p.gv_acta] : null;
+
+  function estado(p, eq) {
+    if (marcador(p)) return 'final';
+    if (p.estado === 'aplazado') return 'aplazado';
+    const i = inicio(p);
+    if (!i || !p.hora) return '';
+    const fin = new Date(i.getTime() + (DURACION[eq.modalidad] || 90) * 60000);
+    const ahora = new Date();
+    if (ahora >= i && ahora < fin) return 'vivo';
+    if (ahora >= fin) return 'acta';
+    return '';
+  }
+
+  // Para cada equipo: partido actual (el primero desde el lunes de esta semana), el anterior y el siguiente
+  function elegir(eq, vista) {
+    const ps = ((datos.equipos[eq.codigo_equipo] || {}).partidos || []).filter((p) => p.fecha)
+      .sort((a, b) => inicio(a) - inicio(b));
+    let k = ps.findIndex((p) => new Date(p.fecha + 'T23:59:00') >= lunes && !(p.estado === 'aplazado' && !p.hora && new Date(p.fecha + 'T23:59:00') < new Date()));
+    if (k < 0) k = ps.length;
+    const idx = vista === 'act' ? k : vista === 'ant' ? k - 1 : k + 1;
+    return ps[idx] || null;
+  }
+
+  function htmlGoles(p) {
+    if (!p.goles) return '<p class="nada">El acta aún no está disponible.</p>';
+    if (!p.goles.length) return '<p class="nada">Partido sin goles.</p>';
+    let l = 0, v = 0;
+    const gs = [...p.goles].sort((a, b) => (a.min ?? 999) - (b.min ?? 999));
+    return '<ol>' + gs.map((g) => {
+      if (g.lado === 'L') l++; else if (g.lado === 'V') v++;
+      const extra = g.tipo === 'penalti' ? ' <small>(pen.)</small>' : g.tipo === 'propia' ? ' <small>(p.p.)</small>' : '';
+      const n = `<span class="n">${esc(bonito(g.jugador))}${extra}</span>`;
+      const m = `<span class="m">${g.min != null ? g.min + "'" : ''}<b>${l}-${v}</b></span>`;
+      return g.lado === 'V' ? `<li class="V"><span></span>${m}${n}</li>` : `<li class="L">${n}${m}<span></span></li>`;
+    }).join('') + '</ol>';
+  }
+
+  let vista = 'act', mod = '';
+  function pintar() {
+    let html = '', modActual = null;
+    for (const eq of club) {
+      if (mod && eq.modalidad !== mod) continue;
+      if (eq.modalidad !== modActual) { modActual = eq.modalidad; html += `<div class="grupo-mod">${MOD[eq.modalidad] || ''}</div>`; }
+      const p = elegir(eq, vista);
+      const letra = (eq.equipo.match(/"(.)"/) || [])[1];
+      const cab = `<div class="pj-cat"><b>${esc(eq.categoria)}${letra ? ' · ' + letra : ''}</b>${p ? `<span>Jornada ${p.j}</span>` : ''}</div>`;
+      if (!p) { html += `<div class="pj">${cab}<p class="sin">${vista === 'ant' ? 'Aún no ha jugado.' : 'Sin partidos programados.'}</p></div>`; continue; }
+      const est = estado(p, eq), m = marcador(p);
+      const nuestroL = p.casa, res = m ? (m[0] === m[1] ? 'E' : (m[0] > m[1]) === p.casa ? 'G' : 'P') : '';
+      const meta = [
+        est === 'final' ? '<span class="tag final">Final</span>' : est === 'vivo' ? '<span class="tag vivo">En juego</span>' : est === 'acta' ? '<span class="tag acta">Pendiente de acta</span>' : est === 'aplazado' ? '<span class="tag apl">Aplazado</span>' : '',
+        p.fecha ? `<b>${esc(fecha(p.fecha))}</b>` : '',
+        p.hora ? `<b>${esc(p.hora)} h</b>` : (p.fecha && !m ? 'hora por confirmar' : ''),
+        p.campo ? esc(p.campo) : (p.casa ? 'Vargas' : '')
+      ].filter(Boolean).join('<span aria-hidden="true">·</span>');
+      const centro = m
+        ? `<button type="button" class="res ${res}" aria-expanded="false" title="Ver goleadores">${m[0]}–${m[1]}<span class="flecha" aria-hidden="true">▾</span></button>`
+        : est === 'vivo' ? '<span class="res vivo">· · ·</span>' : est === 'acta' ? '<span class="res acta">· · ·</span>' : '<span class="res">vs</span>';
+      const img = (u) => u ? `<img src="${esc(u)}" alt="" loading="lazy" onerror="this.remove()">` : '';
+      html += `<div class="pj">${cab}<div class="pj-meta">${meta}</div>
+        <div class="cruce"><div class="eq${nuestroL ? ' nuestro' : ''}">${img(p.escudo_local)}<span>${esc(equipoBonito(p.local))}</span></div>${centro}
+        <div class="eq vis${!nuestroL ? ' nuestro' : ''}"><span>${esc(equipoBonito(p.visitante))}</span>${img(p.escudo_visitante)}</div></div>
+        ${p.nota && est === 'aplazado' ? `<div class="nota-apl">${esc(p.nota)}</div>` : ''}
+        ${m ? `<div class="goles" hidden>${htmlGoles(p)}</div>` : ''}</div>`;
+    }
+    document.getElementById('lista').innerHTML = html || '<p class="nada">No hay equipos.</p>';
+  }
+
+  document.getElementById('lista').addEventListener('click', (ev) => {
+    const b = ev.target.closest('button.res');
+    if (!b) return;
+    const caja = b.closest('.pj').querySelector('.goles');
+    const abrir = b.getAttribute('aria-expanded') !== 'true';
+    b.setAttribute('aria-expanded', String(abrir));
+    caja.hidden = !abrir;
+  });
+  document.querySelectorAll('[data-vista]').forEach((b) => b.addEventListener('click', () => {
+    vista = b.dataset.vista;
+    document.querySelectorAll('[data-vista]').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+    pintar();
+  }));
+  document.querySelectorAll('[data-mod]').forEach((b) => b.addEventListener('click', () => {
+    mod = b.dataset.mod;
+    document.querySelectorAll('[data-mod]').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+    pintar();
+  }));
+
+  // Clasificaciones
+  const sel = document.getElementById('sel-clas');
+  sel.innerHTML = club.map((eq) => { const l = (eq.equipo.match(/"(.)"/) || [])[1]; return `<option value="${eq.codigo_equipo}">${esc(eq.categoria)}${l ? ' · ' + l : ''}</option>`; }).join('');
+  function pintarClas() {
+    const eq = club.find((e) => e.codigo_equipo === sel.value), d = datos.equipos[sel.value] || {}, c = d.clasificacion;
+    const caja = document.getElementById('clas');
+    if (!c) { caja.innerHTML = '<p class="nada">Clasificación aún no disponible.</p>'; return; }
+    const mia = c.filas.find((f) => norm(f.equipo) === norm(eq.equipo));
+    caja.innerHTML = (mia ? `<div class="resumen"><div><small>Posición</small><b>${mia.pos}º</b> <span class="sin">de ${c.filas.length}</span></div><div><small>Puntos</small><b>${mia.pts}</b> <span class="sin">${mia.pj} jugados</span></div></div>` : '') +
+      `<table><thead><tr><th>#</th><th class="izq">Equipo</th><th>Pts</th><th>PJ</th><th class="ocultar-movil">G</th><th class="ocultar-movil">E</th><th class="ocultar-movil">P</th><th>GF</th><th>GC</th><th class="ocultar-movil">Últimos</th></tr></thead><tbody>` +
+      c.filas.map((f) => `<tr class="${norm(f.equipo) === norm(eq.equipo) ? 'nuestro' : ''}"><td><span class="pos ${f.zona}">${f.pos}</span></td><td class="izq">${esc(equipoBonito(f.equipo))}</td><td><b>${f.pts}</b></td><td>${f.pj}</td>
+        <td class="ocultar-movil">${f.g}</td><td class="ocultar-movil">${f.e}</td><td class="ocultar-movil">${f.p}</td><td>${f.gf ?? ''}</td><td>${f.gc ?? ''}</td>
+        <td class="ocultar-movil"><span class="ult">${(f.ultimos || []).map((r) => `<i class="${r}" title="${r}"></i>`).join('')}</span></td></tr>`).join('') +
+      '</tbody></table>' +
+      `<div class="leyenda">${c.ascensos ? `<span><i style="background:var(--v)"></i>Ascienden ${c.ascensos}</span>` : ''}${c.descensos ? `<span><i style="background:var(--d)"></i>Descienden ${c.descensos}</span>` : ''}</div>`;
+  }
+  sel.addEventListener('change', pintarClas);
+
+  pintar();
+  pintarClas();
+})();
+</script>
+</body>
+</html>
