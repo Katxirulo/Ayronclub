@@ -364,6 +364,15 @@ def tareas(equipos, datos):
                     if hace(p.get("visto_jornada"), seconds=espera.total_seconds()):
                         t.append((3 if abs(dias) <= 1 else 20, f"jornada J{p['j']} {eq['categoria']}",
                                   lambda eq=eq, d=d, p=p: leer_jornada(eq, d, p)))
+        # 4) goleadores del último partido jugado (el que sale en «Anterior»/«Actual»), aunque sea antiguo
+        jugados = [p for p in partidos if p.get("gl") is not None]
+        if jugados:
+            p = max(jugados, key=lambda x: x["j"])
+            if not p.get("goles"):
+                if not p.get("acta") and hace(p.get("visto_jornada"), hours=6):
+                    t.append((25, f"jornada J{p['j']} {eq['categoria']}", lambda eq=eq, d=d, p=p: leer_jornada(eq, d, p)))
+                elif p.get("acta") and hace(p.get("visto_acta"), hours=2):
+                    t.append((24, f"acta J{p['j']} {eq['categoria']}", lambda eq=eq, p=p: leer_acta(eq, p)))
         if d.get("resultado_nuevo") and hace(d.get("visto_clasificacion"), minutes=20):
             t.append((4, f"clasificación (resultado nuevo) {eq['categoria']}", lambda eq=eq, d=d: leer_clasificacion(eq, d)))
         elif not d.get("clasificacion") or hace(d.get("visto_clasificacion"), hours=24):
