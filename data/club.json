@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T16:00:41+01:00",
+ "actualizado": "2026-12-27T16:05:12+01:00",
  "equipos": {
   "1180": {
    "posicion": 7,
@@ -154,7 +154,28 @@
      "fecha": "2026-12-12",
      "hora": "18:00",
      "gl": 1,
-     "gv": 1
+     "gv": 1,
+     "visto_jornada": "2026-12-27T16:04:03+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000699571_Shield_of_CF_Vimenor.png",
+     "campo": "Vargas",
+     "acta": "237913",
+     "visto_acta": "2026-12-27T16:04:13+01:00",
+     "goles": [
+      {
+       "min": 12,
+       "jugador": "LOPEZ LOPEZ, ALEJANDRO",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 71,
+       "jugador": "GARCIA LIAÑO, ALFONSO",
+       "lado": "V",
+       "tipo": "normal"
+      }
+     ],
+     "acta_ok": true
     },
     {
      "j": 16,
@@ -726,7 +747,40 @@
      "fecha": "2026-12-13",
      "hora": "10:00",
      "gl": 3,
-     "gv": 1
+     "gv": 1,
+     "visto_jornada": "2026-12-27T16:04:23+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000694008_ESCUDOVELARDE.jpg",
+     "campo": "Vargas",
+     "acta": "254047",
+     "visto_acta": "2026-12-27T16:04:33+01:00",
+     "goles": [
+      {
+       "min": 29,
+       "jugador": "BARCENA GOMEZ, JAVIER",
+       "lado": "V",
+       "tipo": "normal"
+      },
+      {
+       "min": 85,
+       "jugador": "ALVAREZ GUTIERREZ, PABLO",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 87,
+       "jugador": "ALVAREZ GUTIERREZ, PABLO",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 89,
+       "jugador": "RUIZ SAINZ, RUBEN",
+       "lado": "L",
+       "tipo": "normal"
+      }
+     ],
+     "acta_ok": true
     },
     {
      "j": 9,
@@ -1344,7 +1398,34 @@
      "fecha": "2026-12-17",
      "hora": "20:15",
      "gl": 3,
-     "gv": 0
+     "gv": 0,
+     "visto_jornada": "2026-12-27T16:04:43+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000714850_Primary__Colour_.png",
+     "campo": "Vargas",
+     "acta": "239439",
+     "visto_acta": "2026-12-27T16:04:53+01:00",
+     "goles": [
+      {
+       "min": 64,
+       "jugador": "TABORGA PEÑA, NIKO",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 67,
+       "jugador": "POLANCO SAIZ, ASIER",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 85,
+       "jugador": "VELASCO LASO, FRANCISCO",
+       "lado": "L",
+       "tipo": "normal"
+      }
+     ],
+     "acta_ok": true
     },
     {
      "j": 17,
@@ -1917,7 +1998,52 @@
      "fecha": "2026-12-12",
      "hora": "18:00",
      "gl": 4,
-     "gv": 2
+     "gv": 2,
+     "visto_jornada": "2026-12-27T16:05:03+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000743341_escudo_cd_bezana.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "campo": "Santa Cruz de Bezana",
+     "acta": "251674",
+     "visto_acta": "2026-12-27T16:05:12+01:00",
+     "goles": [
+      {
+       "min": 9,
+       "jugador": "SAN EMETERIO PONTON, MARCOS",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 24,
+       "jugador": "PINEY SAMPEDRO, MARTIN",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 39,
+       "jugador": "LARRAÑAGA OLAVARRIA, MIGUEL",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 54,
+       "jugador": "LIAÑO MANTECÓN, HUGO",
+       "lado": "V",
+       "tipo": "penalti"
+      },
+      {
+       "min": 75,
+       "jugador": "MARTIN MOREIRA, DANIEL",
+       "lado": "V",
+       "tipo": "normal"
+      },
+      {
+       "min": 78,
+       "jugador": "FERNANDEZ GARCIA, DAVID",
+       "lado": "L",
+       "tipo": "normal"
+      }
+     ],
+     "acta_ok": true
     },
     {
      "j": 10,
