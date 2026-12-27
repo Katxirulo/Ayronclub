@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T10:16:44+01:00",
+ "actualizado": "2026-12-27T10:31:56+01:00",
  "equipos": {
   "1180": {
    "posicion": 7,
@@ -1925,7 +1925,11 @@
      "visitante": "C.D. CERVANTES \"B\"",
      "casa": true,
      "fecha": "2027-01-03",
-     "hora": "15:30"
+     "hora": "15:30",
+     "visto_jornada": "2026-12-27T10:30:47+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000048_1072_Cervantes.jpg",
+     "campo": "Vargas"
     },
     {
      "j": 11,
@@ -2466,7 +2470,11 @@
      "visitante": "AYRON CLUB \"A\"",
      "casa": false,
      "fecha": "2027-01-02",
-     "hora": "18:00"
+     "hora": "18:00",
+     "visto_jornada": "2026-12-27T10:30:57+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000717674_Escudo.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "campo": "Mioño Estacion"
     },
     {
      "j": 16,
@@ -3084,7 +3092,11 @@
      "visitante": "AYRON CLUB \"B\"",
      "casa": false,
      "fecha": "2027-01-02",
-     "hora": "18:00"
+     "hora": "18:00",
+     "visto_jornada": "2026-12-27T10:31:06+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000691196_textil_escudo.png",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "campo": "Cabezón de la Sal"
     },
     {
      "j": 14,
@@ -3660,7 +3672,11 @@
      "visitante": "S.D. TEXTIL ESCUDO \"A\"",
      "casa": true,
      "fecha": "2027-01-02",
-     "hora": "12:00"
+     "hora": "12:00",
+     "visto_jornada": "2026-12-27T10:31:16+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000691196_textil_escudo.png",
+     "campo": "Vargas"
     },
     {
      "j": 15,
@@ -4229,7 +4245,11 @@
      "visitante": "AYRON CLUB \"B\"",
      "casa": false,
      "fecha": "2027-01-02",
-     "hora": "13:00"
+     "hora": "13:00",
+     "visto_jornada": "2026-12-27T10:31:26+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000691196_textil_escudo.png",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "campo": "Cabezón de la Sal"
     },
     {
      "j": 15,
@@ -4795,7 +4815,11 @@
      "visitante": "C.F. VIMENOR \"B\"",
      "casa": true,
      "fecha": "2027-01-03",
-     "hora": "12:00"
+     "hora": "12:00",
+     "visto_jornada": "2026-12-27T10:31:36+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000699571_Shield_of_CF_Vimenor.png",
+     "campo": "Vargas"
     },
     {
      "j": 15,
@@ -5355,7 +5379,11 @@
      "visitante": "AYRON CLUB \"A\"",
      "casa": false,
      "fecha": "2027-01-02",
-     "hora": "11:00"
+     "hora": "11:00",
+     "visto_jornada": "2026-12-27T10:31:46+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000714850_Primary__Colour_.png",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "campo": "Puente San Miguel"
     },
     {
      "j": 16,
@@ -5927,7 +5955,11 @@
      "visitante": "C.D. MILINDE REOCIN \"A\"",
      "casa": true,
      "fecha": "2027-01-02",
-     "hora": "10:15"
+     "hora": "10:15",
+     "visto_jornada": "2026-12-27T10:31:56+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000597980_escudo_definitivo_nuevo.jpg",
+     "campo": "Vargas"
     },
     {
      "j": 16,
