@@ -32,7 +32,8 @@
     "equipo": "Ayron Club \"B\"",
     "modalidad": "F11",
     "codigo_equipo": "22098581",
-    "CodCompeticion": "22595800"
+    "CodCompeticion": "22595800",
+    "CodGrupo": "22595802"
   },
   {
     "orden": 5,
@@ -40,7 +41,8 @@
     "equipo": "Ayron Club \"A\"",
     "modalidad": "F11",
     "codigo_equipo": "6759632",
-    "CodCompeticion": "22595796"
+    "CodCompeticion": "22595796",
+    "CodGrupo": "22595797"
   },
   {
     "orden": 6,
@@ -48,7 +50,8 @@
     "equipo": "Ayron Club \"B\"",
     "modalidad": "F11",
     "codigo_equipo": "7488679",
-    "CodCompeticion": "22675515"
+    "CodCompeticion": "22675515",
+    "CodGrupo": "22675655"
   },
   {
     "orden": 7,
@@ -56,7 +59,8 @@
     "equipo": "Ayron Club \"A\"",
     "modalidad": "F11",
     "codigo_equipo": "6505356",
-    "CodCompeticion": "22595805"
+    "CodCompeticion": "22595805",
+    "CodGrupo": "22595806"
   },
   {
     "orden": 8,
@@ -64,7 +68,8 @@
     "equipo": "Ayron Club \"B\"",
     "modalidad": "F11",
     "codigo_equipo": "22098580",
-    "CodCompeticion": "22595807"
+    "CodCompeticion": "22595807",
+    "CodGrupo": "22595808"
   },
   {
     "orden": 9,
@@ -72,7 +77,8 @@
     "equipo": "Ayron Club \"C\"",
     "modalidad": "F11",
     "codigo_equipo": "6505357",
-    "CodCompeticion": "22595810"
+    "CodCompeticion": "22595810",
+    "CodGrupo": "22595812"
   },
   {
     "orden": 10,
@@ -80,7 +86,8 @@
     "equipo": "Ayron Club \"A\"",
     "modalidad": "F8",
     "codigo_equipo": "6211968",
-    "CodCompeticion": "22595819"
+    "CodCompeticion": "22595819",
+    "CodGrupo": "22595820"
   },
   {
     "orden": 11,
@@ -97,7 +104,8 @@
     "equipo": "Ayron Club \"C\"",
     "modalidad": "F8",
     "codigo_equipo": "7070562",
-    "CodCompeticion": "22595824"
+    "CodCompeticion": "22595824",
+    "CodGrupo": "22595827"
   },
   {
     "orden": 13,
@@ -105,7 +113,8 @@
     "equipo": "Ayron Club \"A\"",
     "modalidad": "F8",
     "codigo_equipo": "6211973",
-    "CodCompeticion": "22595833"
+    "CodCompeticion": "22595833",
+    "CodGrupo": "22595834"
   },
   {
     "orden": 14,
@@ -113,7 +122,8 @@
     "equipo": "Ayron Club \"B\"",
     "modalidad": "F8",
     "codigo_equipo": "6638681",
-    "CodCompeticion": "22595835"
+    "CodCompeticion": "22595835",
+    "CodGrupo": "22595836"
   },
   {
     "orden": 15,
@@ -121,7 +131,8 @@
     "equipo": "Ayron Club \"C\"",
     "modalidad": "F8",
     "codigo_equipo": "6758128",
-    "CodCompeticion": "22595838"
+    "CodCompeticion": "22595838",
+    "CodGrupo": "22595840"
   },
   {
     "orden": 16,
