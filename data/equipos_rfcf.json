@@ -3,25 +3,38 @@
     "nombre": "AYRON CLUB",
     "codigo_equipo": "7995352",
     "url_equipo": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=7995352",
-    "categoria": "FUTBOL VETERANOS"
+    "categoria": "FUTBOL VETERANOS",
+    "url_competiciones": "https://www.rfcf.es/pnfg/NPcd/NFG_VisCompeticiones_Equipo?cod_primaria=1000123&codequipo=7995352&codtemporada=22",
+    "CodGrupo": "22867831",
+    "url_grupo": "https://www.rfcf.es/pnfg/NPcd/NFG_VisCompeticiones_Grupo?&cod_primaria=1000123&codequipo=7995352&codgrupo=22867831",
+    "texto_grupo": ""
   },
   {
     "nombre": "AYRON CLUB",
     "codigo_equipo": "1180",
     "url_equipo": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=1180",
-    "categoria": "REGIONAL PREFERENTE"
+    "categoria": "REGIONAL PREFERENTE",
+    "url_competiciones": "https://www.rfcf.es/pnfg/NPcd/NFG_VisCompeticiones_Equipo?cod_primaria=1000123&codequipo=1180&codtemporada=22",
+    "CodGrupo": "22595783",
+    "url_grupo": "https://www.rfcf.es/pnfg/NPcd/NFG_VisCompeticiones_Grupo?&cod_primaria=1000123&codequipo=1180&codgrupo=22595783",
+    "texto_grupo": ""
   },
   {
     "nombre": "AYRON CLUB \"A\"",
     "codigo_equipo": "6211867",
     "url_equipo": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=6211867",
-    "categoria": "PRIMERA JUVENIL"
+    "categoria": "PRIMERA JUVENIL",
+    "url_competiciones": "https://www.rfcf.es/pnfg/NPcd/NFG_VisCompeticiones_Equipo?cod_primaria=1000123&codequipo=6211867&codtemporada=22",
+    "CodGrupo": "22595793",
+    "url_grupo": "https://www.rfcf.es/pnfg/NPcd/NFG_VisCompeticiones_Grupo?&cod_primaria=1000123&codequipo=6211867&codgrupo=22595793",
+    "texto_grupo": ""
   },
   {
     "nombre": "AYRON CLUB \"B\"",
     "codigo_equipo": "22098581",
     "url_equipo": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=22098581",
-    "categoria": "TERCERA JUVENIL"
+    "categoria": "TERCERA JUVENIL",
+    "url_competiciones": "https://www.rfcf.es/pnfg/NPcd/NFG_VisCompeticiones_Equipo?cod_primaria=1000123&codequipo=22098581&codtemporada=22"
   },
   {
     "nombre": "AYRON CLUB \"A\"",
