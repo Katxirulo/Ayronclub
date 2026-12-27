@@ -17,7 +17,7 @@ limpio = lambda t: re.sub(r"\s+", " ", t or "").strip()
 
 def get(url):
     for intento in range(3):
-        time.sleep(6 if intento == 0 else 40)
+        time.sleep(10 if intento == 0 else 90)
         try:
             r = S.get(url, timeout=30)
             if r.status_code == 200 and len(r.text) > 5000:
@@ -38,39 +38,51 @@ def hrefs(soup, url):
 def q(url):
     return {k.lower(): v[0] for k, v in parse_qs(urlparse(url).query).items()}
 
+previos = {e["codigo_equipo"]: e for e in json.loads(OUT.read_text(encoding="utf-8"))} if OUT.exists() else {}
 club = get(CLUB)
 equipos = []
 for texto, h in hrefs(club, CLUB):
     if "NFG_VisEquipos" in h and "AYRON" in texto.upper():
         cod = q(h).get("codigo_equipo")
         if cod and cod not in [e["codigo_equipo"] for e in equipos]:
-            equipos.append({"nombre": texto, "codigo_equipo": cod, "url_equipo": h})
+            equipos.append(previos.get(cod) or {"nombre": texto, "codigo_equipo": cod, "url_equipo": h})
 print(f"Equipos en la ficha del club: {len(equipos)}")
 
-for e in equipos:
-    sp = get(e["url_equipo"])
-    txt = limpio((sp.find("main") or sp).get_text(" "))
-    m = re.search(r"Categor[ií]a:\s*(.+?)\s+(?:Ficha de Competici|Correspondencia|Equipaci)", txt)
-    e["categoria"] = m.group(1) if m else ""
-    links = hrefs(sp, e["url_equipo"])
-    comp = [h for t, h in links if "VisCompeticiones_Equipo" in h]
-    grupos = {}
-    for t, h in links:
-        p = q(h)
-        if p.get("codgrupo"):
-            grupos[p["codgrupo"]] = {"CodCompeticion": p.get("codcompeticion", ""), "CodGrupo": p["codgrupo"],
-                                     "CodTemporada": p.get("codtemporada", ""), "texto": t, "url": h}
-    if comp:
-        sc = get(comp[0])
-        e["texto_competiciones"] = limpio((sc.find("main") or sc).get_text(" "))[:800]
-        for t, h in hrefs(sc, comp[0]):
-            p = q(h)
-            if p.get("codgrupo"):
-                grupos[p["codgrupo"]] = {"CodCompeticion": p.get("codcompeticion", ""), "CodGrupo": p["codgrupo"],
-                                         "CodTemporada": p.get("codtemporada", ""), "texto": t, "url": h}
-    e["grupos"] = list(grupos.values())
-    print(f"{e['nombre']} | {e['categoria']} | grupos: {[(g['CodCompeticion'], g['CodGrupo'], g['texto']) for g in e['grupos']]}")
+def guardar():
+    OUT.parent.mkdir(exist_ok=True)
+    OUT.write_text(json.dumps(equipos, ensure_ascii=False, indent=2), encoding="utf-8")
 
-OUT.parent.mkdir(exist_ok=True)
-OUT.write_text(json.dumps(equipos, ensure_ascii=False, indent=2), encoding="utf-8")
+for e in equipos:
+    if e.get("CodCompeticion"):
+        print(f"{e['nombre']} | {e['categoria']} | ya descubierto: {e['CodCompeticion']} / {e['CodGrupo']}")
+        continue
+    try:
+        sp = get(e["url_equipo"])
+        txt = limpio((sp.find("main") or sp).get_text(" "))
+        m = re.search(r"Categor[ií]a:\s*(.+?)\s+(?:Ficha de Competici|Correspondencia|Equipaci)", txt)
+        e["categoria"] = m.group(1) if m else ""
+        grupos = {}
+        for t, h in hrefs(sp, e["url_equipo"]):
+            g = q(h).get("codgrupo")
+            if g and g.isdigit():
+                grupos[int(g)] = h
+        if not grupos:
+            print(f"{e['nombre']} | {e['categoria']} | sin grupos"); continue
+        g = max(grupos)                      # el grupo más reciente es el de esta temporada
+        e["CodGrupo"], e["url_grupo"] = str(g), grupos[g]
+        print(f"  enlace del grupo: {grupos[g]}")
+        sg = get(grupos[g])
+        for t, h in hrefs(sg, grupos[g]):
+            p = q(h)
+            if p.get("codgrupo") == str(g) and p.get("codcompeticion"):
+                e["CodCompeticion"], e["CodTemporada"] = p["codcompeticion"], p.get("codtemporada", "")
+                e["url_jornada_ejemplo"] = h if "CmpJornada" in h else e.get("url_jornada_ejemplo", "")
+                if "CmpJornada" in h:
+                    break
+        e["titulo_grupo"] = limpio((sg.find("main") or sg).get_text(" "))[:200]
+        print(f"{e['nombre']} | {e['categoria']} | comp {e.get('CodCompeticion')} grupo {g} | {e['titulo_grupo'][:90]}")
+    except RuntimeError as ex:
+        print("CORTADO:", ex); guardar(); break
+    guardar()
+guardar()
 print("Guardado", OUT)
