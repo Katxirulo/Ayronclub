@@ -1,0 +1,188 @@
+{
+  "paginas": [
+    {
+      "url": "https://www.rfcf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=22595821&CodGrupo=22595822&CodTemporada=22&CodJornada=9&Sch_Tipo_Juego=",
+      "titulo": "Real Federación Cántabra de Fútbol - Visualización de Partidos",
+      "tipos_enlace": [
+        "NFG_CE_GstInscripcion",
+        "NFG_CMP_Goleadores",
+        "NFG_Clubes",
+        "NFG_CmpJornada",
+        "NFG_CmpPartido",
+        "NFG_ConsultaCensados",
+        "NFG_ConsultaSanciones",
+        "NFG_LstCampos",
+        "NFG_LstComparativaEquipos",
+        "NFG_LstCompeticiones_Vis",
+        "NFG_LstDirectorioEquipos",
+        "NFG_LstEquipos",
+        "NFG_LstPartidos",
+        "NFG_Mov_LstCompeticiones",
+        "NFG_Sel_WebSeleccion",
+        "NFG_VisCalendario_Vis",
+        "NFG_VisCampos",
+        "NFG_VisClasificacion",
+        "NFG_VisEquipos",
+        "NFG_VisTablaCruzada"
+      ],
+      "enlaces_ayron": [
+        {
+          "texto": "AYRON CLUB \"B\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=6211972"
+        }
+      ],
+      "enlaces_competicion": [],
+      "texto": " Acciones Generar PDF Calendario, Clasificaciones y Resultados Búsqueda por competición Temporada 2026-2027 2025-2026 2024-2025 2023-2024 2022-2023 2021-2022 2020-2021 2019-2020 2018-2019 2017-2018 2016-2017 2015-2016 2014-2015 2013-2014 Tipo de Juego -- Todos -- Futbol-Campo Futbol-7 Futbol-Sala Futbol-8 Futbol-Playa Futbol-Indoor Agrupación -- Todas -- Competiciones Federadas Selecciones COMPETICIONES NO FEDERADAS Competición -- Seleccione -- PRIMERA DIVISIÓN SEGUNDA FEDERACION COPA R.F.E.F / FASE AUTONOMICA TERCERA FEDERACION COPA VICENTE PEREZ SOBERON REGIONAL PREFERENTE PRIMERA REGIONAL SEGUNDA REGIONAL HONOR JUVENIL NACIONAL JUVENIL PRIMERA JUVENIL SEGUNDA JUVENIL TERCERA JUVENIL PRIMERA CADETE SEGUNDA CADETE TERCERA CADETE PRIMERA INFANTIL SEGUNDA INFANTIL TERCERA INFANTIL PRIMERA ALEVIN F8 SEGUNDA ALEVIN F8 TERCERA ALEVIN F8 PRIMERA BENJAMIN F8 SEGUNDA BENJAMIN F8 TERCERA BENJAMIN F8 FUTBOL VETERANOS LIGA BUSINESS F7 - TORNEO APERTURA LIGA ARCO FM F7 - TORNEO APERTURA LIGA FUTBOL CIUDAD F5 - TORNEO APERTURA SEGUNDA FEDERACION FEMENINA TERCERA FEDERACION FEMENINA TERCERA FEDERACION FEMENINA - COPA CANTABRIA TERCERA FEDERACION FEMENINA - COPA CANTABRIA - FASE FINAL REGIONAL PREFERENTE FEMENINA F-11 SUPERCOPA MARIO ANTOLIN NACIONAL TERCERA DIVISIÓN SALA AUTONOMICA SALA LIGA COPA NACIONAL SALA FASE PREVIA SUPERCOPA MARIO ANTOLIN REG. MASCULINO UNIVERSIDAD ATLANTICO SALA FASE PREVIA INFANTIL SALA ALEVIN SALA BENJAMIN SALA PRIMERA PREBENJAMIN SALA SEGUNDA PREBENJAMIN SALA T"
+    },
+    {
+      "url": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=6211972",
+      "titulo": "Real Federación Cántabra de Fútbol - Visualización de Equipos",
+      "tipos_enlace": [
+        "NFG_CE_GstInscripcion",
+        "NFG_Clubes",
+        "NFG_CmpJornada",
+        "NFG_ConsultaCensados",
+        "NFG_ConsultaSanciones",
+        "NFG_LstCampos",
+        "NFG_LstComparativaEquipos",
+        "NFG_LstCompeticiones_Vis",
+        "NFG_LstDirectorioEquipos",
+        "NFG_LstEquipos",
+        "NFG_LstPartidos",
+        "NFG_Sel_WebSeleccion",
+        "NFG_VerClub",
+        "NFG_VisCampos",
+        "NFG_VisCompeticiones_Equipo"
+      ],
+      "enlaces_ayron": [
+        {
+          "texto": "AYRON CLUB",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VerClub?cod_primaria=1000118&codigo_club=1046"
+        }
+      ],
+      "enlaces_competicion": [],
+      "texto": " Acciones Generar PDF AYRON CLUB AYRON CLUB \"B\" Datos del Equipo Código: 1046 Club: AYRON CLUB Categoría: SEGUNDA ALEVIN F8 Ficha de Competición Correspondencia Titular: Tratamiento: Domicilio: Bº LA TORRE Nº 57 Localidad: VARGAS Provincia: Cantabria C.P: 39679 Email: ayroncf@gmail.com Equipación (Color) Camiseta: AZULGRANA Pantalón: AZUL Medias: AZULGRANA Otros Datos Teléfonos: 606464344 659253284 Fax: Portal WEB: Horario/Lugar de partidos Día: Horario: Terreno de juego: Vargas Horario/Lugar de entrenamiento Día: Horario: Terreno de entrenamiento: Jugadores (12) ÁLVAREZ SAN EMETERIO, IKER APARICIO CRESPO, ALEJANDRO CARRAL COBO, LEO EXPÓSITO GOMEZ, DIEGO GOMEZ PEREZ, LUCAS GUTIERREZ CARRAL, JUAN MARTÍN SÁNCHEZ, SERGIO ORDOÑEZ FRAILE, ASIER ORTIZ FERNANDEZ, IGOR RODRIGUEZ HERRERO, DAVID SAINZ SAINZ, HUGO SAN ROMÁN RUIZ, PABLO Técnicos (1) MANZANO SANCHEZ, ALVARO Delegados (1) POZUETA FUNADA, NAOKI Auxiliares (1) MARTIN MOREIRA, DANIEL "
+    },
+    {
+      "url": "https://www.rfcf.es/pnfg/NPcd/NFG_VerClub?cod_primaria=1000118&codigo_club=1046",
+      "titulo": "Real Federación Cántabra de Fútbol - Consulta de Clubes",
+      "tipos_enlace": [
+        "NFG_CE_GstInscripcion",
+        "NFG_Clubes",
+        "NFG_CmpJornada",
+        "NFG_ConsultaCensados",
+        "NFG_ConsultaSanciones",
+        "NFG_LstCampos",
+        "NFG_LstComparativaEquipos",
+        "NFG_LstCompeticiones_Vis",
+        "NFG_LstDirectorioEquipos",
+        "NFG_LstEquipos",
+        "NFG_LstPartidos",
+        "NFG_Sel_WebSeleccion",
+        "NFG_VisCompeticiones_Club",
+        "NFG_VisEquipos"
+      ],
+      "enlaces_ayron": [
+        {
+          "texto": "AYRON CLUB",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=7995352"
+        },
+        {
+          "texto": "AYRON CLUB",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=1180"
+        },
+        {
+          "texto": "AYRON CLUB \"A\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=6211867"
+        },
+        {
+          "texto": "AYRON CLUB \"B\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=22098581"
+        },
+        {
+          "texto": "AYRON CLUB \"A\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=6759632"
+        },
+        {
+          "texto": "AYRON CLUB \"B\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=7488679"
+        },
+        {
+          "texto": "AYRON CLUB \"A\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=6505356"
+        },
+        {
+          "texto": "AYRON CLUB \"B\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=22098580"
+        },
+        {
+          "texto": "AYRON CLUB \"C\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=6505357"
+        },
+        {
+          "texto": "AYRON CLUB \"A\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=6211968"
+        },
+        {
+          "texto": "AYRON CLUB \"B\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=6211972"
+        },
+        {
+          "texto": "AYRON CLUB \"C\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=7070562"
+        },
+        {
+          "texto": "AYRON CLUB \"A\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=6211973"
+        },
+        {
+          "texto": "AYRON CLUB \"B\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=6638681"
+        },
+        {
+          "texto": "AYRON CLUB \"C\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=6758128"
+        },
+        {
+          "texto": "AYRON CLUB \"A\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=6759669"
+        },
+        {
+          "texto": "AYRON CLUB \"B\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=6758129"
+        },
+        {
+          "texto": "AYRON CLUB \"A\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=21973142"
+        },
+        {
+          "texto": "AYRON CLUB \"B\"",
+          "href": "https://www.rfcf.es/pnfg/NPcd/NFG_VisEquipos?cod_primaria=1000119&Codigo_Equipo=22849268"
+        }
+      ],
+      "enlaces_competicion": [],
+      "texto": " Acciones Generar PDF AYRON CLUB AYRON CLUB Datos del Club Código: 1046 Delegación: CENTRAL CIF: G39229497 Domicilio: Bº LA TORRE Nº 57 Localidad: Puente Viesgo Provincia: Cantabria C.P: 39679 Portal Web: Ficha de Competición Equipación (Color) Camiseta: AZULGRANA Pantalón: AZUL Medias: AZULGRANA Correspondencia Titular: Tratamiento: Domicilio: Bº LA TORRE Nº 57 Localidad: VARGAS Provincia: Cantabria C.P: 39679 Email: ayroncf@gmail.com Otros Datos Teléfonos: 606464344 - 659253284 Fax: Patrocinador de: Federación: Num. Registro: 1046 Fecha Inscripción: 16-05-2014 Comunidad Num. Registro: 1/225 Fecha Inscripción: Equipos del Club (*) No está en competición Categoría AYRON CLUB FUTBOL VETERANOS AYRON CLUB REGIONAL PREFERENTE AYRON CLUB \"A\" PRIMERA JUVENIL AYRON CLUB \"B\" TERCERA JUVENIL AYRON CLUB \"A\" PRIMERA CADETE AYRON CLUB \"B\" TERCERA CADETE AYRON CLUB \"A\" PRIMERA INFANTIL AYRON CLUB \"B\" SEGUNDA INFANTIL AYRON CLUB \"C\" TERCERA INFANTIL AYRON CLUB \"A\" PRIMERA ALEVIN F8 AYRON CLUB \"B\" SEGUNDA ALEVIN F8 AYRON CLUB \"C\" TERCERA ALEVIN F8 AYRON CLUB \"A\" PRIMERA BENJAMIN F8 AYRON CLUB \"B\" SEGUNDA BENJAMIN F8 AYRON CLUB \"C\" TERCERA BENJAMIN F8 AYRON CLUB \"A\" PRIMERA PREBENJAMIN SALA AYRON CLUB \"B\" TERCERA PREBENJAMIN SALA AYRON CLUB \"A\" DEBUTANTE SALA AYRON CLUB \"B\" DEBUTANTE SALA "
+    },
+    {
+      "url": "https://www.rfcf.es/pnfg/NPcd/NFG_Clubes?cod_primaria=1000118&cod_estado_activo=1",
+      "titulo": "Real Federación Cántabra de Fútbol - Consulta de Clubes",
+      "tipos_enlace": [
+        "NFG_CE_GstInscripcion",
+        "NFG_Clubes",
+        "NFG_CmpJornada",
+        "NFG_ConsultaCensados",
+        "NFG_ConsultaSanciones",
+        "NFG_LstCampos",
+        "NFG_LstComparativaEquipos",
+        "NFG_LstCompeticiones_Vis",
+        "NFG_LstDirectorioEquipos",
+        "NFG_LstEquipos",
+        "NFG_LstPartidos",
+        "NFG_Sel_WebSeleccion"
+      ],
+      "enlaces_ayron": [],
+      "enlaces_competicion": [],
+      "texto": " Acciones Generar PDF Directorio de Clubes Código Nombre: Categoría --Todas-- PRIMERA DIVISIÓN SEGUNDA DIVISIÓN SEGUNDA DIVISIÓN B PRIMERA FEDERACION SEGUNDA FEDERACION TERCERA FEDERACION SELECCIÓN NACIONAL REGIONAL PREFERENTE PRIMERA REGIONAL SEGUNDA REGIONAL CUARTA REGIONAL HONOR JUVENIL NACIONAL JUVENIL PRIMERA JUVENIL SEGUNDA JUVENIL TERCERA JUVENIL PRIMERA INFANTIL SEGUNDA INFANTIL TERCERA INFANTIL PRIMERA ALEVIN F8 SEGUNDA ALEVIN F8 TERCERA ALEVIN F8 SEGUNDA FEDERACION FEMENINA TERCERA FEDERACION FEMENINA LIGA VASCA FEMENINA - S.D. REOCIN REGIONAL PREFERENTE FEMENINA F-11 SEGUNDA DIVISION B SALA TERCERA DIVISIÓN SALA HONOR JUVENIL SALA SELECCION NACIONAL F.S. AUTONOMICA SALA REGIONAL PREFERENTE SALA UNIVERSIDAD ATLANTICO SALA JUVENIL SALA CADETE SALA INFANTIL SALA ALEVIN FEMENINO SALA ALEVIN SALA BENJAMIN SALA PRIMERA PREBENJAMIN SALA SEGUNDA PREBENJAMIN SALA TERCERA PREBENJAMIN SALA DEBUTANTE SALA UNIVERSIDAD DE CANTABRIA SEGUNDA DIVISION FUTBOL SALA FEMENINO AUTONOMICA FEMENINO SALA FEMENINO BASE SALA JUVENIL SALA FEMENINO PRIMERA CADETE SEGUNDA CADETE TERCERA CADETE PRIMERA BENJAMIN F8 SEGUNDA BENJAMIN F8 TERCERA BENJAMIN F8 FUTBOL VETERANOS INFANTIL PLAYA ALEVIN PLAYA BENJAMIN PLAYA SELECCIONES TERRITORIALES SELECCIONES TERRITORIALES SALA LIGA BUSINESS F7 LIGA ARCO FM F7 LIGA CIUDAD F5 FS Provincia Ver Todas Cantabria Alava Albacete Alicante Almería Asturias Avila Badajoz Baleares Barcelona Burgos Cáceres Cádiz Castellón Ceuta Ciudad Real Córdoba Coruña, La Cuenca G"
+    }
+  ]
+}
