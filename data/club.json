@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T17:01:56+01:00",
+ "actualizado": "2026-12-27T17:16:25+01:00",
  "equipos": {
   "1180": {
    "posicion": 7,
@@ -9705,7 +9705,52 @@
      "fecha": "2026-12-13",
      "hora": "11:00",
      "gl": 1,
-     "gv": 5
+     "gv": 5,
+     "visto_jornada": "2026-12-27T17:15:37+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000656454_Escudo_escuelas_deportivas.png",
+     "campo": "Pab. de Vargas",
+     "acta": "255196",
+     "visto_acta": "2026-12-27T17:15:46+01:00",
+     "goles": [
+      {
+       "min": 12,
+       "jugador": "RODRIGUEZ MARTINEZ, GONZALO",
+       "lado": "V",
+       "tipo": "normal"
+      },
+      {
+       "min": 15,
+       "jugador": "BEREGUIAIN GARCIA, LUCAS",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 18,
+       "jugador": "AGUADO PEREDO, MARCO",
+       "lado": "V",
+       "tipo": "normal"
+      },
+      {
+       "min": 23,
+       "jugador": "FERNANDEZ RUIZ, ALEX",
+       "lado": "V",
+       "tipo": "normal"
+      },
+      {
+       "min": 26,
+       "jugador": "RODRIGUEZ MARTINEZ, GONZALO",
+       "lado": "V",
+       "tipo": "normal"
+      },
+      {
+       "min": 30,
+       "jugador": "AGUADO PEREDO, MARCO",
+       "lado": "V",
+       "tipo": "normal"
+      }
+     ],
+     "acta_ok": true
     },
     {
      "j": 10,
@@ -10152,7 +10197,15 @@
      "fecha": "2026-12-13",
      "hora": "10:00",
      "gl": 0,
-     "gv": 0
+     "gv": 0,
+     "visto_jornada": "2026-12-27T17:15:56+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000623304_Escudo.jpg",
+     "campo": "Pab. de Vargas",
+     "acta": "256496",
+     "visto_acta": "2026-12-27T17:16:06+01:00",
+     "goles": [],
+     "acta_ok": true
     },
     {
      "j": 5,
@@ -10530,7 +10583,15 @@
      "fecha": "2026-12-12",
      "hora": "10:30",
      "gl": 0,
-     "gv": 0
+     "gv": 0,
+     "visto_jornada": "2026-12-27T17:16:15+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000671278_52731BF0_6CA0_4077_94AF_19B10DAC908A.png",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "campo": "Pab. de Entrambasaguas",
+     "acta": "256897",
+     "visto_acta": "2026-12-27T17:16:25+01:00",
+     "goles": [],
+     "acta_ok": true
     },
     {
      "j": 5,
