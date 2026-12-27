@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T10:31:56+01:00",
+ "actualizado": "2026-12-27T10:46:42+01:00",
  "equipos": {
   "1180": {
    "posicion": 7,
@@ -6501,7 +6501,14 @@
      "visitante": "S.D. SAN MARTIN DE LA ARENA \"C\"",
      "casa": true,
      "fecha": "2026-12-30",
-     "hora": "15:45"
+     "hora": "15:45",
+     "visto_jornada": "2026-12-27T10:45:35+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000735385_Escudo_club_formato_actualizado.png",
+     "campo": "Vargas",
+     "acta": "257678",
+     "estado": "aplazado",
+     "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
     },
     {
      "j": 13,
@@ -7028,7 +7035,11 @@
      "visitante": "S.D. TEXTIL ESCUDO \"A\"",
      "casa": true,
      "fecha": "2027-01-03",
-     "hora": "10:30"
+     "hora": "10:30",
+     "visto_jornada": "2026-12-27T10:45:44+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000691196_textil_escudo.png",
+     "campo": "Vargas"
     },
     {
      "j": 16,
@@ -7600,7 +7611,11 @@
      "visitante": "C.F. VIMENOR \"A\"",
      "casa": true,
      "fecha": "2027-01-03",
-     "hora": "10:30"
+     "hora": "10:30",
+     "visto_jornada": "2026-12-27T10:45:54+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000699571_Shield_of_CF_Vimenor.png",
+     "campo": "Vargas"
     },
     {
      "j": 16,
@@ -8142,7 +8157,11 @@
      "visitante": "C.F. VIMENOR \"D\"",
      "casa": true,
      "fecha": "2027-01-02",
-     "hora": "10:30"
+     "hora": "10:30",
+     "visto_jornada": "2026-12-27T10:46:03+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000699571_Shield_of_CF_Vimenor.png",
+     "campo": "Vargas"
     },
     {
      "j": 13,
@@ -8518,8 +8537,574 @@
     "descensos": null
    }
   },
-  "6759669": {},
-  "6758129": {},
+  "6759669": {
+   "visto_grupo": "2026-12-27T10:46:03+01:00",
+   "posicion": 6,
+   "puntos": 19,
+   "jugados": 10,
+   "partidos": [
+    {
+     "j": 1,
+     "local": "C.D. BEZANA \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-09-26",
+     "hora": "12:00",
+     "gl": 1,
+     "gv": 3
+    },
+    {
+     "j": 2,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. REVILLA \"A\"",
+     "casa": true,
+     "fecha": "2026-10-04",
+     "hora": "12:00",
+     "gl": 4,
+     "gv": 3
+    },
+    {
+     "j": 3,
+     "local": "S.D. SOLARES-MEDIO CUDEYO \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-10-11",
+     "hora": "09:30",
+     "gl": 3,
+     "gv": 6
+    },
+    {
+     "j": 4,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "POLANCO C.F. \"A\"",
+     "casa": true,
+     "fecha": "2026-10-18",
+     "hora": "12:00",
+     "gl": 9,
+     "gv": 2
+    },
+    {
+     "j": 5,
+     "local": "C.D. MARINA SPORT \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-10-25",
+     "hora": "11:00",
+     "gl": 3,
+     "gv": 2
+    },
+    {
+     "j": 6,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "R.S. GIMNASTICA",
+     "casa": true,
+     "fecha": "2026-11-08",
+     "hora": "10:00",
+     "gl": 1,
+     "gv": 5
+    },
+    {
+     "j": 7,
+     "local": "E.M.F. MERUELO \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-11-15",
+     "hora": "11:00",
+     "gl": 5,
+     "gv": 1
+    },
+    {
+     "j": 8,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.F. VIMENOR \"A\"",
+     "casa": true,
+     "fecha": "2026-11-22",
+     "hora": "11:00",
+     "gl": 9,
+     "gv": 1
+    },
+    {
+     "j": 9,
+     "local": "C.D. MONTE \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2026-11-28",
+     "hora": "16:00",
+     "gl": 1,
+     "gv": 1
+    },
+    {
+     "j": 10,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "CULT.D. GUARNIZO \"A\"",
+     "casa": true,
+     "fecha": "2026-12-10",
+     "hora": "18:00",
+     "gl": 7,
+     "gv": 2
+    },
+    {
+     "j": 11,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "S.D. PEÑA REVILLA",
+     "casa": true,
+     "fecha": "2027-01-03",
+     "hora": "10:00",
+     "visto_jornada": "2026-12-27T10:46:42+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000670733_Escudo_Pe_a_Revilla.jpg",
+     "campo": "Pab. de Vargas"
+    },
+    {
+     "j": 12,
+     "local": "AT. ESPAÑA DE CUETO \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-01-10"
+    },
+    {
+     "j": 13,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D.E. RAYO SANTA CRUZ \"A\"",
+     "casa": true,
+     "fecha": "2027-01-17"
+    },
+    {
+     "j": 14,
+     "local": "C.D. AMISTAD SNIACE / STEFANO \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-01-24"
+    },
+    {
+     "j": 15,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "S.D. NUEVA MONTAÑA \"A\"",
+     "casa": true,
+     "fecha": "2027-01-31"
+    },
+    {
+     "j": 16,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. BEZANA \"A\"",
+     "casa": true,
+     "fecha": "2027-02-07"
+    },
+    {
+     "j": 17,
+     "local": "C.D. REVILLA \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-02-21"
+    },
+    {
+     "j": 18,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "S.D. SOLARES-MEDIO CUDEYO \"A\"",
+     "casa": true,
+     "fecha": "2027-02-28"
+    },
+    {
+     "j": 19,
+     "local": "POLANCO C.F. \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-03-07"
+    },
+    {
+     "j": 20,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. MARINA SPORT \"A\"",
+     "casa": true,
+     "fecha": "2027-03-14"
+    },
+    {
+     "j": 21,
+     "local": "R.S. GIMNASTICA",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-03-21"
+    },
+    {
+     "j": 22,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "E.M.F. MERUELO \"A\"",
+     "casa": true,
+     "fecha": "2027-04-04"
+    },
+    {
+     "j": 23,
+     "local": "C.F. VIMENOR \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-04-11"
+    },
+    {
+     "j": 24,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. MONTE \"A\"",
+     "casa": true,
+     "fecha": "2027-04-18"
+    },
+    {
+     "j": 25,
+     "local": "CULT.D. GUARNIZO \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-04-25"
+    },
+    {
+     "j": 26,
+     "local": "S.D. PEÑA REVILLA",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-05-02"
+    },
+    {
+     "j": 27,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "AT. ESPAÑA DE CUETO \"A\"",
+     "casa": true,
+     "fecha": "2027-05-09"
+    },
+    {
+     "j": 28,
+     "local": "C.D.E. RAYO SANTA CRUZ \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-05-16"
+    },
+    {
+     "j": 29,
+     "local": "AYRON CLUB \"A\"",
+     "visitante": "C.D. AMISTAD SNIACE / STEFANO \"A\"",
+     "casa": true,
+     "fecha": "2027-05-23"
+    },
+    {
+     "j": 30,
+     "local": "S.D. NUEVA MONTAÑA \"A\"",
+     "visitante": "AYRON CLUB \"A\"",
+     "casa": false,
+     "fecha": "2027-05-30"
+    }
+   ],
+   "visto_ficha": "2026-12-27T10:46:22+01:00",
+   "visto_clasificacion": "2026-12-27T10:46:32+01:00",
+   "clasificacion": {
+    "filas": [
+     {
+      "pos": 1,
+      "equipo": "E.M.F. MERUELO \"A\"",
+      "pts": 25,
+      "pj": 10,
+      "g": 8,
+      "e": 1,
+      "p": 1,
+      "ultimos": [
+       "G",
+       "G",
+       "G",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 62,
+      "gc": 17
+     },
+     {
+      "pos": 2,
+      "equipo": "AT. ESPAÑA DE CUETO \"A\"",
+      "pts": 24,
+      "pj": 10,
+      "g": 8,
+      "e": 0,
+      "p": 2,
+      "ultimos": [
+       "G",
+       "G",
+       "P",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 48,
+      "gc": 13
+     },
+     {
+      "pos": 3,
+      "equipo": "C.D. REVILLA \"A\"",
+      "pts": 22,
+      "pj": 10,
+      "g": 7,
+      "e": 1,
+      "p": 2,
+      "ultimos": [
+       "E",
+       "G",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 55,
+      "gc": 24
+     },
+     {
+      "pos": 4,
+      "equipo": "C.D. MARINA SPORT \"A\"",
+      "pts": 22,
+      "pj": 10,
+      "g": 7,
+      "e": 1,
+      "p": 2,
+      "ultimos": [
+       "G",
+       "P",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 53,
+      "gc": 22
+     },
+     {
+      "pos": 5,
+      "equipo": "R.S. GIMNASTICA",
+      "pts": 20,
+      "pj": 10,
+      "g": 6,
+      "e": 2,
+      "p": 2,
+      "ultimos": [
+       "G",
+       "G",
+       "G",
+       "G",
+       "E"
+      ],
+      "zona": "",
+      "gf": 52,
+      "gc": 20
+     },
+     {
+      "pos": 6,
+      "equipo": "AYRON CLUB \"A\"",
+      "pts": 19,
+      "pj": 10,
+      "g": 6,
+      "e": 1,
+      "p": 3,
+      "ultimos": [
+       "P",
+       "P",
+       "G",
+       "E",
+       "G"
+      ],
+      "zona": "",
+      "gf": 43,
+      "gc": 26
+     },
+     {
+      "pos": 7,
+      "equipo": "C.D. AMISTAD SNIACE / STEFANO \"A\"",
+      "pts": 18,
+      "pj": 10,
+      "g": 5,
+      "e": 3,
+      "p": 2,
+      "ultimos": [
+       "E",
+       "E",
+       "G",
+       "P",
+       "E"
+      ],
+      "zona": "",
+      "gf": 30,
+      "gc": 20
+     },
+     {
+      "pos": 8,
+      "equipo": "S.D. SOLARES-MEDIO CUDEYO \"A\"",
+      "pts": 16,
+      "pj": 10,
+      "g": 5,
+      "e": 1,
+      "p": 4,
+      "ultimos": [
+       "P",
+       "E",
+       "G",
+       "G",
+       "P"
+      ],
+      "zona": "",
+      "gf": 45,
+      "gc": 22
+     },
+     {
+      "pos": 9,
+      "equipo": "CULT.D. GUARNIZO \"A\"",
+      "pts": 14,
+      "pj": 10,
+      "g": 4,
+      "e": 2,
+      "p": 4,
+      "ultimos": [
+       "G",
+       "G",
+       "E",
+       "P",
+       "P"
+      ],
+      "zona": "",
+      "gf": 26,
+      "gc": 31
+     },
+     {
+      "pos": 10,
+      "equipo": "C.D. BEZANA \"A\"",
+      "pts": 12,
+      "pj": 10,
+      "g": 4,
+      "e": 0,
+      "p": 6,
+      "ultimos": [
+       "G",
+       "P",
+       "P",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 38,
+      "gc": 26
+     },
+     {
+      "pos": 11,
+      "equipo": "C.D. MONTE \"A\"",
+      "pts": 12,
+      "pj": 10,
+      "g": 3,
+      "e": 3,
+      "p": 4,
+      "ultimos": [
+       "P",
+       "E",
+       "E",
+       "E",
+       "G"
+      ],
+      "zona": "",
+      "gf": 42,
+      "gc": 34
+     },
+     {
+      "pos": 12,
+      "equipo": "C.D.E. RAYO SANTA CRUZ \"A\"",
+      "pts": 12,
+      "pj": 10,
+      "g": 4,
+      "e": 0,
+      "p": 6,
+      "ultimos": [
+       "G",
+       "G",
+       "P",
+       "P",
+       "P"
+      ],
+      "zona": "",
+      "gf": 30,
+      "gc": 42
+     },
+     {
+      "pos": 13,
+      "equipo": "C.F. VIMENOR \"A\"",
+      "pts": 7,
+      "pj": 10,
+      "g": 2,
+      "e": 1,
+      "p": 7,
+      "ultimos": [
+       "P",
+       "E",
+       "P",
+       "G",
+       "P"
+      ],
+      "zona": "",
+      "gf": 21,
+      "gc": 65
+     },
+     {
+      "pos": 14,
+      "equipo": "S.D. NUEVA MONTAÑA \"A\"",
+      "pts": 6,
+      "pj": 10,
+      "g": 2,
+      "e": 0,
+      "p": 8,
+      "ultimos": [
+       "P",
+       "P",
+       "P",
+       "G",
+       "P"
+      ],
+      "zona": "",
+      "gf": 29,
+      "gc": 37
+     },
+     {
+      "pos": 15,
+      "equipo": "POLANCO C.F. \"A\"",
+      "pts": 3,
+      "pj": 10,
+      "g": 1,
+      "e": 0,
+      "p": 9,
+      "ultimos": [
+       "P",
+       "P",
+       "P",
+       "P",
+       "P"
+      ],
+      "zona": "",
+      "gf": 17,
+      "gc": 76
+     },
+     {
+      "pos": 16,
+      "equipo": "S.D. PEÑA REVILLA",
+      "pts": 0,
+      "pj": 10,
+      "g": 0,
+      "e": 0,
+      "p": 10,
+      "ultimos": [
+       "P",
+       "P",
+       "P",
+       "P",
+       "P"
+      ],
+      "zona": "",
+      "gf": 5,
+      "gc": 121
+     }
+    ],
+    "ascensos": null,
+    "descensos": null
+   }
+  },
+  "6758129": {
+   "visto_grupo": "2026-12-27T10:46:42+01:00"
+  },
   "21973142": {},
   "22849268": {}
  },
