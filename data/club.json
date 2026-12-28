@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T22:45:30+01:00",
+ "actualizado": "2026-12-28T21:55:04+01:00",
  "equipos": {
   "1180": {
    "posicion": 7,
@@ -317,7 +317,7 @@
     }
    ],
    "visto_ficha": "2026-12-27T09:16:06+01:00",
-   "visto_clasificacion": "2026-12-27T09:16:16+01:00",
+   "visto_clasificacion": "2026-12-28T21:54:25+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -866,7 +866,7 @@
     }
    ],
    "visto_ficha": "2026-12-27T09:16:26+01:00",
-   "visto_clasificacion": "2026-12-27T09:16:36+01:00",
+   "visto_clasificacion": "2026-12-28T21:54:35+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -1555,11 +1555,30 @@
     }
    ],
    "visto_ficha": "2026-12-27T09:16:45+01:00",
-   "visto_clasificacion": "2026-12-27T09:16:55+01:00",
+   "visto_clasificacion": "2026-12-28T21:54:44+01:00",
    "clasificacion": {
     "filas": [
      {
       "pos": 1,
+      "equipo": "S.D. SAN MARTIN DE LA ARENA \"A\"",
+      "pts": 42,
+      "pj": 16,
+      "g": 14,
+      "e": 0,
+      "p": 2,
+      "ultimos": [
+       "G",
+       "G",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "asc",
+      "gf": 53,
+      "gc": 12
+     },
+     {
+      "pos": 2,
       "equipo": "AYRON CLUB \"A\"",
       "pts": 41,
       "pj": 16,
@@ -1576,25 +1595,6 @@
       "zona": "asc",
       "gf": 38,
       "gc": 13
-     },
-     {
-      "pos": 2,
-      "equipo": "S.D. SAN MARTIN DE LA ARENA \"A\"",
-      "pts": 39,
-      "pj": 15,
-      "g": 13,
-      "e": 0,
-      "p": 2,
-      "ultimos": [
-       "G",
-       "G",
-       "G",
-       "G",
-       "G"
-      ],
-      "zona": "asc",
-      "gf": 50,
-      "gc": 12
      },
      {
       "pos": 3,
@@ -1828,20 +1828,20 @@
       "pos": 15,
       "equipo": "S.D. PEÑA REVILLA",
       "pts": 10,
-      "pj": 15,
+      "pj": 16,
       "g": 2,
       "e": 4,
-      "p": 9,
+      "p": 10,
       "ultimos": [
-       "P",
        "P",
        "E",
        "G",
-       "E"
+       "E",
+       "P"
       ],
       "zona": "",
       "gf": 21,
-      "gc": 40
+      "gc": 43
      },
      {
       "pos": 16,
@@ -2171,30 +2171,49 @@
     }
    ],
    "visto_ficha": "2026-12-27T09:17:05+01:00",
-   "visto_clasificacion": "2026-12-27T09:17:15+01:00",
+   "visto_clasificacion": "2026-12-28T21:54:54+01:00",
    "clasificacion": {
     "filas": [
      {
       "pos": 1,
       "equipo": "C.D.E. TORANZO ALTO PAS",
       "pts": 24,
-      "pj": 9,
+      "pj": 10,
       "g": 8,
       "e": 0,
-      "p": 1,
+      "p": 2,
       "ultimos": [
        "G",
        "G",
        "G",
        "G",
-       "G"
+       "P"
       ],
       "zona": "asc",
       "gf": 21,
-      "gc": 4
+      "gc": 6
      },
      {
       "pos": 2,
+      "equipo": "A.D. ESTRELLA ROJA \"A\"",
+      "pts": 23,
+      "pj": 10,
+      "g": 7,
+      "e": 2,
+      "p": 1,
+      "ultimos": [
+       "E",
+       "E",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 36,
+      "gc": 7
+     },
+     {
+      "pos": 3,
       "equipo": "POLANCO C.F. \"C\"",
       "pts": 22,
       "pj": 9,
@@ -2213,7 +2232,26 @@
       "gc": 5
      },
      {
-      "pos": 3,
+      "pos": 4,
+      "equipo": "S.D. TORINA",
+      "pts": 20,
+      "pj": 10,
+      "g": 6,
+      "e": 2,
+      "p": 2,
+      "ultimos": [
+       "E",
+       "G",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 46,
+      "gc": 11
+     },
+     {
+      "pos": 5,
       "equipo": "C.D. BEZANA \"C\"",
       "pts": 20,
       "pj": 9,
@@ -2230,44 +2268,6 @@
       "zona": "",
       "gf": 38,
       "gc": 12
-     },
-     {
-      "pos": 4,
-      "equipo": "A.D. ESTRELLA ROJA \"A\"",
-      "pts": 20,
-      "pj": 9,
-      "g": 6,
-      "e": 2,
-      "p": 1,
-      "ultimos": [
-       "G",
-       "E",
-       "E",
-       "G",
-       "G"
-      ],
-      "zona": "",
-      "gf": 34,
-      "gc": 7
-     },
-     {
-      "pos": 5,
-      "equipo": "S.D. TORINA",
-      "pts": 17,
-      "pj": 9,
-      "g": 5,
-      "e": 2,
-      "p": 2,
-      "ultimos": [
-       "E",
-       "E",
-       "G",
-       "G",
-       "G"
-      ],
-      "zona": "",
-      "gf": 37,
-      "gc": 10
      },
      {
       "pos": 6,
@@ -2311,20 +2311,20 @@
       "pos": 8,
       "equipo": "C.D.E.DEL PISUEÑA \"B\"",
       "pts": 13,
-      "pj": 9,
+      "pj": 10,
       "g": 4,
       "e": 1,
-      "p": 4,
+      "p": 5,
       "ultimos": [
        "G",
-       "G",
        "E",
+       "P",
        "P",
        "P"
       ],
       "zona": "",
-      "gf": 32,
-      "gc": 28
+      "gf": 33,
+      "gc": 37
      },
      {
       "pos": 9,
@@ -2752,15 +2752,15 @@
     }
    ],
    "visto_ficha": "2026-12-27T09:21:36+01:00",
-   "visto_clasificacion": "2026-12-27T09:21:45+01:00",
+   "visto_clasificacion": "2026-12-28T21:55:04+01:00",
    "clasificacion": {
     "filas": [
      {
       "pos": 1,
       "equipo": "REAL RACING CLUB SAD \"A\"",
-      "pts": 42,
-      "pj": 14,
-      "g": 14,
+      "pts": 45,
+      "pj": 15,
+      "g": 15,
       "e": 0,
       "p": 0,
       "ultimos": [
@@ -2771,7 +2771,7 @@
        "G"
       ],
       "zona": "",
-      "gf": 72,
+      "gf": 86,
       "gc": 10
      },
      {
@@ -2854,20 +2854,20 @@
       "pos": 6,
       "equipo": "S.D. SOLARES-MEDIO CUDEYO \"A\"",
       "pts": 23,
-      "pj": 14,
+      "pj": 15,
       "g": 6,
       "e": 5,
-      "p": 3,
+      "p": 4,
       "ultimos": [
-       "G",
        "P",
        "E",
        "E",
+       "P",
        "P"
       ],
       "zona": "",
-      "gf": 42,
-      "gc": 25
+      "gf": 44,
+      "gc": 28
      },
      {
       "pos": 7,
@@ -2985,6 +2985,25 @@
      },
      {
       "pos": 13,
+      "equipo": "E.F. SANTANDER \"A\"",
+      "pts": 12,
+      "pj": 15,
+      "g": 4,
+      "e": 0,
+      "p": 11,
+      "ultimos": [
+       "P",
+       "P",
+       "P",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 15,
+      "gc": 45
+     },
+     {
+      "pos": 14,
       "equipo": "C.D. LAREDO \"A\"",
       "pts": 11,
       "pj": 14,
@@ -3003,7 +3022,7 @@
       "gc": 25
      },
      {
-      "pos": 14,
+      "pos": 15,
       "equipo": "DEPORTIVO PERINES",
       "pts": 10,
       "pj": 14,
@@ -3022,42 +3041,23 @@
       "gc": 33
      },
      {
-      "pos": 15,
-      "equipo": "E.F. SANTANDER \"A\"",
-      "pts": 9,
-      "pj": 14,
-      "g": 3,
-      "e": 0,
-      "p": 11,
-      "ultimos": [
-       "G",
-       "P",
-       "P",
-       "P",
-       "G"
-      ],
-      "zona": "",
-      "gf": 12,
-      "gc": 43
-     },
-     {
       "pos": 16,
       "equipo": "C.D.E. ATCO. MINEROS \"A\"",
       "pts": 9,
-      "pj": 14,
+      "pj": 15,
       "g": 3,
       "e": 0,
-      "p": 11,
+      "p": 12,
       "ultimos": [
-       "G",
        "G",
        "P",
        "G",
+       "P",
        "P"
       ],
       "zona": "desc",
       "gf": 21,
-      "gc": 66
+      "gc": 80
      },
      {
       "pos": 17,
@@ -4444,7 +4444,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000743341_escudo_cd_bezana.jpg",
      "campo": "Vargas",
      "acta": "244407",
-     "visto_acta": "2026-12-27T21:00:49+01:00",
+     "visto_acta": "2026-12-28T21:53:56+01:00",
      "goles": [],
      "acta_ok": true
     },
@@ -10203,7 +10203,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000623304_Escudo.jpg",
      "campo": "Pab. de Vargas",
      "acta": "256496",
-     "visto_acta": "2026-12-27T21:45:36+01:00",
+     "visto_acta": "2026-12-28T21:54:05+01:00",
      "goles": [],
      "acta_ok": true
     },
@@ -10589,7 +10589,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
      "campo": "Pab. de Entrambasaguas",
      "acta": "256897",
-     "visto_acta": "2026-12-27T21:45:45+01:00",
+     "visto_acta": "2026-12-28T21:54:15+01:00",
      "goles": [],
      "acta_ok": true
     },
