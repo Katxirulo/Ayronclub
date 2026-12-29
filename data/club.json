@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T21:45:26+01:00",
+ "actualizado": "2026-12-29T22:01:30+01:00",
  "equipos": {
   "1180": {
    "posicion": 7,
@@ -317,7 +317,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:45:44+01:00",
-   "visto_clasificacion": "2026-12-28T21:54:25+01:00",
+   "visto_clasificacion": "2026-12-29T22:00:52+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -398,6 +398,25 @@
      },
      {
       "pos": 5,
+      "equipo": "C.D. COLINDRES",
+      "pts": 27,
+      "pj": 16,
+      "g": 8,
+      "e": 3,
+      "p": 5,
+      "ultimos": [
+       "E",
+       "G",
+       "E",
+       "G",
+       "E"
+      ],
+      "zona": "",
+      "gf": 34,
+      "gc": 18
+     },
+     {
+      "pos": 6,
       "equipo": "S.D. TEXTIL ESCUDO",
       "pts": 27,
       "pj": 15,
@@ -414,25 +433,6 @@
       "zona": "",
       "gf": 29,
       "gc": 21
-     },
-     {
-      "pos": 6,
-      "equipo": "C.D. COLINDRES",
-      "pts": 26,
-      "pj": 15,
-      "g": 8,
-      "e": 2,
-      "p": 5,
-      "ultimos": [
-       "P",
-       "E",
-       "G",
-       "E",
-       "G"
-      ],
-      "zona": "",
-      "gf": 30,
-      "gc": 14
      },
      {
       "pos": 7,
@@ -646,21 +646,21 @@
      {
       "pos": 18,
       "equipo": "A.D. ESTRELLA ROJA",
-      "pts": 2,
-      "pj": 15,
+      "pts": 3,
+      "pj": 16,
       "g": 0,
-      "e": 2,
+      "e": 3,
       "p": 13,
       "ultimos": [
        "P",
        "P",
        "P",
        "P",
-       "P"
+       "E"
       ],
       "zona": "desc",
-      "gf": 9,
-      "gc": 40
+      "gf": 13,
+      "gc": 44
      }
     ],
     "ascensos": 4,
@@ -866,7 +866,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:45:54+01:00",
-   "visto_clasificacion": "2026-12-28T21:54:35+01:00",
+   "visto_clasificacion": "2026-12-29T22:01:02+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -1555,7 +1555,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:46:13+01:00",
-   "visto_clasificacion": "2026-12-28T21:54:44+01:00",
+   "visto_clasificacion": "2026-12-29T22:01:11+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -2171,7 +2171,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:46:23+01:00",
-   "visto_clasificacion": "2026-12-28T21:54:54+01:00",
+   "visto_clasificacion": "2026-12-29T22:01:21+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -2191,7 +2191,7 @@
       ],
       "zona": "asc",
       "gf": 21,
-      "gc": 6
+      "gc": 8
      },
      {
       "pos": 2,
@@ -2209,7 +2209,7 @@
        "G"
       ],
       "zona": "",
-      "gf": 36,
+      "gf": 38,
       "gc": 7
      },
      {
@@ -2752,7 +2752,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:46:32+01:00",
-   "visto_clasificacion": "2026-12-28T21:55:04+01:00",
+   "visto_clasificacion": "2026-12-29T22:01:30+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -2815,21 +2815,21 @@
      {
       "pos": 4,
       "equipo": "C.AT. PERINES",
-      "pts": 27,
-      "pj": 14,
-      "g": 8,
+      "pts": 30,
+      "pj": 15,
+      "g": 9,
       "e": 3,
       "p": 3,
       "ultimos": [
-       "P",
        "E",
        "G",
        "P",
+       "G",
        "G"
       ],
       "zona": "",
-      "gf": 44,
-      "gc": 16
+      "gf": 51,
+      "gc": 18
      },
      {
       "pos": 5,
@@ -3025,20 +3025,20 @@
       "pos": 15,
       "equipo": "DEPORTIVO PERINES",
       "pts": 10,
-      "pj": 14,
+      "pj": 15,
       "g": 3,
       "e": 1,
-      "p": 10,
+      "p": 11,
       "ultimos": [
+       "P",
+       "P",
+       "P",
        "G",
-       "P",
-       "P",
-       "P",
-       "G"
+       "P"
       ],
       "zona": "",
-      "gf": 12,
-      "gc": 33
+      "gf": 14,
+      "gc": 40
      },
      {
       "pos": 16,
