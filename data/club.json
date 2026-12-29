@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T09:31:55+01:00",
+ "actualizado": "2026-12-29T09:46:42+01:00",
  "equipos": {
   "1180": {
    "posicion": 7,
@@ -316,7 +316,7 @@
      "fecha": "2027-05-23"
     }
    ],
-   "visto_ficha": "2026-12-27T09:16:06+01:00",
+   "visto_ficha": "2026-12-29T09:45:44+01:00",
    "visto_clasificacion": "2026-12-28T21:54:25+01:00",
    "clasificacion": {
     "filas": [
@@ -787,11 +787,11 @@
      "local": "S D. SAN MARTIN DE LA ARENA",
      "visitante": "AYRON CLUB",
      "casa": false,
-     "fecha": "2027-01-03",
-     "hora": "12:45",
-     "visto_jornada": "2026-12-27T10:16:44+01:00",
+     "fecha": "2027-01-02",
+     "hora": "18:00",
      "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000735385_Escudo_club_formato_actualizado.png",
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "visto_jornada": "2026-12-29T09:46:04+01:00",
      "campo": "Suances"
     },
     {
@@ -865,7 +865,7 @@
      "fecha": "2027-04-11"
     }
    ],
-   "visto_ficha": "2026-12-27T09:16:26+01:00",
+   "visto_ficha": "2026-12-29T09:45:54+01:00",
    "visto_clasificacion": "2026-12-28T21:54:35+01:00",
    "clasificacion": {
     "filas": [
@@ -1236,7 +1236,7 @@
    }
   },
   "6211867": {
-   "posicion": 1,
+   "posicion": 2,
    "puntos": 41,
    "jugados": 16,
    "partidos": [
@@ -1554,7 +1554,7 @@
      "fecha": "2027-05-23"
     }
    ],
-   "visto_ficha": "2026-12-27T09:16:45+01:00",
+   "visto_ficha": "2026-12-29T09:46:13+01:00",
    "visto_clasificacion": "2026-12-28T21:54:44+01:00",
    "clasificacion": {
     "filas": [
@@ -2170,7 +2170,7 @@
      "fecha": "2027-05-09"
     }
    ],
-   "visto_ficha": "2026-12-27T09:17:05+01:00",
+   "visto_ficha": "2026-12-29T09:46:23+01:00",
    "visto_clasificacion": "2026-12-28T21:54:54+01:00",
    "clasificacion": {
     "filas": [
@@ -2751,7 +2751,7 @@
      "fecha": "2027-05-30"
     }
    ],
-   "visto_ficha": "2026-12-27T09:21:36+01:00",
+   "visto_ficha": "2026-12-29T09:46:32+01:00",
    "visto_clasificacion": "2026-12-28T21:55:04+01:00",
    "clasificacion": {
     "filas": [
@@ -3392,7 +3392,7 @@
      "fecha": "2027-05-16"
     }
    ],
-   "visto_ficha": "2026-12-27T09:21:55+01:00",
+   "visto_ficha": "2026-12-29T09:46:42+01:00",
    "visto_clasificacion": "2026-12-29T09:16:07+01:00",
    "clasificacion": {
     "filas": [
@@ -10726,7 +10726,7 @@
     }
    ],
    "visto_ficha": "2026-12-27T11:01:51+01:00",
-   "visto_clasificacion": "2026-12-27T11:02:01+01:00",
+   "visto_clasificacion": "2026-12-29T09:45:35+01:00",
    "clasificacion": {
     "filas": [
      {
