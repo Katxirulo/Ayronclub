@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T22:45:26+01:00",
+ "actualizado": "2026-12-31T01:00:06+01:00",
  "equipos": {
   "1180": {
    "posicion": 7,
@@ -317,7 +317,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:45:44+01:00",
-   "visto_clasificacion": "2026-12-29T22:00:52+01:00",
+   "visto_clasificacion": "2026-12-31T00:59:37+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -419,23 +419,42 @@
       "pos": 6,
       "equipo": "S.D. TEXTIL ESCUDO",
       "pts": 27,
-      "pj": 15,
+      "pj": 16,
       "g": 8,
       "e": 3,
-      "p": 4,
+      "p": 5,
       "ultimos": [
-       "G",
        "E",
        "G",
        "G",
-       "G"
+       "G",
+       "P"
       ],
       "zona": "",
-      "gf": 29,
-      "gc": 21
+      "gf": 30,
+      "gc": 23
      },
      {
       "pos": 7,
+      "equipo": "C.D. VALDALIGA",
+      "pts": 27,
+      "pj": 16,
+      "g": 9,
+      "e": 0,
+      "p": 7,
+      "ultimos": [
+       "P",
+       "P",
+       "G",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 25,
+      "gc": 23
+     },
+     {
+      "pos": 8,
       "equipo": "AYRON CLUB",
       "pts": 24,
       "pj": 15,
@@ -452,25 +471,6 @@
       "zona": "",
       "gf": 23,
       "gc": 17
-     },
-     {
-      "pos": 8,
-      "equipo": "C.D. VALDALIGA",
-      "pts": 24,
-      "pj": 15,
-      "g": 8,
-      "e": 0,
-      "p": 7,
-      "ultimos": [
-       "G",
-       "P",
-       "P",
-       "G",
-       "P"
-      ],
-      "zona": "",
-      "gf": 23,
-      "gc": 22
      },
      {
       "pos": 9,
@@ -866,7 +866,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:45:54+01:00",
-   "visto_clasificacion": "2026-12-29T22:01:02+01:00",
+   "visto_clasificacion": "2026-12-31T00:59:46+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -1555,7 +1555,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:46:13+01:00",
-   "visto_clasificacion": "2026-12-29T22:01:11+01:00",
+   "visto_clasificacion": "2026-12-31T00:59:56+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -1788,6 +1788,25 @@
      },
      {
       "pos": 13,
+      "equipo": "S.D. TEXTIL ESCUDO \"A\"",
+      "pts": 14,
+      "pj": 16,
+      "g": 4,
+      "e": 2,
+      "p": 10,
+      "ultimos": [
+       "P",
+       "P",
+       "G",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 26,
+      "gc": 42
+     },
+     {
+      "pos": 14,
       "equipo": "C.D. BEZANA \"B\"",
       "pts": 13,
       "pj": 15,
@@ -1804,25 +1823,6 @@
       "zona": "",
       "gf": 21,
       "gc": 35
-     },
-     {
-      "pos": 14,
-      "equipo": "S.D. TEXTIL ESCUDO \"A\"",
-      "pts": 11,
-      "pj": 15,
-      "g": 3,
-      "e": 2,
-      "p": 10,
-      "ultimos": [
-       "P",
-       "P",
-       "P",
-       "G",
-       "P"
-      ],
-      "zona": "",
-      "gf": 22,
-      "gc": 41
      },
      {
       "pos": 15,
@@ -1847,20 +1847,20 @@
       "pos": 16,
       "equipo": "A.D. MIOÑO",
       "pts": 9,
-      "pj": 15,
+      "pj": 16,
       "g": 2,
       "e": 3,
-      "p": 10,
+      "p": 11,
       "ultimos": [
        "P",
        "P",
-       "P",
        "E",
+       "P",
        "P"
       ],
       "zona": "",
-      "gf": 18,
-      "gc": 59
+      "gf": 19,
+      "gc": 63
      },
      {
       "pos": 17,
@@ -2171,7 +2171,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:46:23+01:00",
-   "visto_clasificacion": "2026-12-29T22:01:21+01:00",
+   "visto_clasificacion": "2026-12-31T01:00:06+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -4444,7 +4444,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000743341_escudo_cd_bezana.jpg",
      "campo": "Vargas",
      "acta": "244407",
-     "visto_acta": "2026-12-29T21:00:54+01:00",
+     "visto_acta": "2026-12-31T00:59:07+01:00",
      "goles": [],
      "acta_ok": true
     },
@@ -6873,7 +6873,67 @@
      "campo": "Vargas",
      "acta": "257678",
      "estado": "aplazado",
-     "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
+     "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS",
+     "visto_acta": "2026-12-31T00:58:58+01:00",
+     "goles": [
+      {
+       "min": 12,
+       "jugador": "ESPESO HOYUELA, ALISA",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 14,
+       "jugador": "VELASCO FERNÁNDEZ, GAEL",
+       "lado": "V",
+       "tipo": "normal"
+      },
+      {
+       "min": 28,
+       "jugador": "RIVAS LEZCANO, PABLO",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 36,
+       "jugador": "REVUELTA ORTIZ, JESÚS",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 38,
+       "jugador": "ARROYO CANTERO, MARCOS",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 41,
+       "jugador": "ARROYO CANTERO, MARCOS",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 45,
+       "jugador": "QUIJANO BURGOS, LUCAS",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 53,
+       "jugador": "MORA GONZALEZ, PABLO",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 56,
+       "jugador": "RODRIGUEZ GUTIERREZ, DIEGO",
+       "lado": "L",
+       "tipo": "normal"
+      }
+     ],
+     "acta_ok": true,
+     "gl_acta": 8,
+     "gv_acta": 1
     },
     {
      "j": 13,
@@ -10203,7 +10263,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000623304_Escudo.jpg",
      "campo": "Pab. de Vargas",
      "acta": "256496",
-     "visto_acta": "2026-12-29T21:01:04+01:00",
+     "visto_acta": "2026-12-31T00:59:17+01:00",
      "goles": [],
      "acta_ok": true
     },
@@ -10589,7 +10649,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
      "campo": "Pab. de Entrambasaguas",
      "acta": "256897",
-     "visto_acta": "2026-12-29T21:01:14+01:00",
+     "visto_acta": "2026-12-31T00:59:27+01:00",
      "goles": [],
      "acta_ok": true
     },
