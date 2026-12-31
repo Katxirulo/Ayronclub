@@ -168,7 +168,8 @@ def leer_ficha(eq, d):
         if hora_txt(cuando) or cambio_dia:
             p["hora"] = hora_txt(cuando)
         if cambio_dia:                       # aplazado a otro día: campo y acta se vuelven a mirar
-            p.pop("campo", None); p.pop("acta", None); p.pop("visto_jornada", None)
+            for k in ("campo", "acta", "visto_jornada", "estado", "nota", "goles", "acta_ok", "gl_acta", "gv_acta"):
+                p.pop(k, None)
         bs = [limpio(b.get_text()) for b in tds[2].find_all("b")]
         if len(bs) >= 2 and bs[0].isdigit() and bs[1].isdigit():
             gl, gv = int(bs[0]), int(bs[1])
@@ -283,6 +284,8 @@ def leer_acta(eq, p):
         print(f"  acta {p['acta']}: aún sin alineaciones")
         return
     p["goles"] = goles
+    if p.get("estado") == "aplazado":       # si hay acta con alineaciones, el partido se ha jugado
+        p.pop("estado", None); p.pop("nota", None)
     cuenta = [sum(1 for g in goles if g["lado"] == "L"), sum(1 for g in goles if g["lado"] == "V")]
     p["acta_ok"] = all(g["lado"] for g in goles) and (p.get("gl") is None or cuenta == [p["gl"], p["gv"]])
     if p.get("gl") is None and all(g["lado"] for g in goles):

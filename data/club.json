@@ -6872,8 +6872,6 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000735385_Escudo_club_formato_actualizado.png",
      "campo": "Vargas",
      "acta": "257678",
-     "estado": "aplazado",
-     "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS",
      "visto_acta": "2026-12-31T00:58:58+01:00",
      "goles": [
       {
@@ -7307,7 +7305,8 @@
     ],
     "ascensos": null,
     "descensos": null
-   }
+   },
+   "resultado_nuevo": true
   },
   "6211973": {
    "posicion": 9,
