@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T01:00:06+01:00",
+ "actualizado": "2026-12-31T07:38:16+01:00",
  "equipos": {
   "1180": {
    "posicion": 7,
@@ -2752,7 +2752,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:46:32+01:00",
-   "visto_clasificacion": "2026-12-29T22:01:30+01:00",
+   "visto_clasificacion": "2026-12-31T07:37:56+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -3393,7 +3393,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:46:42+01:00",
-   "visto_clasificacion": "2026-12-29T09:16:07+01:00",
+   "visto_clasificacion": "2026-12-31T07:38:06+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -3993,7 +3993,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T10:00:49+01:00",
-   "visto_clasificacion": "2026-12-29T09:16:17+01:00",
+   "visto_clasificacion": "2026-12-31T07:38:16+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -4444,7 +4444,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000743341_escudo_cd_bezana.jpg",
      "campo": "Vargas",
      "acta": "244407",
-     "visto_acta": "2026-12-31T00:59:07+01:00",
+     "visto_acta": "2026-12-31T07:37:27+01:00",
      "goles": [],
      "acta_ok": true
     },
@@ -6725,9 +6725,9 @@
    }
   },
   "7070562": {
-   "posicion": 4,
-   "puntos": 25,
-   "jugados": 11,
+   "posicion": 3,
+   "puntos": 28,
+   "jugados": 12,
    "partidos": [
     {
      "j": 1,
@@ -6931,7 +6931,9 @@
      ],
      "acta_ok": true,
      "gl_acta": 8,
-     "gv_acta": 1
+     "gv_acta": 1,
+     "gl": 8,
+     "gv": 1
     },
     {
      "j": 13,
@@ -7032,8 +7034,8 @@
      "fecha": "2027-04-25"
     }
    ],
-   "visto_ficha": "2026-12-29T10:01:37+01:00",
-   "visto_clasificacion": "2026-12-29T09:30:56+01:00",
+   "visto_ficha": "2026-12-31T07:37:07+01:00",
+   "visto_clasificacion": "2026-12-31T07:37:17+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -7076,6 +7078,44 @@
      },
      {
       "pos": 3,
+      "equipo": "AYRON CLUB \"C\"",
+      "pts": 28,
+      "pj": 12,
+      "g": 9,
+      "e": 1,
+      "p": 2,
+      "ultimos": [
+       "G",
+       "G",
+       "G",
+       "E",
+       "G"
+      ],
+      "zona": "",
+      "gf": 59,
+      "gc": 23
+     },
+     {
+      "pos": 4,
+      "equipo": "C.D.E. RAYO SANTA CRUZ \"A\"",
+      "pts": 27,
+      "pj": 12,
+      "g": 9,
+      "e": 0,
+      "p": 3,
+      "ultimos": [
+       "G",
+       "P",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 106,
+      "gc": 23
+     },
+     {
+      "pos": 5,
       "equipo": "S.D. NUEVA MONTAÑA \"B\"",
       "pts": 25,
       "pj": 11,
@@ -7092,44 +7132,6 @@
       "zona": "",
       "gf": 53,
       "gc": 20
-     },
-     {
-      "pos": 4,
-      "equipo": "AYRON CLUB \"C\"",
-      "pts": 25,
-      "pj": 11,
-      "g": 8,
-      "e": 1,
-      "p": 2,
-      "ultimos": [
-       "G",
-       "G",
-       "G",
-       "G",
-       "E"
-      ],
-      "zona": "",
-      "gf": 51,
-      "gc": 22
-     },
-     {
-      "pos": 5,
-      "equipo": "C.D.E. RAYO SANTA CRUZ \"A\"",
-      "pts": 24,
-      "pj": 11,
-      "g": 8,
-      "e": 0,
-      "p": 3,
-      "ultimos": [
-       "P",
-       "G",
-       "P",
-       "G",
-       "G"
-      ],
-      "zona": "",
-      "gf": 95,
-      "gc": 23
      },
      {
       "pos": 6,
@@ -7171,25 +7173,6 @@
      },
      {
       "pos": 8,
-      "equipo": "E.D.M. CARTES \"C\"",
-      "pts": 13,
-      "pj": 11,
-      "g": 4,
-      "e": 1,
-      "p": 6,
-      "ultimos": [
-       "G",
-       "P",
-       "E",
-       "G",
-       "P"
-      ],
-      "zona": "",
-      "gf": 34,
-      "gc": 44
-     },
-     {
-      "pos": 9,
       "equipo": "S.D. TEXTIL ESCUDO \"E\"",
       "pts": 13,
       "pj": 11,
@@ -7208,7 +7191,7 @@
       "gc": 36
      },
      {
-      "pos": 10,
+      "pos": 9,
       "equipo": "C.D. BEZANA \"C\"",
       "pts": 13,
       "pj": 11,
@@ -7227,23 +7210,42 @@
       "gc": 46
      },
      {
-      "pos": 11,
-      "equipo": "S.D. SAN MARTIN DE LA ARENA \"C\"",
-      "pts": 5,
-      "pj": 11,
-      "g": 1,
-      "e": 2,
-      "p": 8,
+      "pos": 10,
+      "equipo": "E.D.M. CARTES \"C\"",
+      "pts": 13,
+      "pj": 12,
+      "g": 4,
+      "e": 1,
+      "p": 7,
       "ultimos": [
        "P",
        "E",
-       "E",
+       "G",
        "P",
        "P"
       ],
       "zona": "",
-      "gf": 13,
-      "gc": 66
+      "gf": 34,
+      "gc": 55
+     },
+     {
+      "pos": 11,
+      "equipo": "S.D. SAN MARTIN DE LA ARENA \"C\"",
+      "pts": 5,
+      "pj": 12,
+      "g": 1,
+      "e": 2,
+      "p": 9,
+      "ultimos": [
+       "E",
+       "E",
+       "P",
+       "P",
+       "P"
+      ],
+      "zona": "",
+      "gf": 14,
+      "gc": 74
      },
      {
       "pos": 12,
@@ -7305,8 +7307,7 @@
     ],
     "ascensos": null,
     "descensos": null
-   },
-   "resultado_nuevo": true
+   }
   },
   "6211973": {
    "posicion": 9,
@@ -10262,7 +10263,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000623304_Escudo.jpg",
      "campo": "Pab. de Vargas",
      "acta": "256496",
-     "visto_acta": "2026-12-31T00:59:17+01:00",
+     "visto_acta": "2026-12-31T07:37:36+01:00",
      "goles": [],
      "acta_ok": true
     },
@@ -10648,7 +10649,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
      "campo": "Pab. de Entrambasaguas",
      "acta": "256897",
-     "visto_acta": "2026-12-31T00:59:27+01:00",
+     "visto_acta": "2026-12-31T07:37:46+01:00",
      "goles": [],
      "acta_ok": true
     },
