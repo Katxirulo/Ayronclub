@@ -361,7 +361,8 @@ def tareas(equipos, datos):
                           lambda eq=eq, p=p: leer_acta(eq, p)))
             # 3) página de la jornada: campo y código de acta de los partidos de esta semana
             if -3 <= dias <= 7 and p.get("estado") != "aplazado" or (p.get("estado") == "aplazado" and -1 <= dias <= 14):
-                falta = not p.get("campo") or (not p.get("acta") and ahora() > ini - timedelta(hours=2))
+                falta = not p.get("campo") or (not p.get("acta") and ahora() > ini - timedelta(hours=2)) \
+                    or (0 <= dias <= 3 and p.get("gl") is None and hace(p.get("visto_jornada"), hours=12))  # cambios de campo u hora
                 if falta:
                     espera = timedelta(minutes=30) if abs(dias) <= 1 else timedelta(hours=8)
                     if hace(p.get("visto_jornada"), seconds=espera.total_seconds()):
