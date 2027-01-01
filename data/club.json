@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T10:16:37+01:00",
+ "actualizado": "2027-01-01T10:30:41+01:00",
  "equipos": {
   "1180": {
    "posicion": 8,
@@ -10676,7 +10676,8 @@
      "local": "AYRON CLUB \"B\"",
      "visitante": "C.D. ARENAS DE FRAJANAS",
      "casa": true,
-     "fecha": "2027-01-10"
+     "fecha": "2027-01-10",
+     "hora": "11:00"
     },
     {
      "j": 7,
@@ -10791,7 +10792,7 @@
      "fecha": "2027-05-23"
     }
    ],
-   "visto_ficha": "2026-12-29T10:16:18+01:00",
+   "visto_ficha": "2027-01-01T10:30:41+01:00",
    "visto_clasificacion": "2027-01-01T09:31:34+01:00",
    "clasificacion": {
     "filas": [
