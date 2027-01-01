@@ -1,8 +1,8 @@
 {
- "actualizado": "2027-01-01T09:16:42+01:00",
+ "actualizado": "2027-01-01T09:31:53+01:00",
  "equipos": {
   "1180": {
-   "posicion": 7,
+   "posicion": 8,
    "puntos": 24,
    "jugados": 15,
    "partidos": [
@@ -316,7 +316,7 @@
      "fecha": "2027-05-23"
     }
    ],
-   "visto_ficha": "2026-12-29T09:45:44+01:00",
+   "visto_ficha": "2027-01-01T09:31:44+01:00",
    "visto_clasificacion": "2027-01-01T09:01:19+01:00",
    "clasificacion": {
     "filas": [
@@ -865,7 +865,7 @@
      "fecha": "2027-04-11"
     }
    ],
-   "visto_ficha": "2026-12-29T09:45:54+01:00",
+   "visto_ficha": "2027-01-01T09:31:53+01:00",
    "visto_clasificacion": "2027-01-01T09:01:29+01:00",
    "clasificacion": {
     "filas": [
@@ -8209,7 +8209,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T10:01:56+01:00",
-   "visto_clasificacion": "2026-12-29T09:31:16+01:00",
+   "visto_clasificacion": "2027-01-01T09:30:45+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -8769,7 +8769,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T10:15:39+01:00",
-   "visto_clasificacion": "2026-12-29T09:31:25+01:00",
+   "visto_clasificacion": "2027-01-01T09:30:55+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -9359,7 +9359,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T10:15:49+01:00",
-   "visto_clasificacion": "2026-12-29T09:31:35+01:00",
+   "visto_clasificacion": "2027-01-01T09:31:05+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -9939,7 +9939,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T10:15:59+01:00",
-   "visto_clasificacion": "2026-12-29T09:31:45+01:00",
+   "visto_clasificacion": "2027-01-01T09:31:15+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -10400,7 +10400,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T10:16:09+01:00",
-   "visto_clasificacion": "2026-12-29T09:31:55+01:00",
+   "visto_clasificacion": "2027-01-01T09:31:24+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -10786,7 +10786,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T10:16:18+01:00",
-   "visto_clasificacion": "2026-12-29T09:45:35+01:00",
+   "visto_clasificacion": "2027-01-01T09:31:34+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -10812,11 +10812,12 @@
       "pos": 2,
       "equipo": "AA. VV. LA MARISMA",
       "pts": 0,
-      "pj": 4,
+      "pj": 5,
       "g": 0,
-      "e": 4,
+      "e": 5,
       "p": 0,
       "ultimos": [
+       "E",
        "E",
        "E",
        "E",
@@ -10899,11 +10900,12 @@
       "pos": 7,
       "equipo": "C.D. REVILLA \"B\"",
       "pts": 0,
-      "pj": 4,
+      "pj": 5,
       "g": 0,
-      "e": 4,
+      "e": 5,
       "p": 0,
       "ultimos": [
+       "E",
        "E",
        "E",
        "E",
