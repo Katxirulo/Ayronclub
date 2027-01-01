@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T09:02:00+01:00",
+ "actualizado": "2027-01-01T09:16:42+01:00",
  "equipos": {
   "1180": {
    "posicion": 7,
@@ -3393,7 +3393,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:46:42+01:00",
-   "visto_clasificacion": "2026-12-31T07:38:06+01:00",
+   "visto_clasificacion": "2027-01-01T09:15:32+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -3993,7 +3993,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T10:00:49+01:00",
-   "visto_clasificacion": "2026-12-31T07:38:16+01:00",
+   "visto_clasificacion": "2027-01-01T09:15:42+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -4574,7 +4574,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T10:00:59+01:00",
-   "visto_clasificacion": "2026-12-29T09:16:27+01:00",
+   "visto_clasificacion": "2027-01-01T09:15:52+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -5201,7 +5201,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T10:01:08+01:00",
-   "visto_clasificacion": "2026-12-29T09:16:37+01:00",
+   "visto_clasificacion": "2027-01-01T09:16:02+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -5264,17 +5264,17 @@
      {
       "pos": 4,
       "equipo": "E.D.M. SANTILLANA DEL MAR \"A\"",
-      "pts": 27,
-      "pj": 12,
+      "pts": 28,
+      "pj": 13,
       "g": 8,
-      "e": 3,
+      "e": 4,
       "p": 1,
       "ultimos": [
-       "E",
        "G",
        "E",
        "G",
-       "G"
+       "G",
+       "E"
       ],
       "zona": "",
       "gf": 65,
@@ -5358,6 +5358,25 @@
      },
      {
       "pos": 9,
+      "equipo": "C.D.E.DEL PISUEÑA",
+      "pts": 14,
+      "pj": 13,
+      "g": 4,
+      "e": 2,
+      "p": 7,
+      "ultimos": [
+       "P",
+       "P",
+       "G",
+       "P",
+       "E"
+      ],
+      "zona": "",
+      "gf": 26,
+      "gc": 37
+     },
+     {
+      "pos": 10,
       "equipo": "S.D. SAN MARTIN DE LA ARENA \"B\"",
       "pts": 14,
       "pj": 12,
@@ -5374,25 +5393,6 @@
       "zona": "",
       "gf": 16,
       "gc": 41
-     },
-     {
-      "pos": 10,
-      "equipo": "C.D.E.DEL PISUEÑA",
-      "pts": 13,
-      "pj": 12,
-      "g": 4,
-      "e": 1,
-      "p": 7,
-      "ultimos": [
-       "G",
-       "P",
-       "P",
-       "G",
-       "P"
-      ],
-      "zona": "",
-      "gf": 26,
-      "gc": 37
      },
      {
       "pos": 11,
@@ -5791,7 +5791,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T10:01:18+01:00",
-   "visto_clasificacion": "2026-12-29T09:16:47+01:00",
+   "visto_clasificacion": "2027-01-01T09:16:12+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -6412,7 +6412,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T10:01:27+01:00",
-   "visto_clasificacion": "2026-12-29T09:30:46+01:00",
+   "visto_clasificacion": "2027-01-01T09:16:22+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -7035,7 +7035,7 @@
     }
    ],
    "visto_ficha": "2026-12-31T07:37:07+01:00",
-   "visto_clasificacion": "2026-12-31T07:37:17+01:00",
+   "visto_clasificacion": "2027-01-01T09:16:32+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -7600,26 +7600,26 @@
     }
    ],
    "visto_ficha": "2026-12-29T10:01:46+01:00",
-   "visto_clasificacion": "2026-12-29T09:31:06+01:00",
+   "visto_clasificacion": "2027-01-01T09:16:42+01:00",
    "clasificacion": {
     "filas": [
      {
       "pos": 1,
       "equipo": "R.S. GIMNASTICA \"A\"",
-      "pts": 40,
-      "pj": 14,
-      "g": 13,
+      "pts": 43,
+      "pj": 15,
+      "g": 14,
       "e": 1,
       "p": 0,
       "ultimos": [
        "G",
        "G",
-       "G",
        "E",
+       "G",
        "G"
       ],
       "zona": "",
-      "gf": 85,
+      "gf": 90,
       "gc": 8
      },
      {
@@ -7797,20 +7797,20 @@
       "pos": 11,
       "equipo": "C.D. LAREDO \"A\"",
       "pts": 16,
-      "pj": 14,
+      "pj": 15,
       "g": 5,
       "e": 1,
-      "p": 8,
+      "p": 9,
       "ultimos": [
-       "G",
        "E",
        "P",
        "P",
-       "G"
+       "G",
+       "P"
       ],
       "zona": "",
       "gf": 47,
-      "gc": 48
+      "gc": 53
      },
      {
       "pos": 12,
