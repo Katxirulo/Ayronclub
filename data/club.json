@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T07:38:16+01:00",
+ "actualizado": "2027-01-01T09:02:00+01:00",
  "equipos": {
   "1180": {
    "posicion": 7,
@@ -317,7 +317,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:45:44+01:00",
-   "visto_clasificacion": "2026-12-31T00:59:37+01:00",
+   "visto_clasificacion": "2027-01-01T09:01:19+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -866,7 +866,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:45:54+01:00",
-   "visto_clasificacion": "2026-12-31T00:59:46+01:00",
+   "visto_clasificacion": "2027-01-01T09:01:29+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -1555,7 +1555,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:46:13+01:00",
-   "visto_clasificacion": "2026-12-31T00:59:56+01:00",
+   "visto_clasificacion": "2027-01-01T09:01:39+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -2171,7 +2171,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:46:23+01:00",
-   "visto_clasificacion": "2026-12-31T01:00:06+01:00",
+   "visto_clasificacion": "2027-01-01T09:01:50+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -2752,7 +2752,7 @@
     }
    ],
    "visto_ficha": "2026-12-29T09:46:32+01:00",
-   "visto_clasificacion": "2026-12-31T07:37:56+01:00",
+   "visto_clasificacion": "2027-01-01T09:02:00+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -4444,7 +4444,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000743341_escudo_cd_bezana.jpg",
      "campo": "Vargas",
      "acta": "244407",
-     "visto_acta": "2026-12-31T07:37:27+01:00",
+     "visto_acta": "2027-01-01T09:00:49+01:00",
      "goles": [],
      "acta_ok": true
     },
@@ -10263,7 +10263,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000623304_Escudo.jpg",
      "campo": "Pab. de Vargas",
      "acta": "256496",
-     "visto_acta": "2026-12-31T07:37:36+01:00",
+     "visto_acta": "2027-01-01T09:00:59+01:00",
      "goles": [],
      "acta_ok": true
     },
@@ -10649,7 +10649,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
      "campo": "Pab. de Entrambasaguas",
      "acta": "256897",
-     "visto_acta": "2026-12-31T07:37:46+01:00",
+     "visto_acta": "2027-01-01T09:01:09+01:00",
      "goles": [],
      "acta_ok": true
     },
