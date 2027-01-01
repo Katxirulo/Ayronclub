@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T09:45:45+01:00",
+ "actualizado": "2027-01-01T10:01:57+01:00",
  "equipos": {
   "1180": {
    "posicion": 8,
@@ -1432,7 +1432,8 @@
      "local": "C.AT. PERINES \"B\"",
      "visitante": "AYRON CLUB \"A\"",
      "casa": false,
-     "fecha": "2027-01-10"
+     "fecha": "2027-01-10",
+     "hora": "13:00"
     },
     {
      "j": 18,
@@ -1554,7 +1555,7 @@
      "fecha": "2027-05-23"
     }
    ],
-   "visto_ficha": "2026-12-29T09:46:13+01:00",
+   "visto_ficha": "2027-01-01T10:00:49+01:00",
    "visto_clasificacion": "2027-01-01T09:01:39+01:00",
    "clasificacion": {
     "filas": [
@@ -2170,7 +2171,7 @@
      "fecha": "2027-05-09"
     }
    ],
-   "visto_ficha": "2026-12-29T09:46:23+01:00",
+   "visto_ficha": "2027-01-01T10:00:59+01:00",
    "visto_clasificacion": "2027-01-01T09:01:50+01:00",
    "clasificacion": {
     "filas": [
@@ -2622,7 +2623,8 @@
      "local": "DEPORTIVO PERINES",
      "visitante": "AYRON CLUB \"A\"",
      "casa": false,
-     "fecha": "2027-01-10"
+     "fecha": "2027-01-09",
+     "hora": "12:30"
     },
     {
      "j": 17,
@@ -2751,7 +2753,7 @@
      "fecha": "2027-05-30"
     }
    ],
-   "visto_ficha": "2026-12-29T09:46:32+01:00",
+   "visto_ficha": "2027-01-01T10:01:09+01:00",
    "visto_clasificacion": "2027-01-01T09:02:00+01:00",
    "clasificacion": {
     "filas": [
@@ -3392,7 +3394,7 @@
      "fecha": "2027-05-16"
     }
    ],
-   "visto_ficha": "2026-12-29T09:46:42+01:00",
+   "visto_ficha": "2027-01-01T10:01:19+01:00",
    "visto_clasificacion": "2027-01-01T09:15:32+01:00",
    "clasificacion": {
     "filas": [
@@ -3884,7 +3886,8 @@
      "local": "C.AT. PERINES \"A\"",
      "visitante": "AYRON CLUB \"A\"",
      "casa": false,
-     "fecha": "2027-01-10"
+     "fecha": "2027-01-09",
+     "hora": "10:45"
     },
     {
      "j": 16,
@@ -3992,7 +3995,7 @@
      "fecha": "2027-05-09"
     }
    ],
-   "visto_ficha": "2026-12-29T10:00:49+01:00",
+   "visto_ficha": "2027-01-01T10:01:28+01:00",
    "visto_clasificacion": "2027-01-01T09:15:42+01:00",
    "clasificacion": {
     "filas": [
@@ -4573,7 +4576,7 @@
      "fecha": "2027-05-09"
     }
    ],
-   "visto_ficha": "2026-12-29T10:00:59+01:00",
+   "visto_ficha": "2027-01-01T10:01:38+01:00",
    "visto_clasificacion": "2027-01-01T09:15:52+01:00",
    "clasificacion": {
     "filas": [
@@ -5200,7 +5203,7 @@
      "fecha": "2027-05-09"
     }
    ],
-   "visto_ficha": "2026-12-29T10:01:08+01:00",
+   "visto_ficha": "2027-01-01T10:01:48+01:00",
    "visto_clasificacion": "2027-01-01T09:16:02+01:00",
    "clasificacion": {
     "filas": [
@@ -5790,7 +5793,7 @@
      "fecha": "2027-05-02"
     }
    ],
-   "visto_ficha": "2026-12-29T10:01:18+01:00",
+   "visto_ficha": "2027-01-01T10:01:57+01:00",
    "visto_clasificacion": "2027-01-01T09:16:12+01:00",
    "clasificacion": {
     "filas": [
