@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T17:16:44+01:00",
+ "actualizado": "2027-01-01T17:30:42+01:00",
  "equipos": {
   "1180": {
    "posicion": 8,
@@ -10325,10 +10325,13 @@
      "casa": true,
      "fecha": "2027-01-03",
      "hora": "11:00",
-     "visto_jornada": "2026-12-27T11:01:31+01:00",
+     "visto_jornada": "2027-01-01T17:30:42+01:00",
      "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000697625_logo_lasallesantander1.png",
-     "campo": "Pab. de Vargas"
+     "campo": "Pab. de Vargas",
+     "acta": "257602",
+     "estado": "aplazado",
+     "nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
     },
     {
      "j": 6,
