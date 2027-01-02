@@ -141,6 +141,14 @@ def cuadrar(p):
             p.pop(k, None)
 
 
+def reprogramado(p):
+    """El partido aplazado ya tiene fecha nueva. La federación deja puesto el aviso de la suspensión
+    anterior, así que se guarda ese texto en susp_nota para no volver a tomarlo por un aplazamiento."""
+    if p.get("estado") == "aplazado" and p.get("nota"):
+        p["susp_nota"] = p["nota"]
+    p.pop("estado", None); p.pop("nota", None)
+
+
 # ---------------------------------------------------------------------------- lectores
 def leer_grupo(eq, d):
     """Busca el grupo de esta temporada del equipo (solo si falta en equipos.json)."""
@@ -186,6 +194,7 @@ def leer_ficha(eq, d):
         if hora_txt(cuando) or cambio_dia:
             p["hora"] = hora_txt(cuando)
         if cambio_dia:                       # aplazado a otro día: campo y acta se vuelven a mirar
+            reprogramado(p)
             for k in ("campo", "acta", "visto_jornada", "estado", "nota", "goles", "acta_ok", "gl_acta", "gv_acta"):
                 p.pop(k, None)
         bs = [limpio(b.get_text()) for b in tds[2].find_all("b")]
@@ -230,6 +239,8 @@ def leer_jornada(eq, d, p):
         h = next((hora_txt(x) for x in horarios if hora_txt(x) and not fecha_iso(x)), "")
         empezado = inicio(p) is not None and inicio(p) <= ahora()
         if f and (not empezado or f != p.get("fecha")):   # una vez empezado no se toca la hora (la federación la cambia)
+            if p.get("fecha") and f != p["fecha"]:
+                reprogramado(p)
             p["fecha"] = f
             if h:
                 p["hora"] = h
@@ -241,12 +252,17 @@ def leer_jornada(eq, d, p):
             p["acta"] = re.search(r"CodActa=(\d+)", a["href"], re.I).group(1)
         txt = norm((tabla or fila).get_text(" "))
         aviso = (tabla or fila).find(attrs={"onmouseover": re.compile("showhint")})
+        nota = limpio(re.sub(r"^showhint\('|',\s*this\)$", "", aviso["onmouseover"])) if aviso else ""
         if re.search(r"EN JUEGO|DESCANSO|DIRECTO", txt):
             p["estado"] = "en_juego"
+        elif nota and nota == p.get("susp_nota"):       # aviso antiguo: ya tiene fecha nueva
+            p.pop("estado", None); p.pop("nota", None)
+            m = re.search(r"\w*(APLAZAD|SUSPENDID)\w*", txt)
+            print(f"  (aviso de suspensión antiguo; en el texto: {m.group(0) if m else 'nada'})")
         elif re.search(r"APLAZAD|SUSPENDID", txt) or (aviso and re.search(r"SUSPEN|APLAZ", norm(aviso["onmouseover"]))):
             p["estado"] = "aplazado"
-            if aviso:
-                p["nota"] = limpio(re.sub(r"^showhint\('|',\s*this\)$", "", aviso["onmouseover"]))
+            if nota:
+                p["nota"] = nota
         else:
             p.pop("estado", None)
         print(f"  jornada {p['j']} {eq['categoria']}: {p.get('fecha')} {p.get('hora', '')} {p.get('campo', '')} acta {p.get('acta', '-')} {p.get('estado', '')}")
@@ -370,8 +386,8 @@ def tareas(equipos, datos):
             fin = ini + dur
             dias = (ini.date() - hoy).days
             # 1) partido terminado hoy/ayer sin resultado en la ficha
-            if p.get("gl") is None and ahora() > fin and ahora() - fin < timedelta(days=3) and p.get("estado") != "aplazado" \
-                    and hace(d.get("visto_ficha"), minutes=25):
+            if p.get("gl") is None and ahora() > fin and ahora() - fin < timedelta(days=3) \
+                    and hace(d.get("visto_ficha"), minutes=120 if p.get("estado") == "aplazado" else 25):
                 t.append((1, f"ficha (resultado) {eq['categoria']}", lambda eq=eq, d=d: leer_ficha(eq, d)))
             # 2) acta (goleadores): cuando ya ha terminado y hay código de acta
             if p.get("acta") and not p.get("acta_ok") and ahora() > fin and ahora() - fin < timedelta(days=4) \

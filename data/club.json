@@ -184,13 +184,11 @@
      "casa": true,
      "fecha": "2027-01-02",
      "hora": "18:00",
-     "visto_jornada": "2027-01-02T09:00:46+01:00",
      "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000698307_Escido_Verde.JPG",
      "campo": "Vargas",
      "acta": "257370",
-     "estado": "aplazado",
-     "nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
+     "susp_nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
     },
     {
      "j": 17,
@@ -797,8 +795,7 @@
      "visto_jornada": "2027-01-02T09:00:56+01:00",
      "campo": "Suances",
      "acta": "257819",
-     "estado": "aplazado",
-     "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
+     "susp_nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
     },
     {
      "j": 10,
@@ -2064,13 +2061,11 @@
      "casa": true,
      "fecha": "2027-01-03",
      "hora": "15:30",
-     "visto_jornada": "2027-01-02T09:01:06+01:00",
      "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000048_1072_Cervantes.jpg",
      "campo": "Vargas",
      "acta": "257510",
-     "estado": "aplazado",
-     "nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
+     "susp_nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
     },
     {
      "j": 11,
@@ -2637,8 +2632,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
      "campo": "Mioño Estacion",
      "acta": "257541",
-     "estado": "aplazado",
-     "nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
+     "susp_nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
     },
     {
      "j": 16,
@@ -3300,8 +3294,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
      "campo": "Cabezón de la Sal",
      "acta": "257577",
-     "estado": "aplazado",
-     "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
+     "susp_nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
     },
     {
      "j": 14,
@@ -4531,13 +4524,11 @@
      "casa": false,
      "fecha": "2027-01-02",
      "hora": "13:00",
-     "visto_jornada": "2027-01-02T09:01:44+01:00",
      "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000691196_textil_escudo.png",
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
      "campo": "Cabezón de la Sal",
      "acta": "257642",
-     "estado": "aplazado",
-     "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
+     "susp_nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
     },
     {
      "j": 15,
@@ -5171,8 +5162,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000699571_Shield_of_CF_Vimenor.png",
      "campo": "Vargas",
      "acta": "257733",
-     "estado": "aplazado",
-     "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
+     "susp_nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
     },
     {
      "j": 15,
@@ -5771,9 +5761,8 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
      "campo": "Puente San Miguel",
      "acta": "257767",
-     "estado": "aplazado",
-     "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS",
-     "visto_acta": "2027-01-02T14:15:32+01:00"
+     "visto_acta": "2027-01-02T14:15:32+01:00",
+     "susp_nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
     },
     {
      "j": 16,
@@ -7603,8 +7592,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000691196_textil_escudo.png",
      "campo": "Vargas",
      "acta": "257695",
-     "estado": "aplazado",
-     "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
+     "susp_nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
     },
     {
      "j": 16,
@@ -8216,8 +8204,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000699571_Shield_of_CF_Vimenor.png",
      "campo": "Vargas",
      "acta": "257648",
-     "estado": "aplazado",
-     "nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
+     "susp_nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
     },
     {
      "j": 16,
@@ -9409,8 +9396,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000670733_Escudo_Pe_a_Revilla.jpg",
      "campo": "Pab. de Vargas",
      "acta": "257456",
-     "estado": "aplazado",
-     "nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
+     "susp_nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
     },
     {
      "j": 12,
@@ -10012,8 +9998,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
      "campo": "Pab. Jose Escandón",
      "acta": "257518",
-     "estado": "aplazado",
-     "nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
+     "susp_nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
     },
     {
      "j": 11,
@@ -10471,8 +10456,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000697625_logo_lasallesantander1.png",
      "campo": "Pab. de Vargas",
      "acta": "257602",
-     "estado": "aplazado",
-     "nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
+     "susp_nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
     },
     {
      "j": 6,
