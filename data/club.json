@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T15:00:51+01:00",
+ "actualizado": "2027-01-02T15:16:45+01:00",
  "equipos": {
   "1180": {
    "posicion": 8,
@@ -319,7 +319,7 @@
     }
    ],
    "visto_ficha": "2027-01-02T10:15:53+01:00",
-   "visto_clasificacion": "2027-01-02T09:31:49+01:00",
+   "visto_clasificacion": "2027-01-02T15:15:36+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -875,7 +875,7 @@
     }
    ],
    "visto_ficha": "2027-01-02T10:16:03+01:00",
-   "visto_clasificacion": "2027-01-02T09:45:30+01:00",
+   "visto_clasificacion": "2027-01-02T15:15:46+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -1565,7 +1565,7 @@
     }
    ],
    "visto_ficha": "2027-01-02T10:16:23+01:00",
-   "visto_clasificacion": "2027-01-02T09:45:40+01:00",
+   "visto_clasificacion": "2027-01-02T15:15:56+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -2188,11 +2188,30 @@
     }
    ],
    "visto_ficha": "2027-01-02T10:16:33+01:00",
-   "visto_clasificacion": "2027-01-02T09:45:50+01:00",
+   "visto_clasificacion": "2027-01-02T15:16:06+01:00",
    "clasificacion": {
     "filas": [
      {
       "pos": 1,
+      "equipo": "POLANCO C.F. \"C\"",
+      "pts": 25,
+      "pj": 10,
+      "g": 8,
+      "e": 1,
+      "p": 1,
+      "ultimos": [
+       "G",
+       "G",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "asc",
+      "gf": 41,
+      "gc": 5
+     },
+     {
+      "pos": 2,
       "equipo": "C.D.E. TORANZO ALTO PAS",
       "pts": 24,
       "pj": 10,
@@ -2206,12 +2225,12 @@
        "G",
        "P"
       ],
-      "zona": "asc",
+      "zona": "",
       "gf": 21,
       "gc": 8
      },
      {
-      "pos": 2,
+      "pos": 3,
       "equipo": "A.D. ESTRELLA ROJA \"A\"",
       "pts": 23,
       "pj": 10,
@@ -2228,25 +2247,6 @@
       "zona": "",
       "gf": 38,
       "gc": 7
-     },
-     {
-      "pos": 3,
-      "equipo": "POLANCO C.F. \"C\"",
-      "pts": 22,
-      "pj": 9,
-      "g": 7,
-      "e": 1,
-      "p": 1,
-      "ultimos": [
-       "P",
-       "G",
-       "G",
-       "G",
-       "G"
-      ],
-      "zona": "",
-      "gf": 40,
-      "gc": 5
      },
      {
       "pos": 4,
@@ -2366,20 +2366,20 @@
       "pos": 10,
       "equipo": "E.D.M. SANTILLANA DEL MAR \"B\"",
       "pts": 10,
-      "pj": 9,
+      "pj": 10,
       "g": 3,
       "e": 1,
-      "p": 5,
+      "p": 6,
       "ultimos": [
-       "E",
        "P",
        "G",
+       "P",
        "P",
        "P"
       ],
       "zona": "",
       "gf": 25,
-      "gc": 35
+      "gc": 36
      },
      {
       "pos": 11,
@@ -2776,7 +2776,7 @@
     }
    ],
    "visto_ficha": "2027-01-02T10:45:32+01:00",
-   "visto_clasificacion": "2027-01-02T09:46:00+01:00",
+   "visto_clasificacion": "2027-01-02T15:16:16+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -2858,24 +2858,43 @@
      {
       "pos": 5,
       "equipo": "C.D. MONTE \"A\"",
-      "pts": 24,
-      "pj": 14,
-      "g": 8,
+      "pts": 27,
+      "pj": 15,
+      "g": 9,
       "e": 0,
       "p": 6,
       "ultimos": [
+       "P",
+       "P",
        "G",
-       "P",
-       "P",
        "G",
        "G"
       ],
       "zona": "",
-      "gf": 39,
-      "gc": 34
+      "gf": 43,
+      "gc": 35
      },
      {
       "pos": 6,
+      "equipo": "C.D. AMISTAD SNIACE \"A\"",
+      "pts": 25,
+      "pj": 15,
+      "g": 8,
+      "e": 1,
+      "p": 6,
+      "ultimos": [
+       "G",
+       "G",
+       "G",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 38,
+      "gc": 28
+     },
+     {
+      "pos": 7,
       "equipo": "S.D. SOLARES-MEDIO CUDEYO \"A\"",
       "pts": 23,
       "pj": 15,
@@ -2894,7 +2913,26 @@
       "gc": 28
      },
      {
-      "pos": 7,
+      "pos": 8,
+      "equipo": "C.D. COLINDRES",
+      "pts": 23,
+      "pj": 15,
+      "g": 7,
+      "e": 2,
+      "p": 6,
+      "ultimos": [
+       "G",
+       "E",
+       "E",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 33,
+      "gc": 45
+     },
+     {
+      "pos": 9,
       "equipo": "C.D. MARINA SPORT \"A\"",
       "pts": 22,
       "pj": 14,
@@ -2913,26 +2951,7 @@
       "gc": 16
      },
      {
-      "pos": 8,
-      "equipo": "C.D. AMISTAD SNIACE \"A\"",
-      "pts": 22,
-      "pj": 14,
-      "g": 7,
-      "e": 1,
-      "p": 6,
-      "ultimos": [
-       "P",
-       "G",
-       "G",
-       "G",
-       "P"
-      ],
-      "zona": "",
-      "gf": 35,
-      "gc": 26
-     },
-     {
-      "pos": 9,
+      "pos": 10,
       "equipo": "AYRON CLUB \"A\"",
       "pts": 21,
       "pj": 14,
@@ -2951,42 +2970,23 @@
       "gc": 24
      },
      {
-      "pos": 10,
-      "equipo": "C.D. COLINDRES",
-      "pts": 20,
-      "pj": 14,
-      "g": 6,
-      "e": 2,
-      "p": 6,
+      "pos": 11,
+      "equipo": "C.D. CAYON \"A\"",
+      "pts": 18,
+      "pj": 15,
+      "g": 5,
+      "e": 3,
+      "p": 7,
       "ultimos": [
        "P",
-       "G",
-       "E",
+       "P",
+       "P",
        "E",
        "P"
       ],
       "zona": "",
-      "gf": 31,
-      "gc": 44
-     },
-     {
-      "pos": 11,
-      "equipo": "C.D. CAYON \"A\"",
-      "pts": 18,
-      "pj": 14,
-      "g": 5,
-      "e": 3,
-      "p": 6,
-      "ultimos": [
-       "P",
-       "P",
-       "P",
-       "P",
-       "E"
-      ],
-      "zona": "",
-      "gf": 17,
-      "gc": 19
+      "gf": 18,
+      "gc": 21
      },
      {
       "pos": 12,
@@ -3030,20 +3030,20 @@
       "pos": 14,
       "equipo": "C.D. LAREDO \"A\"",
       "pts": 11,
-      "pj": 14,
+      "pj": 15,
       "g": 3,
       "e": 2,
-      "p": 9,
+      "p": 10,
       "ultimos": [
        "P",
+       "G",
+       "G",
        "P",
-       "G",
-       "G",
        "P"
       ],
       "zona": "",
-      "gf": 13,
-      "gc": 25
+      "gf": 14,
+      "gc": 29
      },
      {
       "pos": 15,
@@ -3087,20 +3087,20 @@
       "pos": 17,
       "equipo": "POLANCO C.F. \"A\"",
       "pts": 8,
-      "pj": 14,
+      "pj": 15,
       "g": 2,
       "e": 2,
-      "p": 10,
+      "p": 11,
       "ultimos": [
        "P",
-       "P",
        "E",
+       "P",
        "P",
        "P"
       ],
       "zona": "desc",
-      "gf": 17,
-      "gc": 46
+      "gf": 19,
+      "gc": 49
      },
      {
       "pos": 18,
@@ -3420,7 +3420,7 @@
     }
    ],
    "visto_ficha": "2027-01-02T10:45:41+01:00",
-   "visto_clasificacion": "2027-01-02T09:46:10+01:00",
+   "visto_clasificacion": "2027-01-02T15:16:25+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -4064,7 +4064,7 @@
     }
    ],
    "visto_ficha": "2027-01-02T13:45:44+01:00",
-   "visto_clasificacion": "2027-01-02T13:46:03+01:00",
+   "visto_clasificacion": "2027-01-02T15:16:35+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -5293,7 +5293,7 @@
     }
    ],
    "visto_ficha": "2027-01-02T10:46:20+01:00",
-   "visto_clasificacion": "2027-01-02T09:46:39+01:00",
+   "visto_clasificacion": "2027-01-02T15:16:45+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -5414,20 +5414,20 @@
       "pos": 7,
       "equipo": "E.D.M. CAYON \"D\"",
       "pts": 19,
-      "pj": 13,
+      "pj": 14,
       "g": 6,
       "e": 1,
-      "p": 6,
+      "p": 7,
       "ultimos": [
+       "G",
+       "G",
        "P",
-       "G",
-       "G",
        "P",
        "P"
       ],
       "zona": "",
-      "gf": 26,
-      "gc": 27
+      "gf": 27,
+      "gc": 29
      },
      {
       "pos": 8,
@@ -5450,6 +5450,25 @@
      },
      {
       "pos": 9,
+      "equipo": "S.D. SAN MARTIN DE LA ARENA \"B\"",
+      "pts": 17,
+      "pj": 13,
+      "g": 5,
+      "e": 2,
+      "p": 6,
+      "ultimos": [
+       "P",
+       "G",
+       "P",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 18,
+      "gc": 42
+     },
+     {
+      "pos": 10,
       "equipo": "C.D.E.DEL PISUEÑA",
       "pts": 14,
       "pj": 13,
@@ -5466,25 +5485,6 @@
       "zona": "",
       "gf": 26,
       "gc": 37
-     },
-     {
-      "pos": 10,
-      "equipo": "S.D. SAN MARTIN DE LA ARENA \"B\"",
-      "pts": 14,
-      "pj": 12,
-      "g": 4,
-      "e": 2,
-      "p": 6,
-      "ultimos": [
-       "P",
-       "P",
-       "G",
-       "P",
-       "G"
-      ],
-      "zona": "",
-      "gf": 16,
-      "gc": 41
      },
      {
       "pos": 11,
@@ -5527,21 +5527,21 @@
      {
       "pos": 13,
       "equipo": "C.D. AMISTAD SNIACE \"D\"",
-      "pts": 5,
-      "pj": 12,
+      "pts": 6,
+      "pj": 13,
       "g": 1,
-      "e": 2,
+      "e": 3,
       "p": 9,
       "ultimos": [
        "P",
-       "P",
        "E",
        "P",
-       "P"
+       "P",
+       "E"
       ],
       "zona": "",
-      "gf": 13,
-      "gc": 57
+      "gf": 15,
+      "gc": 59
      },
      {
       "pos": 14,
@@ -5565,21 +5565,21 @@
      {
       "pos": 15,
       "equipo": "C.D. OCEJA \"A\"",
-      "pts": 2,
-      "pj": 12,
+      "pts": 3,
+      "pj": 13,
       "g": 0,
-      "e": 2,
+      "e": 3,
       "p": 10,
       "ultimos": [
-       "E",
        "P",
        "P",
        "P",
-       "P"
+       "P",
+       "E"
       ],
       "zona": "",
-      "gf": 5,
-      "gc": 63
+      "gf": 7,
+      "gc": 65
      }
     ],
     "ascensos": null,
