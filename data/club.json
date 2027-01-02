@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T14:38:19+01:00",
+ "actualizado": "2027-01-02T14:45:53+01:00",
  "equipos": {
   "1180": {
    "posicion": 8,
@@ -4379,7 +4379,7 @@
   "22098580": {
    "posicion": 11,
    "puntos": 15,
-   "jugados": 13,
+   "jugados": 14,
    "partidos": [
     {
      "j": 1,
@@ -4531,7 +4531,19 @@
      "campo": "Cabezón de la Sal",
      "acta": "257642",
      "susp_nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS",
-     "visto_jornada": "2027-01-02T14:38:19+01:00"
+     "visto_jornada": "2027-01-02T14:38:19+01:00",
+     "gl": 1,
+     "gv": 0,
+     "visto_acta": "2027-01-02T14:45:43+01:00",
+     "goles": [
+      {
+       "min": 33,
+       "jugador": "CASTAÑEDA ROJAS, JOSE",
+       "lado": "L",
+       "tipo": "normal"
+      }
+     ],
+     "acta_ok": true
     },
     {
      "j": 15,
@@ -4651,8 +4663,8 @@
      "fecha": "2027-05-09"
     }
    ],
-   "visto_ficha": "2027-01-02T10:46:01+01:00",
-   "visto_clasificacion": "2027-01-02T09:46:29+01:00",
+   "visto_ficha": "2027-01-02T14:45:33+01:00",
+   "visto_clasificacion": "2027-01-02T14:45:53+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -4697,20 +4709,20 @@
       "pos": 3,
       "equipo": "R.S. GIMNASTICA \"B\"",
       "pts": 26,
-      "pj": 13,
+      "pj": 14,
       "g": 8,
       "e": 2,
-      "p": 3,
+      "p": 4,
       "ultimos": [
-       "E",
        "G",
        "E",
        "P",
-       "G"
+       "G",
+       "P"
       ],
       "zona": "",
-      "gf": 50,
-      "gc": 19
+      "gf": 51,
+      "gc": 23
      },
      {
       "pos": 4,
@@ -4752,6 +4764,25 @@
      },
      {
       "pos": 6,
+      "equipo": "C.D. NAVAL \"A\"",
+      "pts": 24,
+      "pj": 14,
+      "g": 7,
+      "e": 3,
+      "p": 4,
+      "ultimos": [
+       "P",
+       "G",
+       "P",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 42,
+      "gc": 21
+     },
+     {
+      "pos": 7,
       "equipo": "C.AT. PERINES \"B\"",
       "pts": 24,
       "pj": 13,
@@ -4770,41 +4801,22 @@
       "gc": 22
      },
      {
-      "pos": 7,
-      "equipo": "C.D. NAVAL \"A\"",
-      "pts": 21,
-      "pj": 13,
-      "g": 6,
-      "e": 3,
-      "p": 4,
+      "pos": 8,
+      "equipo": "C.D. TROPEZON \"A\"",
+      "pts": 24,
+      "pj": 14,
+      "g": 8,
+      "e": 0,
+      "p": 6,
       "ultimos": [
-       "G",
        "P",
+       "G",
        "G",
        "P",
        "G"
       ],
       "zona": "",
-      "gf": 38,
-      "gc": 20
-     },
-     {
-      "pos": 8,
-      "equipo": "C.D. TROPEZON \"A\"",
-      "pts": 21,
-      "pj": 13,
-      "g": 7,
-      "e": 0,
-      "p": 6,
-      "ultimos": [
-       "G",
-       "P",
-       "G",
-       "G",
-       "P"
-      ],
-      "zona": "",
-      "gf": 34,
+      "gf": 35,
       "gc": 36
      },
      {
@@ -4849,96 +4861,96 @@
       "pos": 11,
       "equipo": "AYRON CLUB \"B\"",
       "pts": 15,
-      "pj": 13,
+      "pj": 14,
       "g": 3,
       "e": 6,
-      "p": 4,
+      "p": 5,
       "ultimos": [
-       "E",
        "G",
        "E",
        "P",
-       "E"
+       "E",
+       "P"
       ],
       "zona": "",
       "gf": 15,
-      "gc": 13
+      "gc": 14
      },
      {
       "pos": 12,
       "equipo": "C.D. CALASANZ \"A\"",
-      "pts": 11,
-      "pj": 13,
-      "g": 3,
+      "pts": 14,
+      "pj": 14,
+      "g": 4,
       "e": 2,
       "p": 8,
       "ultimos": [
        "P",
        "P",
-       "P",
        "E",
-       "P"
+       "P",
+       "G"
       ],
       "zona": "",
-      "gf": 23,
-      "gc": 32
+      "gf": 28,
+      "gc": 33
      },
      {
       "pos": 13,
       "equipo": "C.F. VIMENOR \"A\"",
       "pts": 10,
-      "pj": 13,
+      "pj": 14,
       "g": 3,
       "e": 1,
-      "p": 9,
+      "p": 10,
       "ultimos": [
-       "E",
        "P",
        "P",
        "G",
+       "P",
        "P"
       ],
       "zona": "desc",
       "gf": 19,
-      "gc": 45
+      "gc": 46
      },
      {
       "pos": 14,
-      "equipo": "E.D.M. SAN VICENTE \"A\"",
-      "pts": 6,
-      "pj": 13,
-      "g": 2,
-      "e": 0,
-      "p": 11,
-      "ultimos": [
-       "G",
-       "P",
-       "P",
-       "P",
-       "P"
-      ],
-      "zona": "desc",
-      "gf": 8,
-      "gc": 74
-     },
-     {
-      "pos": 15,
       "equipo": "S.D. TEXTIL ESCUDO \"B\"",
-      "pts": 4,
-      "pj": 13,
-      "g": 1,
+      "pts": 7,
+      "pj": 14,
+      "g": 2,
       "e": 1,
       "p": 11,
       "ultimos": [
        "P",
        "P",
        "P",
-       "P",
+       "G",
        "G"
       ],
       "zona": "desc",
-      "gf": 9,
+      "gf": 10,
       "gc": 31
+     },
+     {
+      "pos": 15,
+      "equipo": "E.D.M. SAN VICENTE \"A\"",
+      "pts": 6,
+      "pj": 14,
+      "g": 2,
+      "e": 0,
+      "p": 12,
+      "ultimos": [
+       "P",
+       "P",
+       "P",
+       "P",
+       "P"
+      ],
+      "zona": "desc",
+      "gf": 9,
+      "gc": 79
      },
      {
       "pos": 16,
