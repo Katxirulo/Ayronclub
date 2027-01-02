@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T15:31:47+01:00",
+ "actualizado": "2027-01-02T15:45:50+01:00",
  "equipos": {
   "1180": {
    "posicion": 8,
@@ -10132,7 +10132,7 @@
     }
    ],
    "visto_ficha": "2027-01-02T11:01:33+01:00",
-   "visto_clasificacion": "2027-01-02T10:01:59+01:00",
+   "visto_clasificacion": "2027-01-02T15:45:31+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -10194,6 +10194,25 @@
      },
      {
       "pos": 4,
+      "equipo": "E.D.M. CAYON \"B\"",
+      "pts": 21,
+      "pj": 10,
+      "g": 7,
+      "e": 0,
+      "p": 3,
+      "ultimos": [
+       "G",
+       "P",
+       "G",
+       "P",
+       "G"
+      ],
+      "zona": "",
+      "gf": 34,
+      "gc": 13
+     },
+     {
+      "pos": 5,
       "equipo": "C.F. VIMENOR \"D\"",
       "pts": 21,
       "pj": 9,
@@ -10210,25 +10229,6 @@
       "zona": "",
       "gf": 38,
       "gc": 7
-     },
-     {
-      "pos": 5,
-      "equipo": "E.D.M. CAYON \"B\"",
-      "pts": 18,
-      "pj": 9,
-      "g": 6,
-      "e": 0,
-      "p": 3,
-      "ultimos": [
-       "G",
-       "G",
-       "P",
-       "G",
-       "P"
-      ],
-      "zona": "",
-      "gf": 27,
-      "gc": 11
      },
      {
       "pos": 6,
@@ -10348,20 +10348,20 @@
       "pos": 12,
       "equipo": "C.D. AMISTAD SNIACE / STEFANO \"D\"",
       "pts": 4,
-      "pj": 9,
+      "pj": 10,
       "g": 1,
       "e": 1,
-      "p": 7,
+      "p": 8,
       "ultimos": [
        "P",
-       "P",
        "E",
+       "P",
        "P",
        "P"
       ],
       "zona": "",
-      "gf": 13,
-      "gc": 55
+      "gf": 15,
+      "gc": 62
      },
      {
       "pos": 13,
@@ -10595,7 +10595,7 @@
     }
    ],
    "visto_ficha": "2027-01-02T11:01:42+01:00",
-   "visto_clasificacion": "2027-01-02T10:15:33+01:00",
+   "visto_clasificacion": "2027-01-02T15:45:41+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -10654,11 +10654,12 @@
       "pos": 4,
       "equipo": "C.D. BEZANA \"A\"",
       "pts": 0,
-      "pj": 3,
+      "pj": 4,
       "g": 0,
-      "e": 3,
+      "e": 4,
       "p": 0,
       "ultimos": [
+       "E",
        "E",
        "E",
        "E"
@@ -10742,11 +10743,12 @@
       "pos": 9,
       "equipo": "COLEGIO VERDEMAR",
       "pts": 0,
-      "pj": 3,
+      "pj": 4,
       "g": 0,
-      "e": 3,
+      "e": 4,
       "p": 0,
       "ultimos": [
+       "E",
        "E",
        "E",
        "E"
@@ -10990,7 +10992,7 @@
     }
    ],
    "visto_ficha": "2027-01-02T13:15:56+01:00",
-   "visto_clasificacion": "2027-01-02T13:16:06+01:00",
+   "visto_clasificacion": "2027-01-02T15:45:50+01:00",
    "clasificacion": {
     "filas": [
      {
