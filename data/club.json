@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T09:16:40+01:00",
+ "actualizado": "2027-01-02T09:31:49+01:00",
  "equipos": {
   "1180": {
    "posicion": 8,
@@ -320,7 +320,7 @@
     }
    ],
    "visto_ficha": "2027-01-01T09:31:44+01:00",
-   "visto_clasificacion": "2027-01-01T09:01:19+01:00",
+   "visto_clasificacion": "2027-01-02T09:31:49+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -2636,7 +2636,11 @@
      "visitante": "AYRON CLUB \"A\"",
      "casa": false,
      "fecha": "2027-01-09",
-     "hora": "12:30"
+     "hora": "12:30",
+     "visto_jornada": "2027-01-02T09:30:51+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000667354_ESCUDO_PERINES_FONDOBLANDO.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "campo": "Vicente Miera"
     },
     {
      "j": 17,
@@ -3905,7 +3909,11 @@
      "visitante": "AYRON CLUB \"A\"",
      "casa": false,
      "fecha": "2027-01-09",
-     "hora": "10:45"
+     "hora": "10:45",
+     "visto_jornada": "2027-01-02T09:31:01+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000667368_escudo_perines_17_06_22.png",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "campo": "Vicente Miera"
     },
     {
      "j": 16,
@@ -4465,7 +4473,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000743341_escudo_cd_bezana.jpg",
      "campo": "Vargas",
      "acta": "244407",
-     "visto_acta": "2027-01-01T22:45:31+01:00",
+     "visto_acta": "2027-01-02T09:31:20+01:00",
      "goles": [],
      "acta_ok": true
     },
@@ -6974,7 +6982,11 @@
      "visitante": "AYRON CLUB \"C\"",
      "casa": false,
      "fecha": "2027-01-09",
-     "hora": "19:00"
+     "hora": "19:00",
+     "visto_jornada": "2027-01-02T09:31:11+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000623304_Escudo.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "campo": "Vicente Miera"
     },
     {
      "j": 14,
@@ -10314,7 +10326,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000623304_Escudo.jpg",
      "campo": "Pab. de Vargas",
      "acta": "256496",
-     "visto_acta": "2027-01-01T22:45:41+01:00",
+     "visto_acta": "2027-01-02T09:31:30+01:00",
      "goles": [],
      "acta_ok": true
     },
@@ -10703,7 +10715,7 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
      "campo": "Pab. de Entrambasaguas",
      "acta": "256897",
-     "visto_acta": "2027-01-01T22:45:50+01:00",
+     "visto_acta": "2027-01-02T09:31:39+01:00",
      "goles": [],
      "acta_ok": true
     },
@@ -10714,7 +10726,7 @@
      "casa": false,
      "fecha": "2027-01-02",
      "hora": "12:00",
-     "visto_jornada": "2027-01-01T17:15:45+01:00",
+     "visto_jornada": "2027-01-02T09:30:42+01:00",
      "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000000096_1655_meruelo.bmp",
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
      "campo": "Pab. de Meruelo",
