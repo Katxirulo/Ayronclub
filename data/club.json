@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T13:35:22+01:00",
+ "actualizado": "2027-01-02T13:46:03+01:00",
  "equipos": {
   "1180": {
    "posicion": 8,
@@ -3738,9 +3738,9 @@
    }
   },
   "6505356": {
-   "posicion": 9,
-   "puntos": 16,
-   "jugados": 13,
+   "posicion": 7,
+   "puntos": 19,
+   "jugados": 14,
    "partidos": [
     {
      "j": 1,
@@ -3911,8 +3911,44 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000691196_textil_escudo.png",
      "campo": "Vargas",
      "acta": "257620",
-     "estado": "aplazado",
-     "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
+     "visto_acta": "2027-01-02T13:45:34+01:00",
+     "goles": [
+      {
+       "min": 14,
+       "jugador": "LOPEZ GARCIA, HUGO",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 23,
+       "jugador": "HERRERO PEREZ, ADRIAN",
+       "lado": "V",
+       "tipo": "normal"
+      },
+      {
+       "min": 26,
+       "jugador": "SANTAMARÍA GONZÁLEZ, BRUNO",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 57,
+       "jugador": "PEREZ PAREJA, JUAN",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 68,
+       "jugador": "PELAYO RUIZ, BORJA",
+       "lado": "L",
+       "tipo": "normal"
+      }
+     ],
+     "gl_acta": 4,
+     "gv_acta": 1,
+     "acta_ok": true,
+     "gl": 4,
+     "gv": 1
     },
     {
      "j": 15,
@@ -4032,8 +4068,8 @@
      "fecha": "2027-05-09"
     }
    ],
-   "visto_ficha": "2027-01-02T10:45:51+01:00",
-   "visto_clasificacion": "2027-01-02T09:46:19+01:00",
+   "visto_ficha": "2027-01-02T13:45:44+01:00",
+   "visto_clasificacion": "2027-01-02T13:46:03+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -4096,21 +4132,21 @@
      {
       "pos": 4,
       "equipo": "VELARDE C.F. \"A\"",
-      "pts": 29,
-      "pj": 13,
-      "g": 9,
+      "pts": 32,
+      "pj": 14,
+      "g": 10,
       "e": 2,
       "p": 2,
       "ultimos": [
-       "P",
        "G",
        "G",
        "G",
-       "E"
+       "E",
+       "G"
       ],
       "zona": "",
-      "gf": 31,
-      "gc": 14
+      "gf": 34,
+      "gc": 15
      },
      {
       "pos": 5,
@@ -4134,24 +4170,43 @@
      {
       "pos": 6,
       "equipo": "C.AT. PERINES \"A\"",
-      "pts": 19,
-      "pj": 13,
-      "g": 5,
+      "pts": 22,
+      "pj": 14,
+      "g": 6,
       "e": 4,
       "p": 4,
       "ultimos": [
        "G",
-       "G",
        "P",
        "G",
-       "E"
+       "E",
+       "G"
       ],
       "zona": "",
-      "gf": 21,
-      "gc": 25
+      "gf": 26,
+      "gc": 28
      },
      {
       "pos": 7,
+      "equipo": "AYRON CLUB \"A\"",
+      "pts": 19,
+      "pj": 14,
+      "g": 6,
+      "e": 1,
+      "p": 7,
+      "ultimos": [
+       "G",
+       "E",
+       "P",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 27,
+      "gc": 30
+     },
+     {
+      "pos": 8,
       "equipo": "C.D. BEZANA \"A\"",
       "pts": 17,
       "pj": 14,
@@ -4170,42 +4225,23 @@
       "gc": 29
      },
      {
-      "pos": 8,
-      "equipo": "AYRON CLUB \"A\"",
-      "pts": 16,
-      "pj": 13,
-      "g": 5,
-      "e": 1,
-      "p": 7,
-      "ultimos": [
-       "P",
-       "G",
-       "E",
-       "P",
-       "G"
-      ],
-      "zona": "",
-      "gf": 23,
-      "gc": 29
-     },
-     {
       "pos": 9,
       "equipo": "R.S. GIMNASTICA \"A\"",
       "pts": 16,
-      "pj": 13,
+      "pj": 14,
       "g": 5,
       "e": 1,
-      "p": 7,
+      "p": 8,
       "ultimos": [
-       "G",
        "P",
        "E",
+       "P",
        "P",
        "P"
       ],
       "zona": "",
-      "gf": 23,
-      "gc": 32
+      "gf": 24,
+      "gc": 35
      },
      {
       "pos": 10,
@@ -4249,39 +4285,39 @@
       "pos": 12,
       "equipo": "S.D. TEXTIL ESCUDO \"A\"",
       "pts": 14,
-      "pj": 13,
+      "pj": 14,
       "g": 4,
       "e": 2,
-      "p": 7,
+      "p": 8,
       "ultimos": [
        "P",
-       "P",
        "G",
        "G",
-       "E"
+       "E",
+       "P"
       ],
       "zona": "",
-      "gf": 16,
-      "gc": 36
+      "gf": 17,
+      "gc": 40
      },
      {
       "pos": 13,
       "equipo": "E.F. SANTANDER \"A\"",
       "pts": 7,
-      "pj": 13,
+      "pj": 14,
       "g": 2,
       "e": 1,
-      "p": 10,
+      "p": 11,
       "ultimos": [
        "P",
        "P",
        "P",
-       "P",
-       "G"
+       "G",
+       "P"
       ],
       "zona": "desc",
-      "gf": 24,
-      "gc": 38
+      "gf": 27,
+      "gc": 43
      },
      {
       "pos": 14,
@@ -5737,7 +5773,7 @@
      "acta": "257767",
      "estado": "aplazado",
      "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS",
-     "visto_acta": "2027-01-02T13:15:37+01:00"
+     "visto_acta": "2027-01-02T13:45:53+01:00"
     },
     {
      "j": 16,
