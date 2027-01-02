@@ -5777,7 +5777,8 @@
      "campo": "Puente San Miguel",
      "acta": "257767",
      "visto_acta": "2027-01-02T15:00:51+01:00",
-     "susp_nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
+     "estado": "aplazado",
+     "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
     },
     {
      "j": 16,
