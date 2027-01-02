@@ -363,6 +363,15 @@ def leer_clasificacion(eq, d):
 
 
 # ---------------------------------------------------------------------------- qué toca hacer
+def refresco_clasificacion(partidos):
+    """Cada cuánto releer la clasificación. Los resultados de los rivales también la cambian, así que en
+    fin de semana, o si el Ayron juega ayer/hoy/mañana, se relee cada 90 minutos; el resto, una vez al día."""
+    hoy = ahora().date()
+    jornada = hoy.weekday() >= 5 or any(
+        inicio(p) is not None and abs((inicio(p).date() - hoy).days) <= 1 for p in partidos)
+    return {"minutes": 90} if jornada and ahora().hour >= 10 else {"hours": 24}
+
+
 def tareas(equipos, datos):
     """Lista de (prioridad, descripción, función) ordenada: lo más urgente primero."""
     t = []
@@ -414,7 +423,7 @@ def tareas(equipos, datos):
                     t.append((24, f"acta J{p['j']} {eq['categoria']}", lambda eq=eq, p=p: leer_acta(eq, p)))
         if d.get("resultado_nuevo") and hace(d.get("visto_clasificacion"), minutes=20):
             t.append((4, f"clasificación (resultado nuevo) {eq['categoria']}", lambda eq=eq, d=d: leer_clasificacion(eq, d)))
-        elif not d.get("clasificacion") or hace(d.get("visto_clasificacion"), hours=24):
+        elif not d.get("clasificacion") or hace(d.get("visto_clasificacion"), **refresco_clasificacion(partidos)):
             t.append((30, f"clasificación {eq['categoria']}", lambda eq=eq, d=d: leer_clasificacion(eq, d)))
         if hace(d.get("visto_ficha"), hours=20):
             t.append((40, f"ficha {eq['categoria']}", lambda eq=eq, d=d: leer_ficha(eq, d)))
