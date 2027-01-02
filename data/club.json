@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T11:45:53+01:00",
+ "actualizado": "2027-01-02T12:01:29+01:00",
  "equipos": {
   "1180": {
    "posicion": 8,
@@ -5736,7 +5736,8 @@
      "campo": "Puente San Miguel",
      "acta": "257767",
      "estado": "aplazado",
-     "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
+     "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS",
+     "visto_acta": "2027-01-02T12:01:09+01:00"
     },
     {
      "j": 16,
@@ -6159,9 +6160,9 @@
    }
   },
   "6211972": {
-   "posicion": 7,
-   "puntos": 20,
-   "jugados": 14,
+   "posicion": 5,
+   "puntos": 23,
+   "jugados": 15,
    "partidos": [
     {
      "j": 1,
@@ -6364,7 +6365,9 @@
      "goles": [],
      "acta_ok": true,
      "gl_acta": 0,
-     "gv_acta": 0
+     "gv_acta": 0,
+     "gl": 1,
+     "gv": 0
     },
     {
      "j": 16,
@@ -6472,8 +6475,8 @@
      "fecha": "2027-05-02"
     }
    ],
-   "visto_ficha": "2027-01-02T11:30:51+01:00",
-   "visto_clasificacion": "2027-01-02T10:00:59+01:00",
+   "visto_ficha": "2027-01-02T12:00:49+01:00",
+   "visto_clasificacion": "2027-01-02T12:01:19+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -6554,6 +6557,25 @@
      },
      {
       "pos": 5,
+      "equipo": "AYRON CLUB \"B\"",
+      "pts": 23,
+      "pj": 15,
+      "g": 7,
+      "e": 2,
+      "p": 6,
+      "ultimos": [
+       "E",
+       "E",
+       "G",
+       "G",
+       "G"
+      ],
+      "zona": "",
+      "gf": 26,
+      "gc": 23
+     },
+     {
+      "pos": 6,
       "equipo": "C.F. VIMENOR \"A\"",
       "pts": 22,
       "pj": 14,
@@ -6572,7 +6594,7 @@
       "gc": 32
      },
      {
-      "pos": 6,
+      "pos": 7,
       "equipo": "S.D. SAN MARTIN DE LA ARENA \"A\"",
       "pts": 22,
       "pj": 14,
@@ -6588,25 +6610,6 @@
       ],
       "zona": "",
       "gf": 27,
-      "gc": 23
-     },
-     {
-      "pos": 7,
-      "equipo": "AYRON CLUB \"B\"",
-      "pts": 20,
-      "pj": 14,
-      "g": 6,
-      "e": 2,
-      "p": 6,
-      "ultimos": [
-       "P",
-       "E",
-       "E",
-       "G",
-       "G"
-      ],
-      "zona": "",
-      "gf": 25,
       "gc": 23
      },
      {
@@ -6689,20 +6692,20 @@
       "pos": 12,
       "equipo": "C.D. MILINDE REOCIN \"A\"",
       "pts": 15,
-      "pj": 14,
+      "pj": 15,
       "g": 4,
       "e": 3,
-      "p": 7,
+      "p": 8,
       "ultimos": [
-       "E",
        "P",
        "P",
        "E",
-       "G"
+       "G",
+       "P"
       ],
       "zona": "",
       "gf": 23,
-      "gc": 36
+      "gc": 37
      },
      {
       "pos": 13,
@@ -8596,9 +8599,9 @@
    }
   },
   "6758128": {
-   "posicion": 10,
-   "puntos": 13,
-   "jugados": 11,
+   "posicion": 9,
+   "puntos": 16,
+   "jugados": 12,
    "partidos": [
     {
      "j": 1,
@@ -8747,7 +8750,9 @@
      "goles": [],
      "acta_ok": true,
      "gl_acta": 0,
-     "gv_acta": 0
+     "gv_acta": 0,
+     "gl": 9,
+     "gv": 1
     },
     {
      "j": 13,
@@ -8848,8 +8853,8 @@
      "fecha": "2027-04-25"
     }
    ],
-   "visto_ficha": "2027-01-02T11:31:11+01:00",
-   "visto_clasificacion": "2027-01-02T10:01:39+01:00",
+   "visto_ficha": "2027-01-02T12:00:59+01:00",
+   "visto_clasificacion": "2027-01-02T12:01:29+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -8892,6 +8897,25 @@
      },
      {
       "pos": 3,
+      "equipo": "C.D.CAMPOO DE ENMEDIO \"A\"",
+      "pts": 26,
+      "pj": 12,
+      "g": 8,
+      "e": 2,
+      "p": 2,
+      "ultimos": [
+       "G",
+       "G",
+       "G",
+       "E",
+       "G"
+      ],
+      "zona": "",
+      "gf": 47,
+      "gc": 12
+     },
+     {
+      "pos": 4,
       "equipo": "C.D.E. TORANZO ALTO PAS",
       "pts": 25,
       "pj": 12,
@@ -8910,61 +8934,42 @@
       "gc": 32
      },
      {
-      "pos": 4,
-      "equipo": "C.D. VERDEMAR \"B\"",
+      "pos": 5,
+      "equipo": "C.D. MARINA SPORT \"C\"",
       "pts": 24,
-      "pj": 11,
+      "pj": 12,
       "g": 8,
       "e": 0,
-      "p": 3,
+      "p": 4,
       "ultimos": [
-       "G",
-       "G",
+       "P",
        "G",
        "P",
+       "G",
        "G"
       ],
       "zona": "",
-      "gf": 42,
-      "gc": 15
-     },
-     {
-      "pos": 5,
-      "equipo": "C.D.CAMPOO DE ENMEDIO \"A\"",
-      "pts": 23,
-      "pj": 11,
-      "g": 7,
-      "e": 2,
-      "p": 2,
-      "ultimos": [
-       "G",
-       "G",
-       "G",
-       "G",
-       "E"
-      ],
-      "zona": "",
       "gf": 43,
-      "gc": 11
+      "gc": 22
      },
      {
       "pos": 6,
-      "equipo": "C.D. MARINA SPORT \"C\"",
-      "pts": 21,
-      "pj": 11,
-      "g": 7,
+      "equipo": "C.D. VERDEMAR \"B\"",
+      "pts": 24,
+      "pj": 12,
+      "g": 8,
       "e": 0,
       "p": 4,
       "ultimos": [
        "G",
-       "P",
        "G",
        "P",
-       "G"
+       "G",
+       "P"
       ],
       "zona": "",
-      "gf": 37,
-      "gc": 21
+      "gf": 43,
+      "gc": 19
      },
      {
       "pos": 7,
@@ -9006,6 +9011,25 @@
      },
      {
       "pos": 9,
+      "equipo": "AYRON CLUB \"C\"",
+      "pts": 16,
+      "pj": 12,
+      "g": 5,
+      "e": 1,
+      "p": 6,
+      "ultimos": [
+       "P",
+       "P",
+       "G",
+       "E",
+       "G"
+      ],
+      "zona": "",
+      "gf": 30,
+      "gc": 27
+     },
+     {
+      "pos": 10,
       "equipo": "C.D. MILINDE REOCIN \"A\"",
       "pts": 15,
       "pj": 11,
@@ -9022,25 +9046,6 @@
       "zona": "",
       "gf": 24,
       "gc": 33
-     },
-     {
-      "pos": 10,
-      "equipo": "AYRON CLUB \"C\"",
-      "pts": 13,
-      "pj": 11,
-      "g": 4,
-      "e": 1,
-      "p": 6,
-      "ultimos": [
-       "G",
-       "P",
-       "P",
-       "G",
-       "E"
-      ],
-      "zona": "",
-      "gf": 21,
-      "gc": 26
      },
      {
       "pos": 11,
@@ -9084,29 +9089,29 @@
       "pos": 13,
       "equipo": "E.D.M. CAYON \"C\"",
       "pts": 3,
-      "pj": 11,
+      "pj": 12,
       "g": 1,
       "e": 0,
-      "p": 10,
+      "p": 11,
       "ultimos": [
        "P",
        "P",
        "P",
-       "P",
-       "G"
+       "G",
+       "P"
       ],
       "zona": "",
-      "gf": 18,
-      "gc": 68
+      "gf": 19,
+      "gc": 74
      },
      {
       "pos": 14,
       "equipo": "C.F. VIMENOR \"D\"",
       "pts": 0,
-      "pj": 11,
+      "pj": 12,
       "g": 0,
       "e": 0,
-      "p": 11,
+      "p": 12,
       "ultimos": [
        "P",
        "P",
@@ -9115,8 +9120,8 @@
        "P"
       ],
       "zona": "",
-      "gf": 3,
-      "gc": 92
+      "gf": 4,
+      "gc": 101
      }
     ],
     "ascensos": null,
