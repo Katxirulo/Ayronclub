@@ -123,6 +123,24 @@ def marca():
     return ahora().isoformat(timespec="seconds")
 
 
+def cuadrar(p):
+    """Da el acta por buena solo si hay resultado oficial y sus goles coinciden con él.
+    La federación publica el acta con alineaciones antes de apuntar los goles: si no cuadra, se volverá a leer."""
+    goles = p.get("goles")
+    if goles is None:
+        return
+    antes = p.get("acta_ok")
+    cuenta = [sum(1 for g in goles if g["lado"] == x) for x in "LV"]
+    p["acta_ok"] = p.get("gl") is not None and all(g["lado"] for g in goles) and cuenta == [p["gl"], p["gv"]]
+    if p["acta_ok"]:
+        return
+    if antes:                                # se había dado por buena: se vuelve a pedir cuanto antes
+        p.pop("visto_acta", None)
+    if not goles:                            # acta sin goles apuntados: no es un 0-0
+        for k in ("goles", "gl_acta", "gv_acta"):
+            p.pop(k, None)
+
+
 # ---------------------------------------------------------------------------- lectores
 def leer_grupo(eq, d):
     """Busca el grupo de esta temporada del equipo (solo si falta en equipos.json)."""
@@ -178,6 +196,7 @@ def leer_ficha(eq, d):
             p["gl"], p["gv"] = gl, gv
         else:
             p.pop("gl", None); p.pop("gv", None)
+        cuadrar(p)
         partidos.append(p)
     if partidos:
         d["partidos"] = partidos
@@ -287,9 +306,9 @@ def leer_acta(eq, p):
     if p.get("estado") == "aplazado":       # si hay acta con alineaciones, el partido se ha jugado
         p.pop("estado", None); p.pop("nota", None)
     cuenta = [sum(1 for g in goles if g["lado"] == "L"), sum(1 for g in goles if g["lado"] == "V")]
-    p["acta_ok"] = all(g["lado"] for g in goles) and (p.get("gl") is None or cuenta == [p["gl"], p["gv"]])
     if p.get("gl") is None and all(g["lado"] for g in goles):
         p["gl_acta"], p["gv_acta"] = cuenta
+    cuadrar(p)
     print(f"  acta {p['acta']} {eq['categoria']}: {len(goles)} goles {cuenta} {'(cuadra)' if p['acta_ok'] else '(pendiente de cuadrar)'}")
 
 
@@ -356,7 +375,7 @@ def tareas(equipos, datos):
                 t.append((1, f"ficha (resultado) {eq['categoria']}", lambda eq=eq, d=d: leer_ficha(eq, d)))
             # 2) acta (goleadores): cuando ya ha terminado y hay código de acta
             if p.get("acta") and not p.get("acta_ok") and ahora() > fin and ahora() - fin < timedelta(days=4) \
-                    and hace(p.get("visto_acta"), minutes=20):
+                    and hace(p.get("visto_acta"), minutes=20 if ahora() - fin < timedelta(hours=4) else 60):
                 t.append((0 if p.get("gl") is not None else 2, f"acta J{p['j']} {eq['categoria']}",
                           lambda eq=eq, p=p: leer_acta(eq, p)))
             # 3) página de la jornada: campo y código de acta de los partidos de esta semana
@@ -372,10 +391,10 @@ def tareas(equipos, datos):
         jugados = [p for p in partidos if p.get("gl") is not None]
         if jugados:
             p = max(jugados, key=lambda x: x["j"])
-            if not p.get("goles"):
+            if not p.get("acta_ok"):
                 if not p.get("acta") and hace(p.get("visto_jornada"), hours=6):
                     t.append((25, f"jornada J{p['j']} {eq['categoria']}", lambda eq=eq, d=d, p=p: leer_jornada(eq, d, p)))
-                elif p.get("acta") and hace(p.get("visto_acta"), hours=2):
+                elif p.get("acta") and hace(p.get("visto_acta"), hours=12 if p.get("goles") else 2):
                     t.append((24, f"acta J{p['j']} {eq['categoria']}", lambda eq=eq, p=p: leer_acta(eq, p)))
         if d.get("resultado_nuevo") and hace(d.get("visto_clasificacion"), minutes=20):
             t.append((4, f"clasificación (resultado nuevo) {eq['categoria']}", lambda eq=eq, d=d: leer_clasificacion(eq, d)))
@@ -396,6 +415,9 @@ def main():
     equipos = json.loads(FICHERO_EQUIPOS.read_text(encoding="utf-8"))
     todo = json.loads(FICHERO_DATOS.read_text(encoding="utf-8")) if FICHERO_DATOS.exists() else {}
     datos = todo.get("equipos", {})
+    for d in datos.values():
+        for p in d.get("partidos", []):
+            cuadrar(p)
     hechas = 0
     try:
         while True:

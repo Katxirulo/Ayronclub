@@ -171,7 +171,7 @@ footer{text-align:center;font-size:12px;color:var(--suave);padding:6px 0 20px}
   }
 
   function htmlGoles(p) {
-    if (!p.goles) return '<p class="nada">El acta aún no está disponible.</p>';
+    if (!p.goles) return '<p class="nada">Los goleadores aún no están publicados en el acta.</p>';
     if (!p.goles.length) return '<p class="nada">Partido sin goles.</p>';
     let l = 0, v = 0;
     const gs = [...p.goles].sort((a, b) => (a.min ?? 999) - (b.min ?? 999));
