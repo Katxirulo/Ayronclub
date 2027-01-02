@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T10:30:56+01:00",
+ "actualizado": "2027-01-02T10:46:40+01:00",
  "equipos": {
   "1180": {
    "posicion": 8,
@@ -2779,7 +2779,7 @@
      "fecha": "2027-05-30"
     }
    ],
-   "visto_ficha": "2027-01-01T10:01:09+01:00",
+   "visto_ficha": "2027-01-02T10:45:32+01:00",
    "visto_clasificacion": "2027-01-02T09:46:00+01:00",
    "clasificacion": {
     "filas": [
@@ -3308,7 +3308,8 @@
      "local": "AYRON CLUB \"B\"",
      "visitante": "S.D. SAN MARTIN DE LA ARENA \"B\"",
      "casa": true,
-     "fecha": "2027-01-10"
+     "fecha": "2027-01-10",
+     "hora": "12:00"
     },
     {
      "j": 15,
@@ -3423,7 +3424,7 @@
      "fecha": "2027-05-16"
     }
    ],
-   "visto_ficha": "2027-01-01T10:01:19+01:00",
+   "visto_ficha": "2027-01-02T10:45:41+01:00",
    "visto_clasificacion": "2027-01-02T09:46:10+01:00",
    "clasificacion": {
     "filas": [
@@ -3737,7 +3738,7 @@
    }
   },
   "6505356": {
-   "posicion": 8,
+   "posicion": 9,
    "puntos": 16,
    "jugados": 13,
    "partidos": [
@@ -4031,7 +4032,7 @@
      "fecha": "2027-05-09"
     }
    ],
-   "visto_ficha": "2027-01-01T10:01:28+01:00",
+   "visto_ficha": "2027-01-02T10:45:51+01:00",
    "visto_clasificacion": "2027-01-02T09:46:19+01:00",
    "clasificacion": {
     "filas": [
@@ -4507,7 +4508,12 @@
      "local": "AYRON CLUB \"B\"",
      "visitante": "C.D. CASTROVERDE \"A\"",
      "casa": true,
-     "fecha": "2027-01-10"
+     "fecha": "2027-01-09",
+     "hora": "10:15",
+     "visto_jornada": "2027-01-02T10:46:10+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000655992_LOGO_AMPA_CASTROVERDE_NUEVO.png",
+     "campo": "Vargas"
     },
     {
      "j": 16,
@@ -4615,7 +4621,7 @@
      "fecha": "2027-05-09"
     }
    ],
-   "visto_ficha": "2027-01-01T10:01:38+01:00",
+   "visto_ficha": "2027-01-02T10:46:01+01:00",
    "visto_clasificacion": "2027-01-02T09:46:29+01:00",
    "clasificacion": {
     "filas": [
@@ -5245,7 +5251,7 @@
      "fecha": "2027-05-09"
     }
    ],
-   "visto_ficha": "2027-01-01T10:01:48+01:00",
+   "visto_ficha": "2027-01-02T10:46:20+01:00",
    "visto_clasificacion": "2027-01-02T09:46:39+01:00",
    "clasificacion": {
     "filas": [
@@ -5737,7 +5743,8 @@
      "local": "AYRON CLUB \"A\"",
      "visitante": "S.D. TEXTIL ESCUDO \"A\"",
      "casa": true,
-     "fecha": "2027-01-10"
+     "fecha": "2027-01-10",
+     "hora": "10:15"
     },
     {
      "j": 17,
@@ -5838,7 +5845,7 @@
      "fecha": "2027-05-02"
     }
    ],
-   "visto_ficha": "2027-01-01T10:01:57+01:00",
+   "visto_ficha": "2027-01-02T10:46:30+01:00",
    "visto_clasificacion": "2027-01-02T10:00:49+01:00",
    "clasificacion": {
     "filas": [
@@ -6462,7 +6469,7 @@
      "fecha": "2027-05-02"
     }
    ],
-   "visto_ficha": "2027-01-01T10:15:31+01:00",
+   "visto_ficha": "2027-01-02T10:46:40+01:00",
    "visto_clasificacion": "2027-01-02T10:00:59+01:00",
    "clasificacion": {
     "filas": [
