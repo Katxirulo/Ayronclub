@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T10:01:59+01:00",
+ "actualizado": "2027-01-02T10:16:43+01:00",
  "equipos": {
   "1180": {
    "posicion": 8,
@@ -319,7 +319,7 @@
      "fecha": "2027-05-23"
     }
    ],
-   "visto_ficha": "2027-01-01T09:31:44+01:00",
+   "visto_ficha": "2027-01-02T10:15:53+01:00",
    "visto_clasificacion": "2027-01-02T09:31:49+01:00",
    "clasificacion": {
     "filas": [
@@ -805,7 +805,12 @@
      "local": "AYRON CLUB",
      "visitante": "SANTOÑA C.F.",
      "casa": true,
-     "fecha": "2027-01-10"
+     "fecha": "2027-01-09",
+     "hora": "18:15",
+     "visto_jornada": "2027-01-02T10:16:13+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://filesffcantabria.filesnovanet.es/pnfg/img/web_responsive_2/ESP/escudo_sm_resultados_.jpg",
+     "campo": "Vargas"
     },
     {
      "j": 11,
@@ -871,7 +876,7 @@
      "fecha": "2027-04-11"
     }
    ],
-   "visto_ficha": "2027-01-01T09:31:53+01:00",
+   "visto_ficha": "2027-01-02T10:16:03+01:00",
    "visto_clasificacion": "2027-01-02T09:45:30+01:00",
    "clasificacion": {
     "filas": [
@@ -1561,7 +1566,7 @@
      "fecha": "2027-05-23"
     }
    ],
-   "visto_ficha": "2027-01-01T10:00:49+01:00",
+   "visto_ficha": "2027-01-02T10:16:23+01:00",
    "visto_clasificacion": "2027-01-02T09:45:40+01:00",
    "clasificacion": {
     "filas": [
@@ -2072,7 +2077,12 @@
      "local": "AYRON CLUB \"B\"",
      "visitante": "S.D. TEXTIL ESCUDO \"C\"",
      "casa": true,
-     "fecha": "2027-01-10"
+     "fecha": "2027-01-09",
+     "hora": "12:00",
+     "visto_jornada": "2027-01-02T10:16:43+01:00",
+     "escudo_local": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
+     "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000691196_textil_escudo.png",
+     "campo": "Vargas"
     },
     {
      "j": 12,
@@ -2180,7 +2190,7 @@
      "fecha": "2027-05-09"
     }
    ],
-   "visto_ficha": "2027-01-01T10:00:59+01:00",
+   "visto_ficha": "2027-01-02T10:16:33+01:00",
    "visto_clasificacion": "2027-01-02T09:45:50+01:00",
    "clasificacion": {
     "filas": [
@@ -10466,7 +10476,7 @@
     }
    ],
    "visto_ficha": "2027-01-01T10:16:37+01:00",
-   "visto_clasificacion": "2027-01-01T09:31:24+01:00",
+   "visto_clasificacion": "2027-01-02T10:15:33+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -10856,7 +10866,7 @@
     }
    ],
    "visto_ficha": "2027-01-01T10:30:41+01:00",
-   "visto_clasificacion": "2027-01-01T09:31:34+01:00",
+   "visto_clasificacion": "2027-01-02T10:15:43+01:00",
    "clasificacion": {
     "filas": [
      {
