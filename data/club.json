@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T13:30:28+01:00",
+ "actualizado": "2027-01-02T13:35:22+01:00",
  "equipos": {
   "1180": {
    "posicion": 8,
@@ -6361,13 +6361,18 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000597980_escudo_definitivo_nuevo.jpg",
      "campo": "Vargas",
      "acta": "257778",
-     "visto_acta": "2027-01-02T11:30:42+01:00",
-     "goles": [],
      "acta_ok": true,
-     "gl_acta": 0,
-     "gv_acta": 0,
      "gl": 1,
-     "gv": 0
+     "gv": 0,
+     "visto_acta": "2027-01-02T13:35:13+01:00",
+     "goles": [
+      {
+       "min": 53,
+       "jugador": "RODRIGUEZ HERRERO, DAVID",
+       "lado": "L",
+       "tipo": "normal"
+      }
+     ]
     },
     {
      "j": 16,
@@ -8746,13 +8751,72 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000699571_Shield_of_CF_Vimenor.png",
      "campo": "Vargas",
      "acta": "257471",
-     "visto_acta": "2027-01-02T11:31:01+01:00",
-     "goles": [],
      "acta_ok": true,
-     "gl_acta": 0,
-     "gv_acta": 0,
      "gl": 9,
-     "gv": 1
+     "gv": 1,
+     "visto_acta": "2027-01-02T13:35:22+01:00",
+     "goles": [
+      {
+       "min": 2,
+       "jugador": "CASTRO GUTIERREZ, ALEJANDRO",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 12,
+       "jugador": "GONZALEZ OBREGON, MATEO",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 13,
+       "jugador": "ARENAL DIEGO, ADRIAN",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 19,
+       "jugador": "LABARRA LAVIN, ALBERTO",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 23,
+       "jugador": "ARROYO CANTERO, PABLO",
+       "lado": "L",
+       "tipo": "penalti"
+      },
+      {
+       "min": 29,
+       "jugador": "BRASA CRESPO, MARTIN",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 30,
+       "jugador": "COBO GARCÍA, CARLA",
+       "lado": "V",
+       "tipo": "normal"
+      },
+      {
+       "min": 31,
+       "jugador": "MARTINEZ LOPEZ, MARIO",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 38,
+       "jugador": "GONZALEZ OBREGON, MATEO",
+       "lado": "L",
+       "tipo": "normal"
+      },
+      {
+       "min": 49,
+       "jugador": "ARENAL DIEGO, ADRIAN",
+       "lado": "L",
+       "tipo": "normal"
+      }
+     ]
     },
     {
      "j": 13,
