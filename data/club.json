@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T11:15:49+01:00",
+ "actualizado": "2027-01-02T11:31:11+01:00",
  "equipos": {
   "1180": {
    "posicion": 8,
@@ -6360,8 +6360,11 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000597980_escudo_definitivo_nuevo.jpg",
      "campo": "Vargas",
      "acta": "257778",
-     "estado": "aplazado",
-     "nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
+     "visto_acta": "2027-01-02T11:30:42+01:00",
+     "goles": [],
+     "acta_ok": true,
+     "gl_acta": 0,
+     "gv_acta": 0
     },
     {
      "j": 16,
@@ -6469,7 +6472,7 @@
      "fecha": "2027-05-02"
     }
    ],
-   "visto_ficha": "2027-01-02T10:46:40+01:00",
+   "visto_ficha": "2027-01-02T11:30:51+01:00",
    "visto_clasificacion": "2027-01-02T10:00:59+01:00",
    "clasificacion": {
     "filas": [
@@ -8740,8 +8743,11 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000699571_Shield_of_CF_Vimenor.png",
      "campo": "Vargas",
      "acta": "257471",
-     "estado": "aplazado",
-     "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS"
+     "visto_acta": "2027-01-02T11:31:01+01:00",
+     "goles": [],
+     "acta_ok": true,
+     "gl_acta": 0,
+     "gv_acta": 0
     },
     {
      "j": 13,
@@ -8842,7 +8848,7 @@
      "fecha": "2027-04-25"
     }
    ],
-   "visto_ficha": "2027-01-02T11:01:14+01:00",
+   "visto_ficha": "2027-01-02T11:31:11+01:00",
    "visto_clasificacion": "2027-01-02T10:01:39+01:00",
    "clasificacion": {
     "filas": [
