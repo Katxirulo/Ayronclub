@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T13:00:56+01:00",
+ "actualizado": "2027-01-02T13:16:06+01:00",
  "equipos": {
   "1180": {
    "posicion": 8,
@@ -5737,7 +5737,7 @@
      "acta": "257767",
      "estado": "aplazado",
      "nota": "SUSPENSIÓN MASIVA DE PARTIDOS POR CAUSAS METEREOLOGICAS",
-     "visto_acta": "2027-01-02T12:30:38+01:00"
+     "visto_acta": "2027-01-02T13:15:37+01:00"
     },
     {
      "j": 16,
@@ -10701,7 +10701,7 @@
    "visto_grupo": "2026-12-27T11:01:31+01:00",
    "posicion": 1,
    "puntos": 0,
-   "jugados": 3,
+   "jugados": 4,
    "partidos": [
     {
      "j": 1,
@@ -10760,8 +10760,13 @@
      "escudo_visitante": "https://ffcantabria.filesnovanet.es/pnfg/pimg/Clubes/00100_0000678254_Ayron.jpg",
      "campo": "Pab. de Meruelo",
      "acta": "257638",
-     "estado": "aplazado",
-     "nota": "SUSPENSION MASIVA POR CAUSAS METEREOLOGICAS 19-20 DICIEMBRE"
+     "visto_acta": "2027-01-02T13:15:47+01:00",
+     "goles": [],
+     "acta_ok": true,
+     "gl_acta": 0,
+     "gv_acta": 0,
+     "gl": 0,
+     "gv": 0
     },
     {
      "j": 6,
@@ -10884,8 +10889,8 @@
      "fecha": "2027-05-23"
     }
    ],
-   "visto_ficha": "2027-01-02T11:01:52+01:00",
-   "visto_clasificacion": "2027-01-02T10:15:43+01:00",
+   "visto_ficha": "2027-01-02T13:15:56+01:00",
+   "visto_clasificacion": "2027-01-02T13:16:06+01:00",
    "clasificacion": {
     "filas": [
      {
@@ -10947,11 +10952,12 @@
       "pos": 4,
       "equipo": "AYRON CLUB \"B\"",
       "pts": 0,
-      "pj": 3,
+      "pj": 4,
       "g": 0,
-      "e": 3,
+      "e": 4,
       "p": 0,
       "ultimos": [
+       "E",
        "E",
        "E",
        "E"
@@ -10964,11 +10970,12 @@
       "pos": 5,
       "equipo": "C.D. ARENAS DE FRAJANAS",
       "pts": 0,
-      "pj": 3,
+      "pj": 4,
       "g": 0,
-      "e": 3,
+      "e": 4,
       "p": 0,
       "ultimos": [
+       "E",
        "E",
        "E",
        "E"
@@ -11018,11 +11025,12 @@
       "pos": 8,
       "equipo": "C.D.E. TRASMIERA AL MONTE",
       "pts": 0,
-      "pj": 4,
+      "pj": 5,
       "g": 0,
-      "e": 4,
+      "e": 5,
       "p": 0,
       "ultimos": [
+       "E",
        "E",
        "E",
        "E",
@@ -11054,11 +11062,12 @@
       "pos": 10,
       "equipo": "E.M.F. MERUELO",
       "pts": 0,
-      "pj": 4,
+      "pj": 5,
       "g": 0,
-      "e": 4,
+      "e": 5,
       "p": 0,
       "ultimos": [
+       "E",
        "E",
        "E",
        "E",
